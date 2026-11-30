@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T18:48:05+03:00",
+ "generated_at": "2026-11-30T22:39:11+03:00",
  "window": {
-  "start": "2026-11-29",
-  "end": "2026-12-12"
+  "start": "2026-11-30",
+  "end": "2026-12-13"
  },
  "categories": [
   "Театр",
@@ -19,201 +19,30 @@
  "failed_sources": [],
  "events": [
   {
-   "id": "e4956c0de3",
-   "title": "Клуб тверских пчеловодов",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "11:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Отдел патентно-технической и экологической информации",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/kluby/tverskoy-klub-pchelovodov/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "4b24b61ad0",
-   "title": "Конек-Горбунок",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "11:00",
-   "category": "Театр",
-   "place": "Тверской театр кукол",
-   "price": null,
-   "url": "https://quicktickets.ru/tver-teatr-kukol/s1537",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "e674309705",
-   "title": "Книгообмен",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "12:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, -13.00 Холл 1 этажа",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261129-2/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "543d19fe22",
-   "title": "Людвиг XIV и Тутта единственная",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "12:00",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2534",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "400c37dbe7",
-   "title": "Экскурсия с чаем «Затьмачье: дорога милосердия»",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "12:00",
-   "category": "Выставки и экскурсии",
-   "place": "от Аваевской больницы до Белой Троицы, Тверь",
-   "price": "700 ₽",
-   "url": "https://vk.ru/wall-212069516_5392",
-   "also": [],
-   "source": "lectory_tver"
-  },
-  {
-   "id": "a861528435",
-   "title": "«Что? Где? Когда?»",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "13:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Отдел патентно-технической и экологической информации",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/kluby/tverskoy-klub-chto-gde-kogda/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "5d9ccdb6b8",
-   "title": "Лекция «Как Волга стала главной рекой России»",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "14:00",
-   "category": "Лекции и встречи",
-   "place": "«Рельсы», ул. Трехсвятская, 18а",
-   "price": "650 ₽ / 455 ₽ льготный",
-   "url": "https://vk.ru/wall-19087605_10938",
-   "also": [],
-   "source": "therails"
-  },
-  {
-   "id": "943da46707",
-   "title": "Музыкальная культура народов России",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "15:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Зал нотно-музыкальной литературы",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261129/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "ad836b8438",
-   "title": "Свет сердца",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "15:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Актовый зал",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261129-1/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "f79b74c397",
-   "title": "Музыкальный спектакль «Преображение»",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "17:00",
-   "category": "Театр",
-   "place": "Культурный центр «Боголюбский»",
-   "price": null,
-   "url": "https://vk.ru/wall-188259486_7974",
-   "also": [],
-   "source": "bogolyubsky_cc"
-  },
-  {
-   "id": "f51e39d0d9",
-   "title": "Посадить дерево",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "17:00",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2555",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "790b55fd2c",
-   "title": "Фильм «было не было»",
-   "date": "2026-11-29",
+   "id": "3e498f1e71",
+   "title": "Шахматный клуб",
+   "date": "2026-11-30",
    "end": null,
    "time": "18:00",
-   "category": "Кино",
+   "category": "Мастер-классы",
    "place": "Рельсы",
-   "price": "450 ₽",
-   "url": "https://therails.cc/",
-   "also": [
-    "https://vk.ru/wall-19087605_10929"
-   ],
+   "price": null,
+   "url": "https://forms.gle/kFLB7U668DTHTWRc8",
+   "also": [],
    "source": "therails.cc"
   },
   {
-   "id": "7027a2d898",
-   "title": "Массовое катание",
-   "date": "2026-11-29",
+   "id": "cdb6d79666",
+   "title": "Старуха",
+   "date": "2026-11-30",
    "end": null,
-   "time": "19:00",
-   "category": "Прочее",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "url": "https://tver.kassir.ru/sport/massovoe-katanie-1",
+   "time": "19:30",
+   "category": "Театр",
+   "place": "Камерный театр Тверь",
+   "price": null,
+   "url": "https://tver.qtickets.events/271852-spektakl-starukha",
    "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "4a78f12f3e",
-   "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "19:00",
-   "category": "Прочее",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "b4fa52848b",
-   "title": "Хиты русского рока при свечах в исполнении вокального дуэта",
-   "date": "2026-11-29",
-   "end": null,
-   "time": "21:30",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "400 ₽",
-   "url": "https://tver.kassir.ru/koncert/hityi-russkogo-roka-pri-svechah-v-ispolnenii-vokalnogo-dueta#6797483",
-   "also": [],
-   "source": "tver.kassir.ru"
+   "source": "teatr-afisha"
   },
   {
    "id": "95fe825e17",
@@ -229,19 +58,6 @@
    "source": "mtbtver"
   },
   {
-   "id": "a0f8a68577",
-   "title": "Выставка «Диалог»",
-   "date": "2026-10-31",
-   "end": "2026-12-06",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Галерея пейзажа им. Е.И. Зверькова",
-   "price": null,
-   "url": "https://vk.ru/wall-35652362_18183",
-   "also": [],
-   "source": "tvergallery"
-  },
-  {
    "id": "f36df349ae",
    "title": "Выставка «Искусство Северного Ренессанса» из коллекции М. Е. Перченко",
    "date": "2026-11-17",
@@ -255,141 +71,9 @@
    "source": "tvergallery"
   },
   {
-   "id": "66afdef265",
-   "title": "Выставка Диалог",
-   "date": "2026-10-30",
-   "end": "2026-12-06",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Галерея пейзажа им. Е.И. Зверькова",
-   "price": null,
-   "url": "https://vk.ru/wall-223061401_972",
-   "also": [],
-   "source": "club223061401"
-  },
-  {
-   "id": "c86c4d42cf",
-   "title": "Единым духом мы сильны",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202611-08/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "cc9f5b12f1",
-   "title": "Из цикла «Колесо истории: от Руси до России»",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202611-06/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "3dde0fa6ee",
-   "title": "К 130-летию со дня рождения русского прозаика, драматурга Е.Л. Шварца",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202610-04/",
-   "also": [
-    "https://tverlib.ru/ru/event/vistavki/202611-02/"
-   ],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "935287beb0",
-   "title": "Мыслители прошлого",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/201611-12/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "7ebbde105c",
-   "title": "Никогда не поздно",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202611-09/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "a5c8fb8095",
-   "title": "Новые книги патентно-технического отдела",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202611-1/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "4d813b2b09",
-   "title": "Продолжение",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202611-10/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "55fc5583ba",
-   "title": "Сергей Меркуров: голос соцреализма в скульптуре",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202611-07/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "1323547b8d",
-   "title": "Собиратель русского языка",
-   "date": "2026-11-29",
-   "end": null,
-   "time": null,
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202611-11/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "3d6618e9b5",
+   "id": "6ce27a102d",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "end": null,
    "time": "09:00",
    "category": "Выставки и экскурсии",
@@ -398,58 +82,6 @@
    "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
    "also": [],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "3e498f1e71",
-   "title": "Шахматный клуб",
-   "date": "2026-11-30",
-   "end": null,
-   "time": "18:00",
-   "category": "Мастер-классы",
-   "place": "Рельсы",
-   "price": null,
-   "url": "https://forms.gle/kFLB7U668DTHTWRc8",
-   "also": [],
-   "source": "therails.cc"
-  },
-  {
-   "id": "cc9478cf4e",
-   "title": "Гала-концерт звезд московского балета",
-   "date": "2026-11-30",
-   "end": null,
-   "time": "19:00",
-   "category": "Театр",
-   "place": "ДК Металлист",
-   "price": "1000 ₽",
-   "url": "https://tver.kassir.ru/teatr/gala-kontsert-zvezd-moskovskogo-baleta",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "cdb6d79666",
-   "title": "Старуха",
-   "date": "2026-11-30",
-   "end": null,
-   "time": "19:30",
-   "category": "Театр",
-   "place": "Камерный театр Тверь",
-   "price": null,
-   "url": "https://vk.com/wall-235332943_561",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "34ebbe7727",
-   "title": "Гала-концерт Звезды Московского балета",
-   "date": "2026-11-30",
-   "end": null,
-   "time": "22:00",
-   "category": "Театр",
-   "place": "ДК \"Металлист\"",
-   "price": "от 1000 ₽",
-   "url": "https://www.koncerttver.ru/afisha/gala-kontsert-zvezdy-moskovskogo-baleta/",
-   "also": [],
-   "source": "koncerttver.ru"
   },
   {
    "id": "f158ac5e62",
@@ -478,6 +110,19 @@
    "source": "tver.kassir.ru"
   },
   {
+   "id": "be82958b68",
+   "title": "Колдовство и политика",
+   "date": "2026-12-01",
+   "end": null,
+   "time": "15:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Славянский зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261201/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "29fe253f62",
    "title": "Щелкунчик. Ожившая сказка. Балет при свечах с 3D-декорациями",
    "date": "2026-12-01",
@@ -485,7 +130,7 @@
    "time": "17:00",
    "category": "Театр",
    "place": "Киноконцертный зал Панорама",
-   "price": "1900 ₽",
+   "price": "2600 ₽",
    "url": "https://tver.kassir.ru/teatr/schelkunchik-ojivshaya-skazka-balet-pri-svechah-s-3d-dekoratsiyami",
    "also": [],
    "source": "tver.kassir.ru"
@@ -515,6 +160,19 @@
    "url": "https://dkproletarka.ru/afisha/kontsert-kaver-gruppy-voyazh-pesni-vmeste-s-druzyami/",
    "also": [],
    "source": "dkproletarka.ru"
+  },
+  {
+   "id": "07d691f347",
+   "title": "Две Олимпиады – две эпохи: Москва 1980 и Сочи 2014",
+   "date": "2026-12-02",
+   "end": null,
+   "time": "10:00",
+   "category": "Выставки и экскурсии",
+   "place": "Библиотека Горького, Деловой информационный центр",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261202/",
+   "also": [],
+   "source": "tverlib.ru"
   },
   {
    "id": "bba42a74ef",
@@ -831,19 +489,6 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "fd69cd4212",
-   "title": "Афганистан. Один и без оружия",
-   "date": "2026-12-05",
-   "end": null,
-   "time": "14:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Зал искусств",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261205/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
    "id": "a08d555ef8",
    "title": "Хор на Рельсах. Поём новогодний мэшап",
    "date": "2026-12-05",
@@ -857,6 +502,19 @@
    "source": "therails.cc"
   },
   {
+   "id": "24b78a9b36",
+   "title": "Synthwave – лекция о жанре",
+   "date": "2026-12-05",
+   "end": null,
+   "time": "15:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Зал нотно-музыкальной литературы",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261205-2/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "a2c549bbd5",
    "title": "(НЕ)Идеальные заложники",
    "date": "2026-12-05",
@@ -866,6 +524,19 @@
    "place": "Театр Париж",
    "price": null,
    "url": "https://vk.com/wall-206028351_7674",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "a1bd400d43",
+   "title": "День рождения «Быстрого театра",
+   "date": "2026-12-05",
+   "end": null,
+   "time": "17:00",
+   "category": "Концерты и музыка",
+   "place": "Быстрый театр",
+   "price": "600 ₽",
+   "url": "https://vk.com/wall-146146577_4095",
    "also": [],
    "source": "teatr-afisha"
   },
@@ -911,19 +582,17 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "0dbc3b3178",
-   "title": "Оркестр Cagmo: Симфония Линкин Парк при свечах",
+   "id": "83b8a4da04",
+   "title": "Поговорим о романе «Школа для дураков» Саши Соколова",
    "date": "2026-12-05",
    "end": null,
    "time": "18:00",
-   "category": "Концерты и музыка",
-   "place": "Киноконцертный зал Панорама",
-   "price": "1900 ₽",
-   "url": "https://tver.kassir.ru/koncert/orkestr-cagmo-simfoniya-linkin-park-28",
-   "also": [
-    "https://tver.kassir.ru/koncert/orkestr-cagmo-simfoniya-linkin-park-28#6277165"
-   ],
-   "source": "tver.kassir.ru"
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Славянский зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261205-1/",
+   "also": [],
+   "source": "tverlib.ru"
   },
   {
    "id": "87958598c6",
@@ -962,6 +631,21 @@
    "price": "2500 ₽",
    "url": "https://tver.kassir.ru/teatr/gdk-torjok/notr-dam-de-pari-romeo-i-djuletta-gtorjok_2026-12-05",
    "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "9e6584c7f3",
+   "title": "Оркестр Cagmo: Симфония Линкин Парк при свечах",
+   "date": "2026-12-05",
+   "end": null,
+   "time": "19:00",
+   "category": "Концерты и музыка",
+   "place": "Киноконцертный зал Панорама",
+   "price": "1900 ₽",
+   "url": "https://tver.kassir.ru/koncert/orkestr-cagmo-simfoniya-linkin-park-28",
+   "also": [
+    "https://tver.kassir.ru/koncert/orkestr-cagmo-simfoniya-linkin-park-28#6277165"
+   ],
    "source": "tver.kassir.ru"
   },
   {
@@ -1069,6 +753,19 @@
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
+  },
+  {
+   "id": "a4f5ba62d5",
+   "title": "Художник Виктор Борисов-Мусатов",
+   "date": "2026-12-06",
+   "end": null,
+   "time": "13:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Зал искусств",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261206/",
+   "also": [],
+   "source": "tverlib.ru"
   },
   {
    "id": "cbb2ae59fa",
@@ -1190,18 +887,16 @@
    "source": "dkproletarka.ru"
   },
   {
-   "id": "cdd6a501e2",
-   "title": "Щелкунчик. Балет",
+   "id": "fd3e564274",
+   "title": "Щелкунчик",
    "date": "2026-12-07",
    "end": null,
    "time": "19:00",
    "category": "Театр",
    "place": "ДК Пролетарка",
    "price": "1400 ₽",
-   "url": "https://tver.kassir.ru/teatr/schelkunchik-balet-35",
-   "also": [
-    "https://tver.kassir.ru/teatr/schelkunchik-balet-35#3932100"
-   ],
+   "url": "https://tver.kassir.ru/teatr/schelkunchik-balet-35#3932100",
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1259,6 +954,19 @@
    "source": "koncerttver.ru"
   },
   {
+   "id": "cd278e03f4",
+   "title": "Лекция о жанре - Industrial Rock",
+   "date": "2026-12-08",
+   "end": null,
+   "time": "21:30",
+   "category": "Лекции и встречи",
+   "place": "Клуб Биг Бен",
+   "price": "10 ₽",
+   "url": "https://tver.kassir.ru/obrazovanie/klub-big-ben/lektsiya-o-janre----industrial-rock_2026-12-08",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
    "id": "6a7a63cbf4",
    "title": "Филипп Киркоров",
    "date": "2026-12-08",
@@ -1279,7 +987,7 @@
    "time": "19:00",
    "category": "Концерты и музыка",
    "place": "Клуб Биг Бен",
-   "price": "900 ₽",
+   "price": "1100 ₽",
    "url": "https://tver.kassir.ru/koncert/evgeniya-onegina-2#6813903",
    "also": [],
    "source": "tver.kassir.ru"
@@ -1350,6 +1058,19 @@
    "source": "koncerttver.ru"
   },
   {
+   "id": "6954c8f3f5",
+   "title": "Золотая тыква",
+   "date": "2026-12-11",
+   "end": null,
+   "time": "17:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Актовый зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261211/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "ecc60ded0e",
    "title": "Взрослые игры",
    "date": "2026-12-11",
@@ -1361,6 +1082,19 @@
    "url": "https://tver.kassir.ru/teatr/vzroslyie-igryi-16",
    "also": [],
    "source": "tver.kassir.ru"
+  },
+  {
+   "id": "bf911a2a7a",
+   "title": "Идеальная свадьба",
+   "date": "2026-12-11",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "Театр Париж",
+   "price": null,
+   "url": "https://teatrparis.ru",
+   "also": [],
+   "source": "teatr-afisha"
   },
   {
    "id": "19ea4ce420",
@@ -1471,6 +1205,19 @@
    "source": "lectory2.ru"
   },
   {
+   "id": "aef9d92bd1",
+   "title": "Идеальная свадьба",
+   "date": "2026-12-12",
+   "end": null,
+   "time": "17:00",
+   "category": "Театр",
+   "place": "Театр Париж",
+   "price": null,
+   "url": "https://teatrparis.ru",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
    "id": "5c34ad9bed",
    "title": "Группа \"Чёрный Обелиск\"",
    "date": "2026-12-12",
@@ -1539,6 +1286,71 @@
    "url": "https://www.koncerttver.ru/afisha/svidanie-vslepuyu-05-129901/",
    "also": [],
    "source": "koncerttver.ru"
+  },
+  {
+   "id": "8aae87bd10",
+   "title": "Турнир по нардам",
+   "date": "2026-12-13",
+   "end": null,
+   "time": "11:00",
+   "category": "Мастер-классы",
+   "place": "Рельсы",
+   "price": null,
+   "url": "https://forms.gle/hu5pSRz6y3KuSmjJ8",
+   "also": [],
+   "source": "therails.cc"
+  },
+  {
+   "id": "0055224fcc",
+   "title": "Новый год в Тверской Карелии",
+   "date": "2026-12-13",
+   "end": null,
+   "time": "12:00",
+   "category": "Лекции и встречи",
+   "place": null,
+   "price": "3900 ₽",
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
+  },
+  {
+   "id": "e28a659e73",
+   "title": "Михаил Светлов «Стихи о Лизе Чайкиной». Реконструкция поэмы 1942 г.",
+   "date": "2026-12-13",
+   "end": null,
+   "time": "16:00",
+   "category": "Кино",
+   "place": "Библиотека Горького, Славянский зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261213/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "37c4efcc64",
+   "title": "Трибьют Сектор Газа от группы \"Черный Вторник\"",
+   "date": "2026-12-13",
+   "end": null,
+   "time": "18:00",
+   "category": "Концерты и музыка",
+   "place": "Клуб Биг Бен",
+   "price": "1200 ₽",
+   "url": "https://tver.kassir.ru/koncert/tribyut-sektor-gaza-ot-gruppyi-chernyiy-vtornik#6813925",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "1175250c20",
+   "title": "Фильм «Песни джиннов»",
+   "date": "2026-12-13",
+   "end": null,
+   "time": "18:00",
+   "category": "Кино",
+   "place": "Рельсы",
+   "price": "450 ₽",
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc"
   }
  ]
 }
