@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T22:39:11+03:00",
+ "generated_at": "2026-12-02T06:21:33+03:00",
  "window": {
-  "start": "2026-11-30",
-  "end": "2026-12-13"
+  "start": "2026-12-02",
+  "end": "2026-12-15"
  },
  "categories": [
   "Театр",
@@ -19,30 +19,108 @@
  "failed_sources": [],
  "events": [
   {
-   "id": "3e498f1e71",
-   "title": "Шахматный клуб",
-   "date": "2026-11-30",
+   "id": "400e618f7b",
+   "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
+   "date": "2026-12-02",
    "end": null,
-   "time": "18:00",
-   "category": "Мастер-классы",
-   "place": "Рельсы",
-   "price": null,
-   "url": "https://forms.gle/kFLB7U668DTHTWRc8",
+   "time": "09:00",
+   "category": "Выставки и экскурсии",
+   "place": "Мемориальный комплекс \"Медное\"",
+   "price": "550 ₽",
+   "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
    "also": [],
-   "source": "therails.cc"
+   "source": "tver.kassir.ru"
   },
   {
-   "id": "cdb6d79666",
-   "title": "Старуха",
-   "date": "2026-11-30",
+   "id": "008e59f098",
+   "title": "Во имя тебя, Родина! Выставка",
+   "date": "2026-12-02",
    "end": null,
-   "time": "19:30",
-   "category": "Театр",
-   "place": "Камерный театр Тверь",
+   "time": "10:00",
+   "category": "Выставки и экскурсии",
+   "place": "Тверской областной дом народного творчества",
+   "price": "бесплатно",
+   "url": "https://tver.kassir.ru/muzey/vo-imya-tebya-rodina-vyistavka",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "3dfc477d90",
+   "title": "Искусство современной вышивки. Всероссийская выставка",
+   "date": "2026-12-02",
+   "end": null,
+   "time": "10:00",
+   "category": "Выставки и экскурсии",
+   "place": "Тверской областной дом народного творчества",
+   "price": "бесплатно",
+   "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "bba42a74ef",
+   "title": "Физика, которая удивляет",
+   "date": "2026-12-02",
+   "end": null,
+   "time": "10:00",
+   "category": "Детям",
+   "place": "Эксперимент Лэнд",
+   "price": "500 ₽",
+   "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "344d15a784",
+   "title": "Две Олимпиады – две эпохи: Москва 1980 и Сочи 2014",
+   "date": "2026-12-02",
+   "end": null,
+   "time": "11:00",
+   "category": "Выставки и экскурсии",
+   "place": "Библиотека Горького, Деловой информационный центр",
    "price": null,
-   "url": "https://tver.qtickets.events/271852-spektakl-starukha",
+   "url": "https://tverlib.ru/ru/event/2026/20261202/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "26461d3ffc",
+   "title": "Следуй за лисьим хвостом",
+   "date": "2026-12-02",
+   "end": null,
+   "time": "14:00",
+   "category": "Театр",
+   "place": "Тверской ТЮЗ",
+   "price": null,
+   "url": "https://quicktickets.ru/tver-tuz/s2563",
    "also": [],
    "source": "teatr-afisha"
+  },
+  {
+   "id": "1a34d7373b",
+   "title": "Щелкунчик. Ожившая сказка. Балет при свечах с 3D-декорациями",
+   "date": "2026-12-02",
+   "end": null,
+   "time": "17:00",
+   "category": "Театр",
+   "place": "Киноконцертный зал Панорама",
+   "price": "2600 ₽",
+   "url": "https://tver.kassir.ru/teatr/schelkunchik-ojivshaya-skazka-balet-pri-svechah-s-3d-dekoratsiyami",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "c3dc25be51",
+   "title": "Тысяча пельменей",
+   "date": "2026-12-02",
+   "end": null,
+   "time": "19:00",
+   "category": "Лекции и встречи",
+   "place": "Тверь",
+   "price": "2300 ₽",
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
   },
   {
    "id": "95fe825e17",
@@ -69,175 +147,6 @@
    "url": "https://vk.ru/wall-35652362_18238",
    "also": [],
    "source": "tvergallery"
-  },
-  {
-   "id": "6ce27a102d",
-   "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-01",
-   "end": null,
-   "time": "09:00",
-   "category": "Выставки и экскурсии",
-   "place": "Мемориальный комплекс \"Медное\"",
-   "price": "550 ₽",
-   "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "f158ac5e62",
-   "title": "Во имя тебя, Родина! Выставка",
-   "date": "2026-12-01",
-   "end": null,
-   "time": "10:00",
-   "category": "Выставки и экскурсии",
-   "place": "Тверской областной дом народного творчества",
-   "price": "бесплатно",
-   "url": "https://tver.kassir.ru/muzey/vo-imya-tebya-rodina-vyistavka",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "e06693c06a",
-   "title": "Искусство современной вышивки. Всероссийская выставка",
-   "date": "2026-12-01",
-   "end": null,
-   "time": "10:00",
-   "category": "Выставки и экскурсии",
-   "place": "Тверской областной дом народного творчества",
-   "price": "бесплатно",
-   "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "be82958b68",
-   "title": "Колдовство и политика",
-   "date": "2026-12-01",
-   "end": null,
-   "time": "15:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Славянский зал",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261201/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "29fe253f62",
-   "title": "Щелкунчик. Ожившая сказка. Балет при свечах с 3D-декорациями",
-   "date": "2026-12-01",
-   "end": null,
-   "time": "17:00",
-   "category": "Театр",
-   "place": "Киноконцертный зал Панорама",
-   "price": "2600 ₽",
-   "url": "https://tver.kassir.ru/teatr/schelkunchik-ojivshaya-skazka-balet-pri-svechah-s-3d-dekoratsiyami",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "5f5a087982",
-   "title": "Кинопоказы рамках IX Международного православного кинофестиваля «РУССКОЕ СЕРДЦЕ»",
-   "date": "2026-12-01",
-   "end": null,
-   "time": null,
-   "category": "Кино",
-   "place": "ДК «Пролетарка»",
-   "price": null,
-   "url": "https://dkproletarka.ru/afisha/kinopokazy-ramkakh-ix-mezhdunarodnogo-pravoslavnogo-kinofestivalya-russkoe-serdtse/",
-   "also": [],
-   "source": "dkproletarka.ru"
-  },
-  {
-   "id": "16bc616acc",
-   "title": "Концерт кавер-группы «ВОЯЖ» «Песни вместе с друзьями»",
-   "date": "2026-12-01",
-   "end": null,
-   "time": null,
-   "category": "Концерты и музыка",
-   "place": "ДК «Пролетарка»",
-   "price": null,
-   "url": "https://dkproletarka.ru/afisha/kontsert-kaver-gruppy-voyazh-pesni-vmeste-s-druzyami/",
-   "also": [],
-   "source": "dkproletarka.ru"
-  },
-  {
-   "id": "07d691f347",
-   "title": "Две Олимпиады – две эпохи: Москва 1980 и Сочи 2014",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "10:00",
-   "category": "Выставки и экскурсии",
-   "place": "Библиотека Горького, Деловой информационный центр",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261202/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "bba42a74ef",
-   "title": "Физика, которая удивляет",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "10:00",
-   "category": "Детям",
-   "place": "Эксперимент Лэнд",
-   "price": "500 ₽",
-   "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "26461d3ffc",
-   "title": "Следуй за лисьим хвостом",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "14:00",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2563",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "f610619b4a",
-   "title": "Павел Кашин. Акустика: скрипка и гитара",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "18:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "2600 ₽",
-   "url": "https://tver.kassir.ru/koncert/pavel-kashin-akustika-skripka-i-gitara#5435334",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "c3dc25be51",
-   "title": "Тысяча пельменей",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "19:00",
-   "category": "Лекции и встречи",
-   "place": "Тверь",
-   "price": "2300 ₽",
-   "url": "https://lectory2.ru/",
-   "also": [],
-   "source": "lectory2.ru"
-  },
-  {
-   "id": "82dfe936a3",
-   "title": "Дерби Большого Джема",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "21:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "10 ₽",
-   "url": "https://tver.kassir.ru/koncert/derbi-bolshogo-djema#6813880",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "932e05d308",
@@ -273,21 +182,8 @@
    "time": "19:00",
    "category": "Театр",
    "place": "ДК Пролетарка",
-   "price": "2000 ₽",
+   "price": "1500 ₽",
    "url": "https://tver.kassir.ru/teatr/dinastii-3",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "c4ab52f99a",
-   "title": "Анастасия Ипполитова и Квартет Александра Красоткина \"Jazz in December After Dark\"",
-   "date": "2026-12-03",
-   "end": null,
-   "time": "21:30",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "500 ₽",
-   "url": "https://tver.kassir.ru/koncert/nochnoy-saksofon-pri-svechah-ot-aleksandra-krasotkina-1#5432222",
    "also": [],
    "source": "tver.kassir.ru"
   },
@@ -331,19 +227,6 @@
    "url": "https://quicktickets.ru/tver-tuz/s2564",
    "also": [],
    "source": "teatr-afisha"
-  },
-  {
-   "id": "1fa758b518",
-   "title": "Пляж и Робокот",
-   "date": "2026-12-04",
-   "end": null,
-   "time": "18:30",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "800 ₽",
-   "url": "https://tver.kassir.ru/koncert/plyaj-i-robokot#6813900",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "04cf65ba0f",
@@ -396,19 +279,6 @@
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
-  },
-  {
-   "id": "0ae89ed294",
-   "title": "Female power. Мировые хиты: Женский взгляд",
-   "date": "2026-12-04",
-   "end": null,
-   "time": "22:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "1000 ₽",
-   "url": "https://tver.kassir.ru/koncert/female-power-mirovyie-hityi-jenskiy-vzglyad#6813902",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "64d2eff280",
@@ -502,6 +372,19 @@
    "source": "therails.cc"
   },
   {
+   "id": "4bc61427d5",
+   "title": "«Путь Челябинска к современному общественному транспорту»",
+   "date": "2026-12-05",
+   "end": null,
+   "time": "14:30",
+   "category": "Лекции и встречи",
+   "place": "Рельсы",
+   "price": null,
+   "url": "https://forms.gle/Buq5sXH8UymXojVc7",
+   "also": [],
+   "source": "therails.cc"
+  },
+  {
    "id": "24b78a9b36",
    "title": "Synthwave – лекция о жанре",
    "date": "2026-12-05",
@@ -554,19 +437,6 @@
    "source": "teatr-afisha"
   },
   {
-   "id": "119fae7926",
-   "title": "Михаил Жигачёв и Павел Полянин. Вечер на двоих",
-   "date": "2026-12-05",
-   "end": null,
-   "time": "17:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "600 ₽",
-   "url": "https://tver.kassir.ru/koncert/mihail-jigachyov-i-pavel-polyanin-vecher-na-dvoih#5734147",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "0989f18711",
    "title": "Щелкунчик",
    "date": "2026-12-05",
@@ -576,9 +446,7 @@
    "place": "ДК Металлист",
    "price": "1400 ₽",
    "url": "https://tver.kassir.ru/teatr/schelkunchik-balet",
-   "also": [
-    "https://tver.kassir.ru/teatr/schelkunchik-balet#4561612"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -643,9 +511,7 @@
    "place": "Киноконцертный зал Панорама",
    "price": "1900 ₽",
    "url": "https://tver.kassir.ru/koncert/orkestr-cagmo-simfoniya-linkin-park-28",
-   "also": [
-    "https://tver.kassir.ru/koncert/orkestr-cagmo-simfoniya-linkin-park-28#6277165"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -688,19 +554,6 @@
     "https://dkproletarka.ru/afisha/komediya-muzh-moey-zheny/"
    ],
    "source": "koncerttver.ru"
-  },
-  {
-   "id": "c1d21509be",
-   "title": "Трибьют AC/DC",
-   "date": "2026-12-05",
-   "end": null,
-   "time": "22:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "1000 ₽",
-   "url": "https://tver.kassir.ru/koncert/tribyut-acdc-ot-moscow-rock-revival#5734294",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "6e477fa3fe",
@@ -842,9 +695,7 @@
    "place": "ДК Пролетарка",
    "price": "1800 ₽",
    "url": "https://tver.kassir.ru/koncert/concord-orchestra-simfonicheskie-hityi-koleso-lyubvi-14",
-   "also": [
-    "https://tver.kassir.ru/koncert/concord-orchestra-simfonicheskie-hityi-koleso-lyubvi-14#4167623"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -885,19 +736,6 @@
    "url": "https://dkproletarka.ru/afisha/simfonicheskie-khity-koleso-lyubvi-concord/",
    "also": [],
    "source": "dkproletarka.ru"
-  },
-  {
-   "id": "fd3e564274",
-   "title": "Щелкунчик",
-   "date": "2026-12-07",
-   "end": null,
-   "time": "19:00",
-   "category": "Театр",
-   "place": "ДК Пролетарка",
-   "price": "1400 ₽",
-   "url": "https://tver.kassir.ru/teatr/schelkunchik-balet-35#3932100",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "4a464f72ef",
@@ -954,19 +792,6 @@
    "source": "koncerttver.ru"
   },
   {
-   "id": "cd278e03f4",
-   "title": "Лекция о жанре - Industrial Rock",
-   "date": "2026-12-08",
-   "end": null,
-   "time": "21:30",
-   "category": "Лекции и встречи",
-   "place": "Клуб Биг Бен",
-   "price": "10 ₽",
-   "url": "https://tver.kassir.ru/obrazovanie/klub-big-ben/lektsiya-o-janre----industrial-rock_2026-12-08",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "6a7a63cbf4",
    "title": "Филипп Киркоров",
    "date": "2026-12-08",
@@ -980,32 +805,6 @@
    "source": "koncerttver.ru"
   },
   {
-   "id": "efd8c49c8e",
-   "title": "Евгения Онегина",
-   "date": "2026-12-09",
-   "end": null,
-   "time": "19:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "1100 ₽",
-   "url": "https://tver.kassir.ru/koncert/evgeniya-onegina-2#6813903",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "bb8a5723e0",
-   "title": "ТИПА КОНЦЕРТ: ХЗGroup + \"Хотела как лучше\"",
-   "date": "2026-12-09",
-   "end": null,
-   "time": "21:30",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "10 ₽",
-   "url": "https://tver.kassir.ru/koncert/hzgroup--hotela-kak-luchshe#6813918",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "cad06874d4",
    "title": "Группа Нэнси",
    "date": "2026-12-10",
@@ -1013,7 +812,7 @@
    "time": "19:00",
    "category": "Концерты и музыка",
    "place": "ДК Металлист",
-   "price": "3000 ₽",
+   "price": "3500 ₽",
    "url": "https://tver.kassir.ru/koncert/dk-metallist/gruppa-nensi_2026-12-10",
    "also": [],
    "source": "tver.kassir.ru"
@@ -1030,19 +829,6 @@
    "url": "https://lectory2.ru/",
    "also": [],
    "source": "lectory2.ru"
-  },
-  {
-   "id": "e3b0c8f4d0",
-   "title": "Ночной саксофон при свечах от Александра Красоткина",
-   "date": "2026-12-10",
-   "end": null,
-   "time": "21:30",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "100 ₽",
-   "url": "https://tver.kassir.ru/koncert/nochnoy-saksofon-pri-svechah-ot-aleksandra-krasotkina-1#6813920",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "d5b02a77d7",
@@ -1106,9 +892,7 @@
    "place": "ДК Металлист",
    "price": "1500 ₽",
    "url": "https://tver.kassir.ru/koncert/nikolay-ryabuha-1",
-   "also": [
-    "https://tver.kassir.ru/koncert/nikolay-ryabuha-1#6919829"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1179,6 +963,19 @@
    "source": "koncerttver.ru"
   },
   {
+   "id": "c24ab30ec6",
+   "title": "Калинин. Память. Победа",
+   "date": "2026-12-12",
+   "end": null,
+   "time": "12:00",
+   "category": "Детям",
+   "place": "Библиотека Горького, Актовый зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261212/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "0a28b1d168",
    "title": "Какие песни, такие и мы. \nКраткая история российской поп-музыки",
    "date": "2026-12-12",
@@ -1218,21 +1015,6 @@
    "source": "teatr-afisha"
   },
   {
-   "id": "5c34ad9bed",
-   "title": "Группа \"Чёрный Обелиск\"",
-   "date": "2026-12-12",
-   "end": null,
-   "time": "18:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "2000 ₽",
-   "url": "https://tver.kassir.ru/koncert/gruppa-chyornyiy-obelisk",
-   "also": [
-    "https://tver.kassir.ru/koncert/gruppa-chyornyiy-obelisk#6813922"
-   ],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "943a03b117",
    "title": "Стендап: Давид Погосян, Оливия Кальпонне, Амир Шамсиев",
    "date": "2026-12-12",
@@ -1260,19 +1042,6 @@
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
-  },
-  {
-   "id": "d217d9030b",
-   "title": "Тверь-Метал-Фест",
-   "date": "2026-12-12",
-   "end": null,
-   "time": "21:30",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "400 ₽",
-   "url": "https://tver.kassir.ru/koncert/tver-metal-fest#6813923",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "da5a1cb839",
@@ -1327,19 +1096,6 @@
    "source": "tverlib.ru"
   },
   {
-   "id": "37c4efcc64",
-   "title": "Трибьют Сектор Газа от группы \"Черный Вторник\"",
-   "date": "2026-12-13",
-   "end": null,
-   "time": "18:00",
-   "category": "Концерты и музыка",
-   "place": "Клуб Биг Бен",
-   "price": "1200 ₽",
-   "url": "https://tver.kassir.ru/koncert/tribyut-sektor-gaza-ot-gruppyi-chernyiy-vtornik#6813925",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "1175250c20",
    "title": "Фильм «Песни джиннов»",
    "date": "2026-12-13",
@@ -1351,6 +1107,62 @@
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
+  },
+  {
+   "id": "63cbe61b84",
+   "title": "Грохотов и его компания",
+   "date": "2026-12-14",
+   "end": null,
+   "time": "15:00",
+   "category": "Театр",
+   "place": "ДК «Пролетарка»",
+   "price": "250 ₽",
+   "url": "https://www.koncerttver.ru/afisha/grokhotov-i-ego-kompaniya/",
+   "also": [
+    "https://dkproletarka.ru/afisha/spektakl-grokhotov-i-ego-kompaniya26/"
+   ],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "d400b461e8",
+   "title": "Ансамбль ВДВ России «Голубые береты» с юбилейной программой 40 лет",
+   "date": "2026-12-14",
+   "end": null,
+   "time": "22:00",
+   "category": "Прочее",
+   "place": "ДК \"Металлист\"",
+   "price": "от 1600 ₽",
+   "url": "https://www.koncerttver.ru/afisha/ansambl-vdv-rossii-golubye-berety-s-yubileynoy-programmoy-40-let/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "629c54034d",
+   "title": "Философский клуб: от антропологии к эволюционизму",
+   "date": "2026-12-15",
+   "end": null,
+   "time": "17:00",
+   "category": "Мастер-классы",
+   "place": "Рельсы",
+   "price": "300 ₽",
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc"
+  },
+  {
+   "id": "4135e11bbb",
+   "title": "Классический балет Щелкунчик",
+   "date": "2026-12-15",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "ККЗ \"Панорама\"",
+   "price": "от 1800 ₽",
+   "url": "https://www.koncerttver.ru/afisha/klassicheskiy-balet-shchelkunchik/",
+   "also": [
+    "https://tver.kassir.ru/teatr/schelkunchik-klassicheskiy-balet"
+   ],
+   "source": "koncerttver.ru"
   }
  ]
 }
