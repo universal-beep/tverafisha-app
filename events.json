@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T06:21:33+03:00",
+ "generated_at": "2026-12-03T11:03:25+03:00",
  "window": {
-  "start": "2026-12-02",
-  "end": "2026-12-15"
+  "start": "2026-12-03",
+  "end": "2026-12-16"
  },
  "categories": [
   "Театр",
@@ -19,9 +19,9 @@
  "failed_sources": [],
  "events": [
   {
-   "id": "400e618f7b",
+   "id": "2c127d890a",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "end": null,
    "time": "09:00",
    "category": "Выставки и экскурсии",
@@ -32,9 +32,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "008e59f098",
+   "id": "86db776461",
    "title": "Во имя тебя, Родина! Выставка",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -45,9 +45,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "3dfc477d90",
+   "id": "b513a0b396",
    "title": "Искусство современной вышивки. Всероссийская выставка",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -58,9 +58,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "bba42a74ef",
+   "id": "6ae4bde6e1",
    "title": "Физика, которая удивляет",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "end": null,
    "time": "10:00",
    "category": "Детям",
@@ -69,84 +69,6 @@
    "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
    "also": [],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "344d15a784",
-   "title": "Две Олимпиады – две эпохи: Москва 1980 и Сочи 2014",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "11:00",
-   "category": "Выставки и экскурсии",
-   "place": "Библиотека Горького, Деловой информационный центр",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261202/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "26461d3ffc",
-   "title": "Следуй за лисьим хвостом",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "14:00",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2563",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "1a34d7373b",
-   "title": "Щелкунчик. Ожившая сказка. Балет при свечах с 3D-декорациями",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "17:00",
-   "category": "Театр",
-   "place": "Киноконцертный зал Панорама",
-   "price": "2600 ₽",
-   "url": "https://tver.kassir.ru/teatr/schelkunchik-ojivshaya-skazka-balet-pri-svechah-s-3d-dekoratsiyami",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "c3dc25be51",
-   "title": "Тысяча пельменей",
-   "date": "2026-12-02",
-   "end": null,
-   "time": "19:00",
-   "category": "Лекции и встречи",
-   "place": "Тверь",
-   "price": "2300 ₽",
-   "url": "https://lectory2.ru/",
-   "also": [],
-   "source": "lectory2.ru"
-  },
-  {
-   "id": "95fe825e17",
-   "title": "Выставка «Ай да пряник, вкусен да сладок!»",
-   "date": "2026-11-17",
-   "end": "2026-12-27",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музей тверского быта / библиотека им. П. А. Кропоткина, ул. Фурманова, 1, корп. А",
-   "price": null,
-   "url": "https://vk.ru/wall-126322582_2763",
-   "also": [],
-   "source": "mtbtver"
-  },
-  {
-   "id": "f36df349ae",
-   "title": "Выставка «Искусство Северного Ренессанса» из коллекции М. Е. Перченко",
-   "date": "2026-11-17",
-   "end": "2027-02-21",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Оранжерея Тверского императорского дворца, ул. Советская, 3",
-   "price": null,
-   "url": "https://vk.ru/wall-35652362_18238",
-   "also": [],
-   "source": "tvergallery"
   },
   {
    "id": "932e05d308",
@@ -171,6 +93,19 @@
    "place": "Центр культуры и досуга",
    "price": "бесплатно",
    "url": "https://tver.kassir.ru/detyam/narodnyie-promyislyi-vozrojdenie-traditsiy-chas-kraevedeniya",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "a202606075",
+   "title": "Щелкунчик. Ожившая сказка. Балет при свечах с 3D-декорациями",
+   "date": "2026-12-03",
+   "end": null,
+   "time": "17:00",
+   "category": "Театр",
+   "place": "Киноконцертный зал Панорама",
+   "price": "2600 ₽",
+   "url": "https://tver.kassir.ru/teatr/schelkunchik-ojivshaya-skazka-balet-pri-svechah-s-3d-dekoratsiyami",
    "also": [],
    "source": "tver.kassir.ru"
   },
@@ -201,6 +136,32 @@
     "https://dkproletarka.ru/afisha/spektakl-dinastii/"
    ],
    "source": "koncerttver.ru"
+  },
+  {
+   "id": "95fe825e17",
+   "title": "Выставка «Ай да пряник, вкусен да сладок!»",
+   "date": "2026-11-17",
+   "end": "2026-12-27",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Музей тверского быта / библиотека им. П. А. Кропоткина, ул. Фурманова, 1, корп. А",
+   "price": null,
+   "url": "https://vk.ru/wall-126322582_2763",
+   "also": [],
+   "source": "mtbtver"
+  },
+  {
+   "id": "f36df349ae",
+   "title": "Выставка «Искусство Северного Ренессанса» из коллекции М. Е. Перченко",
+   "date": "2026-11-17",
+   "end": "2027-02-21",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Оранжерея Тверского императорского дворца, ул. Советская, 3",
+   "price": null,
+   "url": "https://vk.ru/wall-35652362_18238",
+   "also": [],
+   "source": "tvergallery"
   },
   {
    "id": "08cfce7849",
@@ -474,6 +435,19 @@
    "url": "https://lectory2.ru/",
    "also": [],
    "source": "lectory2.ru"
+  },
+  {
+   "id": "45fbf76f2a",
+   "title": "Массовое катание",
+   "date": "2026-12-05",
+   "end": null,
+   "time": "18:30",
+   "category": "Прочее",
+   "place": "Спорткомплекс \"Юбилейный\"",
+   "price": "250 ₽",
+   "url": "https://tver.kassir.ru/sport/massovoe-katanie-1",
+   "also": [],
+   "source": "tver.kassir.ru"
   },
   {
    "id": "a4d1a9fc93",
@@ -805,6 +779,19 @@
    "source": "koncerttver.ru"
   },
   {
+   "id": "e44436ec52",
+   "title": "Презентация книги В.В. Васильева «Калининский фронт. Волжский прорыв. Зима 1941 года»",
+   "date": "2026-12-10",
+   "end": null,
+   "time": "12:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Славянский зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261210/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "cad06874d4",
    "title": "Группа Нэнси",
    "date": "2026-12-10",
@@ -812,7 +799,7 @@
    "time": "19:00",
    "category": "Концерты и музыка",
    "place": "ДК Металлист",
-   "price": "3500 ₽",
+   "price": "2000 ₽",
    "url": "https://tver.kassir.ru/koncert/dk-metallist/gruppa-nensi_2026-12-10",
    "also": [],
    "source": "tver.kassir.ru"
@@ -864,7 +851,7 @@
    "time": "19:00",
    "category": "Театр",
    "place": "ДК Пролетарка",
-   "price": "4500 ₽",
+   "price": "2500 ₽",
    "url": "https://tver.kassir.ru/teatr/vzroslyie-igryi-16",
    "also": [],
    "source": "tver.kassir.ru"
@@ -989,6 +976,19 @@
    "source": "therails.cc"
   },
   {
+   "id": "76fb941e20",
+   "title": "Мастерская прозы",
+   "date": "2026-12-12",
+   "end": null,
+   "time": "14:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Славянский зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261212-1/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "26b25eb647",
    "title": "Театр сатиры. Островский — Юрий Доманский",
    "date": "2026-12-12",
@@ -1083,6 +1083,19 @@
    "source": "lectory2.ru"
   },
   {
+   "id": "f88a7d4b90",
+   "title": "Классика в камерном зале",
+   "date": "2026-12-13",
+   "end": null,
+   "time": "15:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Актовый зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261213-1/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "e28a659e73",
    "title": "Михаил Светлов «Стихи о Лизе Чайкиной». Реконструкция поэмы 1942 г.",
    "date": "2026-12-13",
@@ -1163,6 +1176,58 @@
     "https://tver.kassir.ru/teatr/schelkunchik-klassicheskiy-balet"
    ],
    "source": "koncerttver.ru"
+  },
+  {
+   "id": "dd776c3301",
+   "title": "Кельтская арфа при свечах",
+   "date": "2026-12-16",
+   "end": null,
+   "time": "19:00",
+   "category": "Лекции и встречи",
+   "place": "Тверь",
+   "price": "1700 ₽",
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
+  },
+  {
+   "id": "c9da9f406d",
+   "title": "Моя жена лгунья. Наше время",
+   "date": "2026-12-16",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "ДК Металлист",
+   "price": "1200 ₽",
+   "url": "https://tver.kassir.ru/teatr/moya-jena-lgunya-nashe-vremya-1",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "950f4c4ce2",
+   "title": "Моя жена лгунья",
+   "date": "2026-12-16",
+   "end": null,
+   "time": "22:00",
+   "category": "Прочее",
+   "place": "ДК \"Металлист\"",
+   "price": "от 1200 ₽",
+   "url": "https://www.koncerttver.ru/afisha/moya-zhena-lgunya-2026/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "4e1b78933a",
+   "title": "Гала‑концерт XIX областного детско‑юношеского фестиваля патриотической песни «Отечество‑2026»",
+   "date": "2026-12-16",
+   "end": null,
+   "time": null,
+   "category": "Детям",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "url": "https://dkproletarka.ru/afisha/gala-kontsert-xix-oblastnogo-detsko-yunosheskogo-festivalya-patrioticheskoy-pesni-otechestvo-2026/",
+   "also": [],
+   "source": "dkproletarka.ru"
   }
  ]
 }
