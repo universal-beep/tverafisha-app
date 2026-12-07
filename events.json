@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T18:55:16+03:00",
+ "generated_at": "2026-12-07T23:04:52+03:00",
  "window": {
-  "start": "2026-12-06",
-  "end": "2026-12-19"
+  "start": "2026-12-07",
+  "end": "2026-12-20"
  },
  "categories": [
   "Театр",
@@ -32,123 +32,6 @@
    "source": "therails.cc"
   },
   {
-   "id": "a4f5ba62d5",
-   "title": "Художник Виктор Борисов-Мусатов",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "13:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Зал искусств",
-   "price": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261206/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "cbb2ae59fa",
-   "title": "Турнир по нардам",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "15:00",
-   "category": "Мастер-классы",
-   "place": "Рельсы",
-   "price": null,
-   "url": "https://forms.gle/hu5pSRz6y3KuSmjJ8",
-   "also": [],
-   "source": "therails.cc"
-  },
-  {
-   "id": "7f6748a11a",
-   "title": "«Как пространство города формирует наше поведение»",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "15:30",
-   "category": "Лекции и встречи",
-   "place": "Рельсы",
-   "price": null,
-   "url": "https://forms.gle/pfhNSf7EcSWGjFJNA",
-   "also": [],
-   "source": "therails.cc"
-  },
-  {
-   "id": "bc8c5216e1",
-   "title": "(НЕ)Идеальные заложники",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "17:00",
-   "category": "Театр",
-   "place": "Театр Париж",
-   "price": null,
-   "url": "https://vk.com/wall-206028351_7674",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "3c80d2d979",
-   "title": "Спектакль «Живая Красота»",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "18:00",
-   "category": "Театр",
-   "place": "ДК «Металлист», Петербургское шоссе, 39",
-   "price": null,
-   "url": "https://vk.ru/wall-212069516_5418",
-   "also": [],
-   "source": "lectory_tver"
-  },
-  {
-   "id": "9a79200ddb",
-   "title": "Фильм «Исчезновение»",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "18:30",
-   "category": "Кино",
-   "place": "Рельсы",
-   "price": "450 ₽",
-   "url": "https://therails.cc/",
-   "also": [],
-   "source": "therails.cc"
-  },
-  {
-   "id": "1a59bc209b",
-   "title": "Concord Orchestra. Симфонические хиты. Колесо любви",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "19:00",
-   "category": "Концерты и музыка",
-   "place": "ДК Пролетарка",
-   "price": "1900 ₽",
-   "url": "https://tver.kassir.ru/koncert/concord-orchestra-simfonicheskie-hityi-koleso-lyubvi-14",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "574ef00849",
-   "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "19:00",
-   "category": "Прочее",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "9de3a82b3b",
-   "title": "Симфонические хиты Колесо любви CONCORD",
-   "date": "2026-12-06",
-   "end": null,
-   "time": "22:00",
-   "category": "Концерты и музыка",
-   "place": "ДК «Пролетарка»",
-   "price": "от 2200 ₽",
-   "url": "https://www.koncerttver.ru/afisha/simfonicheskie-khity-koleso-lyubvi-concord/",
-   "also": [],
-   "source": "koncerttver.ru"
-  },
-  {
    "id": "95fe825e17",
    "title": "Выставка «Ай да пряник, вкусен да сладок!»",
    "date": "2026-11-17",
@@ -175,22 +58,22 @@
    "source": "tvergallery"
   },
   {
-   "id": "40287f7acc",
-   "title": "Шоу «Симфонические хиты» CONCORD ORCHESTRA",
-   "date": "2026-12-06",
+   "id": "7ab96f5e08",
+   "title": "Настольный теннис (для всех желающих)",
+   "date": "2026-12-08",
    "end": null,
-   "time": null,
-   "category": "Концерты и музыка",
-   "place": "ДК «Пролетарка»",
-   "price": null,
-   "url": "https://dkproletarka.ru/afisha/simfonicheskie-khity-koleso-lyubvi-concord/",
+   "time": "09:00",
+   "category": "Прочее",
+   "place": "Спорткомплекс \"Юбилейный\"",
+   "price": "250 ₽",
+   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
    "also": [],
-   "source": "dkproletarka.ru"
+   "source": "tver.kassir.ru"
   },
   {
-   "id": "7c41a7cf4d",
+   "id": "ef8f851bc9",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "end": null,
    "time": "09:00",
    "category": "Выставки и экскурсии",
@@ -199,34 +82,6 @@
    "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
    "also": [],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "cdd6a501e2",
-   "title": "Щелкунчик. Балет",
-   "date": "2026-12-07",
-   "end": null,
-   "time": "19:00",
-   "category": "Театр",
-   "place": "ДК Пролетарка",
-   "price": "1400 ₽",
-   "url": "https://tver.kassir.ru/teatr/schelkunchik-balet-35",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "4a464f72ef",
-   "title": "Щелкунчик",
-   "date": "2026-12-07",
-   "end": null,
-   "time": "22:00",
-   "category": "Театр",
-   "place": "ДК «Пролетарка»",
-   "price": "от 1400 ₽",
-   "url": "https://www.koncerttver.ru/afisha/shchelkunchik-2026/",
-   "also": [
-    "https://dkproletarka.ru/afisha/shchelkunchik26/"
-   ],
-   "source": "koncerttver.ru"
   },
   {
    "id": "79581f5424",
@@ -333,6 +188,32 @@
    "source": "tverlib.ru"
   },
   {
+   "id": "ea25733bfa",
+   "title": "Массовое катание",
+   "date": "2026-12-10",
+   "end": null,
+   "time": "18:45",
+   "category": "Прочее",
+   "place": "Спорткомплекс \"Юбилейный\"",
+   "price": "250 ₽",
+   "url": "https://tver.kassir.ru/sport/massovoe-katanie-1",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "cad06874d4",
+   "title": "Группа Нэнси",
+   "date": "2026-12-10",
+   "end": null,
+   "time": "19:00",
+   "category": "Концерты и музыка",
+   "place": "ДК Металлист",
+   "price": "3500 ₽",
+   "url": "https://tver.kassir.ru/koncert/dk-metallist/gruppa-nensi_2026-12-10",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
    "id": "733f56b853",
    "title": "Лунная гонка XXI века — Александр Хохлов",
    "date": "2026-12-10",
@@ -391,11 +272,13 @@
    "end": null,
    "time": "19:00",
    "category": "Театр",
-   "place": "Театр Париж",
-   "price": null,
-   "url": "https://teatrparis.ru",
-   "also": [],
-   "source": "teatr-afisha"
+   "place": "ДК Химволокно",
+   "price": "500 ₽",
+   "url": "https://tver.kassir.ru/teatr/idealnaya-svadba",
+   "also": [
+    "https://teatrparis.ru"
+   ],
+   "source": "tver.kassir.ru"
   },
   {
    "id": "19ea4ce420",
@@ -569,6 +452,19 @@
    "source": "teatr-afisha"
   },
   {
+   "id": "5d9400e764",
+   "title": "Свидание вслепую",
+   "date": "2026-12-12",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "ДК Металлист",
+   "price": "1700 ₽",
+   "url": "https://tver.kassir.ru/teatr/svidanie-vslepuyu-53",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
    "id": "943a03b117",
    "title": "Стендап: Давид Погосян, Оливия Кальпонне, Амир Шамсиев",
    "date": "2026-12-12",
@@ -686,6 +582,19 @@
    "source": "therails.cc"
   },
   {
+   "id": "c24c0af141",
+   "title": "Все звёзды тут",
+   "date": "2026-12-13",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "Камерный театр Тверь",
+   "price": "900 ₽",
+   "url": "https://quicktickets.ru/tver-kamernyj-teatr/s2",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
    "id": "63cbe61b84",
    "title": "Грохотов и его компания",
    "date": "2026-12-14",
@@ -712,6 +621,19 @@
    "url": "https://www.koncerttver.ru/afisha/ansambl-vdv-rossii-golubye-berety-s-yubileynoy-programmoy-40-let/",
    "also": [],
    "source": "koncerttver.ru"
+  },
+  {
+   "id": "4f49c217b6",
+   "title": "Час актерского мастерства: занятие по пластике и сценической речи",
+   "date": "2026-12-15",
+   "end": null,
+   "time": "15:00",
+   "category": "Детям",
+   "place": "Центр культуры и досуга",
+   "price": "200 ₽",
+   "url": "https://tver.kassir.ru/detyam/chas-akterskogo-masterstva-trening-po-plastike-i-stsenicheskoy-rechi",
+   "also": [],
+   "source": "tver.kassir.ru"
   },
   {
    "id": "629c54034d",
@@ -831,6 +753,19 @@
    "source": "tverlib.ru"
   },
   {
+   "id": "3c82496dfe",
+   "title": "Василиса — работница",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "Камерный театр Тверь",
+   "price": "900 ₽",
+   "url": "https://vk.com/wall-235332943_613",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
    "id": "f43df251d9",
    "title": "Андрей Бебуришвили. StandUp",
    "date": "2026-12-18",
@@ -838,7 +773,7 @@
    "time": "18:00",
    "category": "Прочее",
    "place": "ДК Металлист",
-   "price": "1600 ₽",
+   "price": "1400 ₽",
    "url": "https://tver.kassir.ru/shou/andrey-beburishvili-stand-ap",
    "also": [],
    "source": "tver.kassir.ru"
@@ -896,19 +831,6 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "5f99c54bac",
-   "title": "Клюквенный маркет",
-   "date": "2026-12-19",
-   "end": null,
-   "time": "12:00",
-   "category": "Фестивали и ярмарки",
-   "place": "Ролевой Чердак",
-   "price": null,
-   "url": "https://vk.ru/wall-233981459_39",
-   "also": [],
-   "source": "roleplayloft"
-  },
-  {
    "id": "376939ca30",
    "title": "Новогодний маркет на Рельсах",
    "date": "2026-12-19",
@@ -961,32 +883,6 @@
    "source": "tverlib.ru"
   },
   {
-   "id": "1dbfa1a5e1",
-   "title": "Ваши Пельмени! Вячеслав Мясников и Андрей Рожков (дополнительный концерт)",
-   "date": "2026-12-19",
-   "end": null,
-   "time": "17:00",
-   "category": "Концерты и музыка",
-   "place": "ДК \"Металлист\"",
-   "price": "от 2000 ₽",
-   "url": "https://www.koncerttver.ru/afisha/vashi-pelmeni-vyacheslav-myasnikov-i-andrey-rozhkov7290/",
-   "also": [],
-   "source": "koncerttver.ru"
-  },
-  {
-   "id": "cac1d9030d",
-   "title": "Ваши Пельмени",
-   "date": "2026-12-19",
-   "end": null,
-   "time": "18:00",
-   "category": "Прочее",
-   "place": "ДК Металлист",
-   "price": "7000 ₽",
-   "url": "https://tver.kassir.ru/shou/vashi-pelmeni",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "0a4627d85d",
    "title": "Ваши Пельмени! Вячеслав Мясников и Андрей Рожков",
    "date": "2026-12-19",
@@ -1011,6 +907,86 @@
    "url": "https://dkproletarka.ru/afisha/novogodniy-spektakl-neznayka-v-elochnom-gorode-moskovskogo-teatra-mimiki-i-zhesta/",
    "also": [],
    "source": "dkproletarka.ru"
+  },
+  {
+   "id": "8cea5a4c76",
+   "title": "Новогодние концерты ANGAR",
+   "date": "2026-12-20",
+   "end": null,
+   "time": "11:00",
+   "category": "Концерты и музыка",
+   "place": "Ангар (танцевальный)",
+   "price": null,
+   "url": "https://vk.cc/d4voVX",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "0339ecb023",
+   "title": "Новогодний Клин",
+   "date": "2026-12-20",
+   "end": null,
+   "time": "12:00",
+   "category": "Лекции и встречи",
+   "place": null,
+   "price": "4300 ₽",
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
+  },
+  {
+   "id": "b51729f6c4",
+   "title": "Елово-мандариновый коктейль",
+   "date": "2026-12-20",
+   "end": null,
+   "time": "16:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Славянский зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261220/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "eb4aafd33f",
+   "title": "Поэзия пустыни: жанр муаллакат и сила слова у древних арабов",
+   "date": "2026-12-20",
+   "end": null,
+   "time": "17:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Отдел литературы на иностранных языках",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261220-1/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "2b470760a3",
+   "title": "Самая зеленая елка",
+   "date": "2026-12-20",
+   "end": null,
+   "time": "17:00",
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": "500 ₽",
+   "url": "https://www.koncerttver.ru/afisha/samaya-zelenaya-elka/",
+   "also": [
+    "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2014/"
+   ],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "25ae8a6616",
+   "title": "Концерт школы танцев ANGAR Секреты Производства",
+   "date": "2026-12-20",
+   "end": null,
+   "time": "23:00",
+   "category": "Концерты и музыка",
+   "place": "ДК \"Химволокно\"",
+   "price": "от 850 ₽",
+   "url": "https://www.koncerttver.ru/afisha/kontsert-shkoly-tantsev-angar-sekrety-proizvodstva/",
+   "also": [],
+   "source": "koncerttver.ru"
   }
  ]
 }
