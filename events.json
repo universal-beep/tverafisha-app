@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T23:04:52+03:00",
+ "generated_at": "2026-12-08T21:57:26+03:00",
  "window": {
-  "start": "2026-12-07",
-  "end": "2026-12-20"
+  "start": "2026-12-08",
+  "end": "2026-12-21"
  },
  "categories": [
   "Театр",
@@ -32,6 +32,19 @@
    "source": "therails.cc"
   },
   {
+   "id": "b99b8b9b0b",
+   "title": "Жениться Вам надо, барин!",
+   "date": "2026-12-08",
+   "end": null,
+   "time": "21:30",
+   "category": "Театр",
+   "place": "Тверской Академический театр драмы",
+   "price": null,
+   "url": "https://www.koncerttver.ru/afisha/zhenilsya-vam-nado-barin-/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
    "id": "95fe825e17",
    "title": "Выставка «Ай да пряник, вкусен да сладок!»",
    "date": "2026-11-17",
@@ -58,9 +71,9 @@
    "source": "tvergallery"
   },
   {
-   "id": "7ab96f5e08",
+   "id": "e6e07fd61a",
    "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "end": null,
    "time": "09:00",
    "category": "Прочее",
@@ -71,9 +84,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "ef8f851bc9",
+   "id": "863514b5a4",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "end": null,
    "time": "09:00",
    "category": "Выставки и экскурсии",
@@ -84,9 +97,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "79581f5424",
+   "id": "613342f9d7",
    "title": "Во имя тебя, Родина! Выставка",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -97,9 +110,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "fc05df40f0",
+   "id": "6cd93c9535",
    "title": "Искусство современной вышивки. Всероссийская выставка",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -108,58 +121,6 @@
    "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
    "also": [],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "d0d41ab349",
-   "title": "Сквозь призму своего таланта…",
-   "date": "2026-12-08",
-   "end": null,
-   "time": "16:00",
-   "category": "Детям",
-   "place": "Бельский центр культуры и досуга",
-   "price": "100 ₽",
-   "url": "https://tver.kassir.ru/detyam/skvoz-prizmu-svoego-talanta",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "2805ad640e",
-   "title": "Корейская кухня: от королевского стола до мировых трендов",
-   "date": "2026-12-08",
-   "end": null,
-   "time": "19:00",
-   "category": "Лекции и встречи",
-   "place": "Рельсы",
-   "price": "1000 ₽",
-   "url": "https://therails.cc/",
-   "also": [],
-   "source": "therails.cc"
-  },
-  {
-   "id": "b99b8b9b0b",
-   "title": "Жениться Вам надо, барин!",
-   "date": "2026-12-08",
-   "end": null,
-   "time": "21:30",
-   "category": "Театр",
-   "place": "Тверской Академический театр драмы",
-   "price": null,
-   "url": "https://www.koncerttver.ru/afisha/zhenilsya-vam-nado-barin-/",
-   "also": [],
-   "source": "koncerttver.ru"
-  },
-  {
-   "id": "6a7a63cbf4",
-   "title": "Филипп Киркоров",
-   "date": "2026-12-08",
-   "end": null,
-   "time": "22:00",
-   "category": "Прочее",
-   "place": "СК \"Юбилейный\"",
-   "price": "от 5500 ₽",
-   "url": "https://www.koncerttver.ru/afisha/filipp-kirkorov/",
-   "also": [],
-   "source": "koncerttver.ru"
   },
   {
    "id": "0923ba5b0b",
@@ -208,7 +169,7 @@
    "time": "19:00",
    "category": "Концерты и музыка",
    "place": "ДК Металлист",
-   "price": "3500 ₽",
+   "price": "3000 ₽",
    "url": "https://tver.kassir.ru/koncert/dk-metallist/gruppa-nensi_2026-12-10",
    "also": [],
    "source": "tver.kassir.ru"
@@ -260,7 +221,7 @@
    "time": "19:00",
    "category": "Театр",
    "place": "ДК Пролетарка",
-   "price": "2500 ₽",
+   "price": "5000 ₽",
    "url": "https://tver.kassir.ru/teatr/vzroslyie-igryi-16",
    "also": [],
    "source": "tver.kassir.ru"
@@ -636,6 +597,19 @@
    "source": "tver.kassir.ru"
   },
   {
+   "id": "0073b6ca60",
+   "title": "Щелкунчик (Русский Классический Театр Балета)",
+   "date": "2026-12-15",
+   "end": null,
+   "time": "16:00",
+   "category": "Театр",
+   "place": "Киноконцертный зал Панорама",
+   "price": "1800 ₽",
+   "url": "https://tver.kassir.ru/teatr/schelkunchik-klassicheskiy-balet",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
    "id": "629c54034d",
    "title": "Философский клуб: от антропологии к эволюционизму",
    "date": "2026-12-15",
@@ -671,6 +645,19 @@
    "place": "Библиотека Горького, Славянский зал",
    "price": null,
    "url": "https://tverlib.ru/ru/event/2026/20261216-1/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "5735d60fa1",
+   "title": "Новогодний патентный совет: итоги, идеи, инвестиции в будущее",
+   "date": "2026-12-16",
+   "end": null,
+   "time": "14:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Отдел патентно-технической и экологической информации",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261216-2/",
    "also": [],
    "source": "tverlib.ru"
   },
@@ -740,6 +727,19 @@
    "source": "dkproletarka.ru"
   },
   {
+   "id": "ea3f5d1a6c",
+   "title": "Продолжаем традиции. Арт-мастерская",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "14:00",
+   "category": "Прочее",
+   "place": "Центр культуры и досуга",
+   "price": "300 ₽",
+   "url": "https://tver.kassir.ru/obrazovanie/prodoljaem-traditsii-art-masterskaya",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
    "id": "8fe465e600",
    "title": "Открытие выставки Вячеслава Кононенко «Светлый ветер»",
    "date": "2026-12-17",
@@ -749,6 +749,19 @@
    "place": "Библиотека Горького, Зал искусств",
    "price": null,
    "url": "https://tverlib.ru/ru/event/2026/20261217/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "77dd9bc52d",
+   "title": "«В объятиях зимы»: вечер альтовой музыки",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "18:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Актовый зал",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261217-2/",
    "also": [],
    "source": "tverlib.ru"
   },
@@ -896,6 +909,19 @@
    "source": "koncerttver.ru"
   },
   {
+   "id": "57f14aff95",
+   "title": "Зима в ритмах фламенко",
+   "date": "2026-12-19",
+   "end": null,
+   "time": null,
+   "category": "Концерты и музыка",
+   "place": "Библиотека Горького",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261219-3/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "d7eef67a81",
    "title": "Новогодний спектакль «Незнайка в Елочном городе» Московского Театра Мимики и Жеста",
    "date": "2026-12-19",
@@ -987,6 +1013,47 @@
    "url": "https://www.koncerttver.ru/afisha/kontsert-shkoly-tantsev-angar-sekrety-proizvodstva/",
    "also": [],
    "source": "koncerttver.ru"
+  },
+  {
+   "id": "815de100df",
+   "title": "Танцевальный вечер Ночь живших масок",
+   "date": "2026-12-21",
+   "end": null,
+   "time": "16:00",
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": "300 ₽",
+   "url": "https://www.koncerttver.ru/afisha/tantsevalnyy-vecher-noch-zhivshikh-masok/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "2e2220ade3",
+   "title": "Музыкальная гостиная «Новогодний огонёк»",
+   "date": "2026-12-21",
+   "end": null,
+   "time": "22:00",
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": "200 ₽",
+   "url": "https://www.koncerttver.ru/afisha/muzykalnaya-gostinaya-novogodniy-ogonyek/",
+   "also": [
+    "https://dkproletarka.ru/afisha/muzykalnaya-gostinaya-proletarskiy-ogonyek-posvyashchyennaya-novomu-godu/"
+   ],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "83fcc1ed56",
+   "title": "Танцевальный вечер «Ночь оживших масок»",
+   "date": "2026-12-21",
+   "end": null,
+   "time": null,
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "url": "https://dkproletarka.ru/afisha/tantsevalnyy-vecher-noch-zhivshikh-masok/",
+   "also": [],
+   "source": "dkproletarka.ru"
   }
  ]
 }
