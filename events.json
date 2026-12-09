@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T21:57:26+03:00",
+ "generated_at": "2026-12-10T00:33:18+03:00",
  "window": {
-  "start": "2026-12-08",
-  "end": "2026-12-21"
+  "start": "2026-12-10",
+  "end": "2026-12-23"
  },
  "categories": [
   "Театр",
@@ -19,61 +19,9 @@
  "failed_sources": [],
  "events": [
   {
-   "id": "bdc689776c",
-   "title": "«Фабричные». Иммерсивный променад по Морозовскому городку",
-   "date": "2026-12-06",
-   "end": "2026-12-27",
-   "time": "13:00",
-   "category": "Выставки и экскурсии",
-   "place": "Рельсы",
-   "price": "950 ₽",
-   "url": "https://therails.cc/",
-   "also": [],
-   "source": "therails.cc"
-  },
-  {
-   "id": "b99b8b9b0b",
-   "title": "Жениться Вам надо, барин!",
-   "date": "2026-12-08",
-   "end": null,
-   "time": "21:30",
-   "category": "Театр",
-   "place": "Тверской Академический театр драмы",
-   "price": null,
-   "url": "https://www.koncerttver.ru/afisha/zhenilsya-vam-nado-barin-/",
-   "also": [],
-   "source": "koncerttver.ru"
-  },
-  {
-   "id": "95fe825e17",
-   "title": "Выставка «Ай да пряник, вкусен да сладок!»",
-   "date": "2026-11-17",
-   "end": "2026-12-27",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музей тверского быта / библиотека им. П. А. Кропоткина, ул. Фурманова, 1, корп. А",
-   "price": null,
-   "url": "https://vk.ru/wall-126322582_2763",
-   "also": [],
-   "source": "mtbtver"
-  },
-  {
-   "id": "f36df349ae",
-   "title": "Выставка «Искусство Северного Ренессанса» из коллекции М. Е. Перченко",
-   "date": "2026-11-17",
-   "end": "2027-02-21",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Оранжерея Тверского императорского дворца, ул. Советская, 3",
-   "price": null,
-   "url": "https://vk.ru/wall-35652362_18238",
-   "also": [],
-   "source": "tvergallery"
-  },
-  {
-   "id": "e6e07fd61a",
+   "id": "f08e8f1cd3",
    "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "end": null,
    "time": "09:00",
    "category": "Прочее",
@@ -84,9 +32,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "863514b5a4",
+   "id": "f1298b14c6",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "end": null,
    "time": "09:00",
    "category": "Выставки и экскурсии",
@@ -97,9 +45,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "613342f9d7",
+   "id": "2b000413fe",
    "title": "Во имя тебя, Родина! Выставка",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -110,9 +58,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "6cd93c9535",
+   "id": "8302a6e6d4",
    "title": "Искусство современной вышивки. Всероссийская выставка",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -123,9 +71,9 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "0923ba5b0b",
+   "id": "6c7c10514e",
    "title": "Физика, которая удивляет",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "end": null,
    "time": "10:00",
    "category": "Детям",
@@ -149,6 +97,19 @@
    "source": "tverlib.ru"
   },
   {
+   "id": "bdc689776c",
+   "title": "«Фабричные». Иммерсивный променад по Морозовскому городку",
+   "date": "2026-12-06",
+   "end": "2026-12-27",
+   "time": "13:00",
+   "category": "Выставки и экскурсии",
+   "place": "Рельсы",
+   "price": "950 ₽",
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc"
+  },
+  {
    "id": "ea25733bfa",
    "title": "Массовое катание",
    "date": "2026-12-10",
@@ -169,7 +130,7 @@
    "time": "19:00",
    "category": "Концерты и музыка",
    "place": "ДК Металлист",
-   "price": "3000 ₽",
+   "price": "3500 ₽",
    "url": "https://tver.kassir.ru/koncert/dk-metallist/gruppa-nensi_2026-12-10",
    "also": [],
    "source": "tver.kassir.ru"
@@ -199,6 +160,32 @@
    "url": "https://www.koncerttver.ru/afisha/gruppa-nensi-v-tveri/",
    "also": [],
    "source": "koncerttver.ru"
+  },
+  {
+   "id": "95fe825e17",
+   "title": "Выставка «Ай да пряник, вкусен да сладок!»",
+   "date": "2026-11-17",
+   "end": "2026-12-27",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Музей тверского быта / библиотека им. П. А. Кропоткина, ул. Фурманова, 1, корп. А",
+   "price": null,
+   "url": "https://vk.ru/wall-126322582_2763",
+   "also": [],
+   "source": "mtbtver"
+  },
+  {
+   "id": "f36df349ae",
+   "title": "Выставка «Искусство Северного Ренессанса» из коллекции М. Е. Перченко",
+   "date": "2026-11-17",
+   "end": "2027-02-21",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Оранжерея Тверского императорского дворца, ул. Советская, 3",
+   "price": null,
+   "url": "https://vk.ru/wall-35652362_18238",
+   "also": [],
+   "source": "tvergallery"
   },
   {
    "id": "6954c8f3f5",
@@ -253,19 +240,6 @@
    "url": "https://tver.kassir.ru/koncert/nikolay-ryabuha-1",
    "also": [],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "af3a554ec8",
-   "title": "Новый год со Снегурочками",
-   "date": "2026-12-11",
-   "end": null,
-   "time": "19:00",
-   "category": "Концерты и музыка",
-   "place": "Бар База, ул. Красина 28",
-   "price": null,
-   "url": "https://vk.ru/wall-241655552_121",
-   "also": [],
-   "source": "openmictver"
   },
   {
    "id": "fac284ce71",
@@ -634,6 +608,19 @@
    "url": "https://www.koncerttver.ru/afisha/klassicheskiy-balet-shchelkunchik/",
    "also": [],
    "source": "koncerttver.ru"
+  },
+  {
+   "id": "5a1eff8e6d",
+   "title": "«Помните, люди…». Встреча с Е.А. Гевелинг",
+   "date": "2026-12-16",
+   "end": null,
+   "time": "14:00",
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького, Деловой информационный центр",
+   "price": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261216-3/",
+   "also": [],
+   "source": "tverlib.ru"
   },
   {
    "id": "44c1f4b4d7",
@@ -1054,6 +1041,97 @@
    "url": "https://dkproletarka.ru/afisha/tantsevalnyy-vecher-noch-zhivshikh-masok/",
    "also": [],
    "source": "dkproletarka.ru"
+  },
+  {
+   "id": "5697b02c29",
+   "title": "Алло, мы ищем Снегурочку!",
+   "date": "2026-12-22",
+   "end": null,
+   "time": "11:00",
+   "category": "Театр",
+   "place": "Театр Париж",
+   "price": "350 ₽",
+   "url": "https://quicktickets.ru/tver-dk-himvolokno/e113",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "2bcab9becf",
+   "title": "ЛимонЭрудит. Интеллектуальная игра",
+   "date": "2026-12-22",
+   "end": null,
+   "time": "12:00",
+   "category": "Прочее",
+   "place": "Лихославльская центральная библиотека имени В.Н. Соколова",
+   "price": "300 ₽",
+   "url": "https://tver.kassir.ru/obrazovanie/limonerudit-intellektualnaya-igra",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "e2e9015162",
+   "title": "Варвара-краса, длинная коса",
+   "date": "2026-12-22",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "Театр Премьер",
+   "price": null,
+   "url": "https://vk.com/wall-17112343_6045",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "8d9899b568",
+   "title": "Новогодняя вечеринка",
+   "date": "2026-12-22",
+   "end": null,
+   "time": "19:00",
+   "category": "Лекции и встречи",
+   "place": "Тверь",
+   "price": "2100 ₽",
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
+  },
+  {
+   "id": "85a6b9e7de",
+   "title": "Алло, мы ищем Снегурочку!",
+   "date": "2026-12-23",
+   "end": null,
+   "time": "11:00",
+   "category": "Театр",
+   "place": "Театр Париж",
+   "price": null,
+   "url": "https://vk.com/wall-206028351_7690",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "8d2ebb9427",
+   "title": "Варвара-краса, длинная коса",
+   "date": "2026-12-23",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "Театр Премьер",
+   "price": null,
+   "url": "https://vk.com/wall-17112343_6045",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "7182e0d1ec",
+   "title": "Все звёзды тут",
+   "date": "2026-12-23",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "Камерный театр Тверь",
+   "price": "900 ₽",
+   "url": "https://vk.com/wall-235332943_613",
+   "also": [],
+   "source": "teatr-afisha"
   }
  ]
 }
