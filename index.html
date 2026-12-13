@@ -52,7 +52,19 @@
   .chip { min-height: 38px; padding: 0 12px; font-size: 14px; background: var(--card); border-color: transparent; }
   .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); font-weight: 600; }
   .chip .n { opacity: .65; margin-left: 4px; font-variant-numeric: tabular-nums; }
-  .tab:focus-visible, .chip:focus-visible, summary:focus-visible, a:focus-visible, .reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tab:focus-visible, .chip:focus-visible, .daybtn:focus-visible, summary:focus-visible, a:focus-visible, .reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .days { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 10px; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
+  .days::-webkit-scrollbar { display: none; }
+  .daybtn {
+    flex: none; min-width: 54px; min-height: 60px; padding: 6px 8px; border-radius: 12px;
+    border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit;
+    cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  }
+  .daybtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
+  .daybtn .wd { font-size: 11px; opacity: .75; }
+  .daybtn .num { font-size: 16px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .daybtn .n { font-size: 11px; opacity: .65; font-variant-numeric: tabular-nums; }
 
   .summary { font-size: 14px; color: var(--hint); margin: 2px 0 6px; }
   .day { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--hint); margin: 18px 0 8px; }
@@ -88,6 +100,7 @@
   <div id="stale" class="stale" hidden></div>
 
   <nav class="tabs" id="tabs" aria-label="Период"></nav>
+  <div class="days" id="days" role="group" aria-label="День" hidden></div>
   <div class="chips" id="chips" role="group" aria-label="Направления"></div>
 
   <div class="summary" id="summary" aria-live="polite"></div>
@@ -102,13 +115,15 @@
   var tg = window.Telegram && window.Telegram.WebApp;
   if (tg) { try { tg.ready(); tg.expand(); } catch (e) {} }
 
-  var TABS = [['today', 'Сегодня'], ['tomorrow', 'Завтра'], ['weekend', 'Выходные'], ['week', '7 дней'], ['all', '14 дней']];
+  var TABS = [['today', 'Сегодня'], ['tomorrow', 'Завтра'], ['weekend', 'Выходные'], ['week', '7 дней'], ['all', '14 дней'], ['day', 'День']];
   var EMOJI = { 'Театр': '🎭', 'Лекции и встречи': '🎓', 'Концерты и музыка': '🎵', 'Мастер-классы': '🎨',
                 'Выставки и экскурсии': '🖼', 'Кино': '🎬', 'Детям': '🧸', 'Бизнес и нетворкинг': '💼',
                 'Фестивали и ярмарки': '🎪', 'Прочее': '📌' };
   var STORE = 'ta.cats';
 
-  var state = { range: TA.parseParams(location.search), cats: [], feed: null, today: TA.moscowToday() };
+  var today0 = TA.moscowToday();
+  var state = { range: TA.parseParams(location.search), day: TA.parseDay(location.search, today0) || today0,
+                cats: [], feed: null, today: today0 };
 
   function load() { try { return JSON.parse(localStorage.getItem(STORE) || '[]'); } catch (e) { return []; } }
   function save() { try { localStorage.setItem(STORE, JSON.stringify(state.cats)); } catch (e) {} }
@@ -137,7 +152,33 @@
     var nav = document.getElementById('tabs'); nav.textContent = '';
     TABS.forEach(function (t) {
       nav.appendChild(el('button', { class: 'tab', type: 'button', 'aria-pressed': String(state.range === t[0]), text: t[1],
-        onclick: function () { state.range = t[0]; try { history.replaceState(null, '', '?d=' + t[0]); } catch (e) {} render(); } }));
+        onclick: function () {
+          state.range = t[0];
+          var url = t[0] === 'day' ? '?d=day&day=' + state.day : '?d=' + t[0];
+          try { history.replaceState(null, '', url); } catch (e) {}
+          render();
+        } }));
+    });
+  }
+
+  /** Полоса дней под вкладками: видна только в режиме «День», счётчик — событий дня. */
+  function renderDays() {
+    var box = document.getElementById('days');
+    box.hidden = state.range !== 'day';
+    box.textContent = '';
+    if (box.hidden) return;
+    TA.dayList(state.today, 14).forEach(function (iso) {
+      var s = TA.shortDay(iso);
+      var n = TA.select(state.feed.events, [iso, iso], state.cats).total;
+      box.appendChild(el('button', { class: 'daybtn', type: 'button', 'aria-pressed': String(iso === state.day),
+        'aria-label': TA.dayLabel(iso, state.today) + (n ? ', событий: ' + n : ', событий нет'),
+        onclick: function () {
+          state.day = iso; state.range = 'day';
+          try { history.replaceState(null, '', '?d=day&day=' + iso); } catch (e) {}
+          render();
+        } },
+        [el('span', { class: 'wd', text: s.wd }), el('span', { class: 'num', text: String(s.num) }),
+         el('span', { class: 'n', text: n ? String(n) : '—' })]));
     });
   }
 
@@ -166,14 +207,14 @@
   }
 
   function render() {
-    var range = TA.rangeFor(state.range, state.today);
+    var range = TA.rangeFor(state.range, state.today, state.day);
     var r = TA.select(state.feed.events, range, state.cats);
-    renderTabs(); renderChips(r.counts);
+    renderTabs(); renderDays(); renderChips(r.counts);
 
     var list = document.getElementById('list'); list.textContent = '';
     var multiDay = range[0] !== range[1];
     TA.groupByDate(r.regular).forEach(function (g) {
-      if (multiDay) list.appendChild(el('div', { class: 'day', text: TA.dayLabel(g.date, state.today) }));
+      if (multiDay || state.range === 'day') list.appendChild(el('div', { class: 'day', text: TA.dayLabel(g.date, state.today) }));
       g.events.forEach(function (e) { list.appendChild(card(e)); });
     });
 

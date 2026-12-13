@@ -5,7 +5,7 @@
   else root.TA = factory();
 })(typeof self !== 'undefined' ? self : this, function () {
   var DAY = 86400000;
-  var RANGES = ['today', 'tomorrow', 'weekend', 'week', 'all'];
+  var RANGES = ['today', 'tomorrow', 'weekend', 'week', 'all', 'day'];
   var MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
   var WEEKDAYS = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
 
@@ -19,7 +19,11 @@
     return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Moscow' }).format(now || new Date());
   }
 
-  function rangeFor(name, today) {
+  function rangeFor(name, today, day) {
+    if (name === 'day') {
+      var d = /^\d{4}-\d{2}-\d{2}$/.test(day || '') ? day : today;
+      return [d, d];
+    }
     if (name === 'today') return [today, today];
     if (name === 'tomorrow') { var t = addDays(today, 1); return [t, t]; }
     if (name === 'week') return [today, addDays(today, 6)];
@@ -79,6 +83,27 @@
     return RANGES.indexOf(name) >= 0 ? name : 'week';
   }
 
+  /** ?day=YYYY-MM-DD: своя дата, если входит в окно афиши (14 дней от сегодня), иначе null. */
+  function parseDay(search, today) {
+    var m = /[?&]day=([^&#]*)/.exec(search || '');
+    var d = m ? decodeURIComponent(m[1]) : '';
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return null;
+    return d >= today && d <= addDays(today, 13) ? d : null;
+  }
+
+  /** Дни окна афиши для полосы выбора дня. */
+  function dayList(today, n) {
+    var out = [];
+    for (var i = 0; i < (n || 14); i++) out.push(addDays(today, i));
+    return out;
+  }
+
+  /** Короткая подпись для кнопки дня: { wd: 'Пн', num: 15 }. */
+  function shortDay(iso) {
+    var d = parseISO(iso);
+    return { wd: WEEKDAYS[d.getUTCDay()], num: d.getUTCDate() };
+  }
+
   /** Нажатие на чип: null — «Все» (сброс), иначе добавить/убрать направление. */
   function toggleCategory(current, category) {
     if (category === null) return [];
@@ -89,5 +114,5 @@
 
   return { RANGES: RANGES, moscowToday: moscowToday, addDays: addDays, rangeFor: rangeFor, select: select,
            groupByDate: groupByDate, dayLabel: dayLabel, parseParams: parseParams, toggleCategory: toggleCategory,
-           timeLabel: timeLabel };
+           timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay };
 });

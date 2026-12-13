@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:22:58+03:00",
+ "generated_at": "2026-12-13T07:55:16+03:00",
  "window": {
   "start": "2026-12-13",
   "end": "2026-12-26"
@@ -16,7 +16,9 @@
   "Фестивали и ярмарки",
   "Прочее"
  ],
- "failed_sources": [],
+ "failed_sources": [
+  "tverlife.ru"
+ ],
  "events": [
   {
    "id": "4a96a83e83",
@@ -266,19 +268,6 @@
    "url": "https://vk.ru/wall-83486606_119733",
    "also": [],
    "source": "afisha69"
-  },
-  {
-   "id": "2d6458bffc",
-   "title": "Экскурсия 62 дня: жизнь Калинина в оккупации",
-   "date": "2026-12-13",
-   "end": null,
-   "time": "12:00",
-   "category": "Выставки и экскурсии",
-   "place": "Сбор у стелы Город воинской славы на площади Пушкина",
-   "price": "бесплатно",
-   "url": "https://tverlife.ru/mesta/projti-po-sledam-istorii-jekskursija-62-dnja-o-zhizni-kalinina-v-okkupacii/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "bdc689776c",
@@ -635,8 +624,7 @@
    "url": "https://tverlib.ru/ru/event/2026/20261213/",
    "also": [
     "https://vk.ru/wall-38565348_90602",
-    "https://vk.ru/wall-38565348_90192",
-    "https://tverlife.ru/mesta/golos-vojny-v-tveri-prozvuchat-stihi-o-lize-chajkinoj/"
+    "https://vk.ru/wall-38565348_90192"
    ],
    "source": "tverlib.ru"
   },
@@ -652,19 +640,6 @@
    "url": "https://vk.ru/wall-208523171_16221",
    "also": [],
    "source": "tverbesplatno"
-  },
-  {
-   "id": "513d9e2d6a",
-   "title": "Странник: вечер памяти о цене Победы",
-   "date": "2026-12-13",
-   "end": null,
-   "time": "16:00",
-   "category": "Лекции и встречи",
-   "place": "Конференц-зал Центральной городской библиотеки им. А. И. Герцена, Тверской пр-т, 5",
-   "price": "бесплатно",
-   "url": "https://tverlife.ru/mesta/tihij-razgovor-o-glavnom-strannik-v-tveri-vhod-svobodnyj/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "87b3d8c9da",
@@ -789,19 +764,6 @@
    "source": "therails.cc"
   },
   {
-   "id": "4c8ad9c875",
-   "title": "Концерт ансамбля саксофонов NOVO",
-   "date": "2026-12-13",
-   "end": null,
-   "time": "18:30",
-   "category": "Концерты и музыка",
-   "place": "Тверская академическая областная филармония имени С. Я. Лемешева",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/muzyka-na-ljuboj-vkus-dekabrskie-koncerty-v-tverskoj-filarmonii/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "c24c0af141",
    "title": "Все звёзды тут",
    "date": "2026-12-13",
@@ -853,23 +815,8 @@
    "place": "Лекционный зал ТГМВЦ, Тверь",
    "price": null,
    "url": "https://vk.ru/wall-215199548_462",
-   "also": [
-    "https://tverlife.ru/mesta/v-tveri-pokazhut-foto-po-tehnologijam-pozaproshlogo-stoletija/"
-   ],
-   "source": "19vek"
-  },
-  {
-   "id": "7f273cfe23",
-   "title": "Ай да пряник, вкусен да сладок",
-   "date": "2026-11-11",
-   "end": "2026-12-27",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Библиотека семейного чтения им. П. А. Кропоткина",
-   "price": "бесплатно",
-   "url": "https://tverlife.ru/mesta/aj-da-prjanik-vkusen-da-sladok-v-tveri-otkrylas-vystavka-o-starinnom-prjanichnom-promysle/",
    "also": [],
-   "source": "tverlife.ru"
+   "source": "19vek"
   },
   {
    "id": "f36df349ae",
@@ -900,32 +847,6 @@
    "source": "spravkatver"
   },
   {
-   "id": "e6166b64e6",
-   "title": "Выставка К. Э. Путинцева",
-   "date": "2026-11-28",
-   "end": "2027-01-30",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверский краеведческий музей, ул. Советская, 5",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "1a3eb6301e",
-   "title": "Выставка Ольги Волокитиной",
-   "date": "2026-11-23",
-   "end": "2027-01-31",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музей-заповедник «Торжок», Гостиница Пожарских",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/v-torzhke-otkrylas-vystavka-zasluzhennogo-hudozhnika-rossii-olgi-volokitinoj/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "84899bb46d",
    "title": "Выставка Отличники",
    "date": "2026-11-28",
@@ -939,8 +860,7 @@
     "https://vk.ru/wall-74350584_22920",
     "https://vk.ru/wall-35652362_18298",
     "https://vk.ru/wall-35652362_18290",
-    "https://vk.ru/wall-35652362_18253",
-    "https://tverlife.ru/sobytija/v-tveri-otkroetsja-vystavka-ajvazovskogo-repina-i-polenova/"
+    "https://vk.ru/wall-35652362_18253"
    ],
    "source": "tvergallery"
   },
@@ -954,62 +874,8 @@
    "place": "Галерея пейзажа имени Е.И. Зверькова, ул. Пушкинская, 6",
    "price": null,
    "url": "https://vk.ru/wall-35652362_18379",
-   "also": [
-    "https://tverlife.ru/mesta/v-tveri-otkryvajut-vystavku-zabytogo-genija-pejzazha/"
-   ],
+   "also": [],
    "source": "tvergallery"
-  },
-  {
-   "id": "e403ec768e",
-   "title": "Жизнь в красках",
-   "date": "2026-12-02",
-   "end": "2026-12-27",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Библиотека семейного чтения имени П. А. Кропоткина, ул. Фурманова, д. 1, корп. А",
-   "price": "бесплатно",
-   "url": "https://tverlife.ru/mesta/ot-severnogo-sijanija-do-rozhdestvenskih-ulochek-vystavka-kotoraja-raskrasit-dekabr/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "e23891d75f",
-   "title": "Искусство современной вышивки",
-   "date": "2026-12-04",
-   "end": "2027-01-16",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музейно-выставочный центр им. Л. Чайкиной, Тверь",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/tver-zazhigaet-ot-ajvazovskogo-do-mastera-i-margarity-gid-po-glavnym-sobytijam-vyhodnyh/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "66615a8a8b",
-   "title": "Кинопоказы Бриллиантовой бабочки",
-   "date": "2026-12-10",
-   "end": "2026-12-13",
-   "time": null,
-   "category": "Кино",
-   "place": "Исторический парк Россия — Моя история, наб. реки Лазури, 9А",
-   "price": "бесплатно",
-   "url": "https://tverlife.ru/mesta/kino-bez-granic-v-tveri-pokazhut-filmy-uchastniki-brilliantovoj-babochki/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "52a4cfb65b",
-   "title": "Литургия с Патриархом",
-   "date": "2026-12-04",
-   "end": "2026-12-19",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музей живописи В. М. Сидорова «На тёплой земле»",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/tver-zazhigaet-ot-ajvazovskogo-do-mastera-i-margarity-gid-po-glavnym-sobytijam-vyhodnyh/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "6ed24de629",
@@ -1051,19 +917,6 @@
    "source": "spravkatver"
   },
   {
-   "id": "101c0960af",
-   "title": "От Арктики до Антарктики",
-   "date": "2026-11-25",
-   "end": "2027-01-30",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверский краеведческий музей, ул. Советская, 5",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "eefd1824e0",
    "title": "От небес до земных чудес",
    "date": "2026-12-03",
@@ -1073,9 +926,7 @@
    "place": "Музей живописи Валентина Сидорова На тёплой земле, б-р Радищева, 41",
    "price": null,
    "url": "https://vk.ru/wall-38565348_90169",
-   "also": [
-    "https://tverlife.ru/mesta/ot-nebes-do-zemnyh-chudes-v-tveri-otkrylas-predprazdnichnaja-vystavka/"
-   ],
+   "also": [],
    "source": "spravkatver"
   },
   {
@@ -1209,19 +1060,6 @@
    "source": "spravkatver"
   },
   {
-   "id": "15a1bf9dad",
-   "title": "Шедевры мастеров Парижской школы",
-   "date": "2026-11-30",
-   "end": "2027-02-14",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "МБУК «Тверской городской музейно-выставочный центр», Большой зал",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/v-tveri-vpervye-pokazyvajut-100-originalnyh-shedevrov-parizhskoj-shkoly/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "d35b4e1e98",
    "title": "Юбилейная выставка Евгения Карасёва",
    "date": "2026-12-11",
@@ -1270,9 +1108,7 @@
    "place": "Малый концертный зал ОДК Пролетарка",
    "price": "250 ₽",
    "url": "https://vk.ru/wall-38565348_90174",
-   "also": [
-    "https://tverlife.ru/mesta/prikljuchenija-mechty-i-vnezapnaja-vojna-premera-spektaklja-v-tveri/"
-   ],
+   "also": [],
    "source": "spravkatver"
   },
   {
@@ -1644,21 +1480,6 @@
    "source": "tvermuzeum"
   },
   {
-   "id": "a7b9413881",
-   "title": "Концерт к 85-летию освобождения Калинина",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "18:30",
-   "category": "Концерты и музыка",
-   "place": "Тверская академическая областная филармония имени С. Я. Лемешева",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/muzyka-pamjati-koncert-k-jubileju-osvobozhdenija-goroda-kalinina/",
-   "also": [
-    "https://tverlife.ru/mesta/muzyka-na-ljuboj-vkus-dekabrskie-koncerty-v-tverskoj-filarmonii/"
-   ],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "4fc41e4fb9",
    "title": "Давать и принимать: как вернуть баланс",
    "date": "2026-12-16",
@@ -1885,19 +1706,6 @@
    "source": "tverlib.ru"
   },
   {
-   "id": "64129fa98e",
-   "title": "Джаз без границ: Тай Стивенс и Трио Олега Бутмана",
-   "date": "2026-12-17",
-   "end": null,
-   "time": "18:30",
-   "category": "Концерты и музыка",
-   "place": "Тверская академическая областная филармония имени С. Я. Лемешева",
-   "price": null,
-   "url": "https://tverlife.ru/mesta/dzhaz-bez-granic-taj-stivens-i-trio-olega-butmana-17-dekabrja-v-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "3c82496dfe",
    "title": "Василиса — работница",
    "date": "2026-12-17",
@@ -1912,19 +1720,6 @@
     "https://vk.ru/wall-38565348_90462"
    ],
    "source": "teatr-afisha"
-  },
-  {
-   "id": "b4d7fece49",
-   "title": "Емеля",
-   "date": "2026-12-17",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "9defc6fb8f",
@@ -2053,9 +1848,7 @@
    "place": "Центр культуры и досуга",
    "price": "бесплатно",
    "url": "https://tver.kassir.ru/shou/pro_morozov-tv--skazka-vyihodit-v-pryamoy-efir",
-   "also": [
-    "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -2094,9 +1887,7 @@
    "place": "Тверская филармония",
    "price": null,
    "url": "https://vk.ru/wall-38565348_90409",
-   "also": [
-    "https://tverlife.ru/mesta/zagadka-mistera-iks-v-tveri-ozhivjot-istorija-o-strasti-i-svetskih-intrigah/"
-   ],
+   "also": [],
    "source": "spravkatver"
   },
   {
@@ -2109,10 +1900,7 @@
    "place": "ДК Химволокно",
    "price": null,
    "url": "https://vk.ru/wall-38565348_90498",
-   "also": [
-    "https://tverlife.ru/mesta/prazdnik-s-harakterom-novogodnij-kvartirnik-novye-istorii-jumor-i-sjurprizy/",
-    "https://tverlife.ru/mesta/18-dekabrja-v-tveri-novogodnij-kvartirnik-gde-dazhe-spokojnaja-progulka-prevrashhaetsja-v-prikljuchenie/"
-   ],
+   "also": [],
    "source": "spravkatver"
   },
   {
@@ -2168,19 +1956,6 @@
    "source": "koncerttver.ru"
   },
   {
-   "id": "77cbe043aa",
-   "title": "Алиса в Стране чудес",
-   "date": "2026-12-18",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский театр юного зрителя",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "b46fe8d32f",
    "title": "Встречи подпольного танцевального кружка",
    "date": "2026-12-18",
@@ -2192,19 +1967,6 @@
    "url": "https://vk.ru/wall6713759_16881",
    "also": [],
    "source": "kakao_champion"
-  },
-  {
-   "id": "64e7bfd186",
-   "title": "Емеля",
-   "date": "2026-12-18",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "60f30e1af6",
@@ -2229,10 +1991,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "url": "https://vk.ru/wall-38565348_90469",
-   "also": [
-    "https://tverlife.ru/afisha/novogodnjaja-skazka-dlja-vsej-semi-shhelkunchik-na-tverskoj-scene/",
-    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
-   ],
+   "also": [],
    "source": "spravkatver"
   },
   {
@@ -2424,9 +2183,7 @@
    "place": "Центр культуры и досуга",
    "price": "бесплатно",
    "url": "https://tver.kassir.ru/festivali/pro_morozov-festival-lihoslavlskogo-munitsipalnogo-okruga",
-   "also": [
-    "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -2575,32 +2332,6 @@
    "source": "koncerttver.ru"
   },
   {
-   "id": "d36e992717",
-   "title": "Алиса в Стране чудес",
-   "date": "2026-12-19",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский театр юного зрителя",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "8f98414adf",
-   "title": "Емеля",
-   "date": "2026-12-19",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "57f14aff95",
    "title": "Зима в ритмах фламенко",
    "date": "2026-12-19",
@@ -2638,19 +2369,6 @@
    "url": "https://dkproletarka.ru/afisha/novogodniy-spektakl-neznayka-v-elochnom-gorode-moskovskogo-teatra-mimiki-i-zhesta/",
    "also": [],
    "source": "dkproletarka.ru"
-  },
-  {
-   "id": "4de6df30bf",
-   "title": "Щелкунчик",
-   "date": "2026-12-19",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверской академический театр драмы",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "a08365df7e",
@@ -3118,32 +2836,6 @@
    "source": "koncerttver.ru"
   },
   {
-   "id": "e0eaf0f408",
-   "title": "Алиса в Стране чудес",
-   "date": "2026-12-20",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский театр юного зрителя",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "4256fd759b",
-   "title": "Емеля",
-   "date": "2026-12-20",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "e11bb7978e",
    "title": "Книжный клуб: рождественская новелла О'Генри Дары волхвов",
    "date": "2026-12-20",
@@ -3155,19 +2847,6 @@
    "url": "https://vk.ru/wall-211140867_5475",
    "also": [],
    "source": "dom36tver"
-  },
-  {
-   "id": "db75b2ee28",
-   "title": "Щелкунчик",
-   "date": "2026-12-20",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверской академический театр драмы",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "072e8df719",
@@ -3238,19 +2917,6 @@
     "https://dkproletarka.ru/afisha/muzykalnaya-gostinaya-proletarskiy-ogonyek-posvyashchyennaya-novomu-godu/"
    ],
    "source": "koncerttver.ru"
-  },
-  {
-   "id": "86c3db1260",
-   "title": "Алиса в Стране чудес",
-   "date": "2026-12-21",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский театр юного зрителя",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "bbca4a2c1a",
@@ -3381,19 +3047,6 @@
    "url": "https://vk.ru/wall6713759_16881",
    "also": [],
    "source": "kakao_champion"
-  },
-  {
-   "id": "40cb9413f7",
-   "title": "Золушка",
-   "date": "2026-12-22",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "1ae90d4c6f",
@@ -3541,19 +3194,6 @@
    "source": "lectory_tver"
   },
   {
-   "id": "3598da7d5f",
-   "title": "Золушка",
-   "date": "2026-12-23",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "a5e375aced",
    "title": "Лекция Откуда пришла Рождественская елка",
    "date": "2026-12-23",
@@ -3658,19 +3298,6 @@
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
-  },
-  {
-   "id": "e62b2025c3",
-   "title": "Золушка",
-   "date": "2026-12-24",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   },
   {
    "id": "414a2173b1",
@@ -3790,21 +3417,6 @@
    "source": "teatr-afisha"
   },
   {
-   "id": "fd9cb896d4",
-   "title": "Инклюзивный новогодний бал «Призрак оперы. Танец тысячи огней»",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "19:00",
-   "category": "Концерты и музыка",
-   "place": "ДК «Пролетарка»",
-   "price": null,
-   "url": "https://dkproletarka.ru/afisha/inklyuzivnyy-novogodniy-bal-prizrak-opery-tanets-tysyachi-ogney/",
-   "also": [
-    "https://tverlife.ru/mesta/v-tveri-projdjot-inkljuzivnyj-bal-po-motivam-prizraka-opery/"
-   ],
-   "source": "dkproletarka.ru"
-  },
-  {
    "id": "e703b6d5a1",
    "title": "Обсуждаем книгу «Подшофе», Фрэнсис Скотт Фицджеральд",
    "date": "2026-12-25",
@@ -3831,17 +3443,17 @@
    "source": "kakao_champion"
   },
   {
-   "id": "15a766e9df",
-   "title": "Золушка",
+   "id": "eb2b96f774",
+   "title": "Инклюзивный новогодний бал «Призрак оперы. Танец тысячи огней»",
    "date": "2026-12-25",
    "end": null,
    "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
+   "category": "Концерты и музыка",
+   "place": "ДК «Пролетарка»",
    "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
+   "url": "https://dkproletarka.ru/afisha/inklyuzivnyy-novogodniy-bal-prizrak-opery-tanets-tysyachi-ogney/",
    "also": [],
-   "source": "tverlife.ru"
+   "source": "dkproletarka.ru"
   },
   {
    "id": "1a2aacacd8",
@@ -4036,19 +3648,6 @@
    "source": "teatr-afisha"
   },
   {
-   "id": "db2ff7b794",
-   "title": "Вы не понимаете, это другое!",
-   "date": "2026-12-26",
-   "end": null,
-   "time": "16:00",
-   "category": "Театр",
-   "place": "Библиотека им. А. И. Герцена, Тверской проспект, 5",
-   "price": "бесплатно",
-   "url": "https://tverlife.ru/mesta/spektakl-gde-vy-mozhete-vstretit-sebja-premera-ot-teatra-a-chto-esli-v-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "3a2af8f2e7",
    "title": "Карамельная Ёлка",
    "date": "2026-12-26",
@@ -4170,19 +3769,6 @@
    "source": "smena.party"
   },
   {
-   "id": "120170b31d",
-   "title": "Золушка",
-   "date": "2026-12-26",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверский государственный театр кукол",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "84d243f68e",
    "title": "Концерт группы Че",
    "date": "2026-12-26",
@@ -4207,19 +3793,6 @@
    "url": "https://vk.ru/wall-83486606_119710",
    "also": [],
    "source": "afisha69"
-  },
-  {
-   "id": "9ff53ab6de",
-   "title": "Щелкунчик",
-   "date": "2026-12-26",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Тверской академический театр драмы",
-   "price": null,
-   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
-   "also": [],
-   "source": "tverlife.ru"
   }
  ]
 }
