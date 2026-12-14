@@ -38,6 +38,9 @@
 
   function inRange(ev, from, to) { var last = ev.end || ev.date; return ev.date <= to && last >= from; }
   function isRunning(ev, from) { return !!ev.end && ev.date < from; }
+  /** Длящееся событие (3+ календарных дня): выставка, курс, серия — «можно зайти в любой день»,
+   * в списке идёт ниже однодневных и двухдневных. */
+  function isSeries(ev) { return !!ev.end && parseISO(ev.end).getTime() - parseISO(ev.date).getTime() >= 2 * DAY; }
   function byStart(a, b) {
     return a.date.localeCompare(b.date) || (a.time || '99:99').localeCompare(b.time || '99:99') || a.title.localeCompare(b.title, 'ru');
   }
@@ -53,7 +56,8 @@
     inR.forEach(function (e) { counts[e.category] = (counts[e.category] || 0) + 1; });
     var filtered = chosen.size ? inR.filter(function (e) { return chosen.has(e.category); }) : inR;
     return {
-      regular: filtered.filter(function (e) { return !isRunning(e, from); }).sort(byStart),
+      regular: filtered.filter(function (e) { return !isRunning(e, from) && !isSeries(e); }).sort(byStart),
+      series: filtered.filter(function (e) { return !isRunning(e, from) && isSeries(e); }).sort(byStart),
       running: filtered.filter(function (e) { return isRunning(e, from); }).sort(byEnd),
       counts: counts,
       total: filtered.length

@@ -77,6 +77,17 @@
   .meta { font-size: 14px; color: var(--hint); margin-top: 2px; overflow-wrap: anywhere; }
   .tag { font-size: 12px; color: var(--hint); margin-top: 4px; }
   .tag a { color: var(--link); margin-left: 6px; }
+  .descbox { margin-top: 4px; }
+  .desc {
+    font-size: 14px; color: var(--hint); overflow-wrap: anywhere;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .desc.open { display: block; -webkit-line-clamp: none; }
+  .more {
+    margin-top: 2px; padding: 0; border: 0; background: none; color: var(--link);
+    font: inherit; font-size: 13px; cursor: pointer; text-align: left;
+  }
+  .more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   details { margin-top: 22px; background: var(--card); border-radius: 12px; padding: 4px 14px; }
   summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
@@ -105,6 +116,7 @@
 
   <div class="summary" id="summary" aria-live="polite"></div>
   <main id="list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></main>
+  <div id="series"></div>
   <details id="running" hidden><summary id="running-title"></summary><div id="running-list"></div></details>
   <footer id="footer"></footer>
 </div>
@@ -118,7 +130,8 @@
   var TABS = [['today', 'Сегодня'], ['tomorrow', 'Завтра'], ['weekend', 'Выходные'], ['week', '7 дней'], ['all', '14 дней'], ['day', 'День']];
   var EMOJI = { 'Театр': '🎭', 'Лекции и встречи': '🎓', 'Концерты и музыка': '🎵', 'Мастер-классы': '🎨',
                 'Выставки и экскурсии': '🖼', 'Кино': '🎬', 'Детям': '🧸', 'Бизнес и нетворкинг': '💼',
-                'Фестивали и ярмарки': '🎪', 'Прочее': '📌' };
+                'Фестивали и ярмарки': '🎪', 'Спорт': '🏀', 'Танцы': '💃', 'Наука и IT': '🧪', 'Еда': '🍽',
+                'Город и история': '🏛', 'Прочее': '📌' };
   var STORE = 'ta.cats';
 
   var today0 = TA.moscowToday();
@@ -200,10 +213,23 @@
     var also = (e.also || []).map(function (u, i) { return link(u, String(i + 2)); });
     var tag = el('div', { class: 'tag' }, [document.createTextNode((EMOJI[e.category] || '') + ' ' + e.category)]);
     if (also.length) { tag.appendChild(document.createTextNode(' · ещё:')); also.forEach(function (a) { tag.appendChild(a); }); }
-    return el('div', { class: 'card' }, [
-      el('div', { class: e.time ? 'time' : 'time none', text: TA.timeLabel(e) }),
-      el('div', {}, [link(e.url, e.title, 'title'), meta ? el('div', { class: 'meta', text: meta }) : null, tag])
-    ]);
+    var col = el('div', {}, [link(e.url, e.title, 'title')]);
+    if (e.description) {
+      var body = el('div', { class: 'desc', text: e.description });
+      var box = el('div', { class: 'descbox' }, [body]);
+      if (e.description.length > 70) {
+        var btn = el('button', { class: 'more', type: 'button', text: 'Подробнее' });
+        btn.addEventListener('click', function () {
+          var open = body.classList.toggle('open');
+          btn.textContent = open ? 'Свернуть' : 'Подробнее';
+        });
+        box.appendChild(btn);
+      }
+      col.appendChild(box);
+    }
+    if (meta) col.appendChild(el('div', { class: 'meta', text: meta }));
+    col.appendChild(tag);
+    return el('div', { class: 'card' }, [el('div', { class: e.time ? 'time' : 'time none', text: TA.timeLabel(e) }), col]);
   }
 
   function render() {
@@ -218,11 +244,18 @@
       g.events.forEach(function (e) { list.appendChild(card(e)); });
     });
 
-    var summary = r.regular.length ? 'Событий: ' + r.regular.length : '';
+    var seriesBox = document.getElementById('series'); seriesBox.textContent = '';
+    seriesBox.hidden = r.series.length === 0;
+    if (r.series.length) {
+      seriesBox.appendChild(el('div', { class: 'day', text: 'Длящиеся события (' + r.series.length + ') — можно зайти в любой день' }));
+      r.series.forEach(function (e) { seriesBox.appendChild(card(e)); });
+    }
+
+    var summary = (r.regular.length + r.series.length) ? 'Событий: ' + (r.regular.length + r.series.length) : '';
     if (state.cats.length) summary += (summary ? ' · ' : '') + 'фильтр: ' + state.cats.join(', ');
     document.getElementById('summary').textContent = summary;
 
-    if (!r.regular.length && !r.running.length) {
+    if (!r.regular.length && !r.running.length && !r.series.length) {
       var empty = el('div', { class: 'empty' }, [el('div', { text: state.cats.length ? 'По выбранным направлениям на этот период ничего нет.' : 'На этот период событий не нашлось.' })]);
       if (state.cats.length) empty.appendChild(el('button', { class: 'reset', type: 'button', text: 'Снять фильтры', onclick: function () { state.cats = []; save(); render(); } }));
       else if (state.range !== 'all') empty.appendChild(el('button', { class: 'reset', type: 'button', text: 'Показать 14 дней', onclick: function () { state.range = 'all'; render(); } }));
