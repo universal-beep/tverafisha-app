@@ -38,6 +38,27 @@
 
   function inRange(ev, from, to) { var last = ev.end || ev.date; return ev.date <= to && last >= from; }
   function isRunning(ev, from) { return !!ev.end && ev.date < from; }
+
+  /** Событие бесплатное: «бесплатно», «вход свободный», «0 ₽». Без цены — не считаем бесплатным. */
+  function isFree(ev) {
+    var p = (ev.price || '').toLowerCase();
+    return /бесплат|вход\s+свобод|(^|\s)0\s*(?:₽|руб|р\.)/.test(p);
+  }
+
+  /** Поиск по названию и площадке (без учёта регистра); пустой запрос пропускает всё. */
+  function matchQuery(ev, q) {
+    q = (q || '').trim().toLowerCase();
+    if (!q) return true;
+    return (ev.title + ' ' + (ev.place || '')).toLowerCase().indexOf(q) >= 0;
+  }
+
+  /** Подпись цены для карточки: бесплатные подсвечиваем словом. */
+  function priceLabel(ev) { return isFree(ev) ? 'бесплатно' : (ev.price || ''); }
+
+  /** Добавить/убрать событие в избранном (id события, хранится в localStorage). */
+  function toggleFav(list, id) {
+    return list.indexOf(id) >= 0 ? list.filter(function (x) { return x !== id; }) : list.concat([id]);
+  }
   /** Длящееся событие (3+ календарных дня): выставка, курс, серия — «можно зайти в любой день»,
    * в списке идёт ниже однодневных и двухдневных. */
   function isSeries(ev) { return !!ev.end && parseISO(ev.end).getTime() - parseISO(ev.date).getTime() >= 2 * DAY; }
@@ -46,12 +67,17 @@
   }
   function byEnd(a, b) { return a.end.localeCompare(b.end) || a.title.localeCompare(b.title, 'ru'); }
 
-  /** События диапазона с фильтром по направлениям. Счётчики считаются БЕЗ фильтра по направлениям,
+  /** События диапазона с фильтром по направлениям и опциями { free, q, fav, favs }.
+   *  Счётчики считаются БЕЗ фильтра по направлениям (но с учётом опций),
    *  чтобы на чипах было видно, сколько событий в каждом направлении. */
-  function select(events, range, categories) {
+  function select(events, range, categories, opts) {
+    opts = opts || {};
     var from = range[0], to = range[1];
     var chosen = new Set(categories || []);
-    var inR = events.filter(function (e) { return inRange(e, from, to); });
+    var inR = events.filter(function (e) { return inRange(e, from, to); })
+      .filter(function (e) { return !opts.free || isFree(e); })
+      .filter(function (e) { return !opts.fav || (opts.favs || []).indexOf(e.id) >= 0; })
+      .filter(function (e) { return matchQuery(e, opts.q); });
     var counts = {};
     inR.forEach(function (e) { counts[e.category] = (counts[e.category] || 0) + 1; });
     var filtered = chosen.size ? inR.filter(function (e) { return chosen.has(e.category); }) : inR;
@@ -118,5 +144,6 @@
 
   return { RANGES: RANGES, moscowToday: moscowToday, addDays: addDays, rangeFor: rangeFor, select: select,
            groupByDate: groupByDate, dayLabel: dayLabel, parseParams: parseParams, toggleCategory: toggleCategory,
-           timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay };
+           timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay,
+           isFree: isFree, matchQuery: matchQuery, priceLabel: priceLabel, toggleFav: toggleFav };
 });

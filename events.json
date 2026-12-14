@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:03:27+03:00",
+ "generated_at": "2026-12-15T02:24:18+03:00",
  "window": {
   "start": "2026-12-15",
   "end": "2026-12-28"
@@ -33,6 +33,7 @@
    "place": "Спорткомплекс \"Юбилейный\"",
    "price": "250 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
    "also": [],
    "source": "tver.kassir.ru"
@@ -47,6 +48,7 @@
    "place": "Мемориальный комплекс \"Медное\"",
    "price": "550 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
    "also": [],
    "source": "tver.kassir.ru"
@@ -61,6 +63,7 @@
    "place": "Тверской областной дом народного творчества",
    "price": "бесплатно",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/muzey/vo-imya-tebya-rodina-vyistavka",
    "also": [],
    "source": "tver.kassir.ru"
@@ -75,6 +78,7 @@
    "place": "Тверской областной дом народного творчества",
    "price": "бесплатно",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
    "also": [],
    "source": "tver.kassir.ru"
@@ -89,6 +93,7 @@
    "place": "Старицкий арт-клуб «Под мостом», город Старица, ул. Ленина, д. 1, 2-й этаж",
    "price": "бесплатно",
    "description": "Выставка живописи о Волге в арт-клубе «Под мостом» в Старице. Картинам московских художников, писавших с натуры более двадцати лет, соседствуют пейзажи Михаила Абакумова и работы нового поколения.",
+   "image": "https://sun9-47.userapi.com/s/v1/ig2/pcP-PxAf8NXudF8ICoRJ3UhzCV2zcbN6YGDwuHrA7zNilXa3nGkp8ezbO-elCKwP6rXNoU-v_42IPKnxhm7qcNQ1rCHq0w.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x719,1280x852,1440x959,2560x1705&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-208523171_16103",
    "also": [],
    "source": "tverbesplatno"
@@ -103,6 +108,7 @@
    "place": "Рельсы",
    "price": "950 ₽",
    "description": null,
+   "image": null,
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
@@ -117,6 +123,7 @@
    "place": null,
    "price": null,
    "description": "Образовательное мероприятие Центра «Мой бизнес» Тверской области: как сохранить деньги, грамотно организовать бухгалтерский учёт и не допустить ошибок в новых экономических условиях.",
+   "image": "https://sun9-81.userapi.com/s/v1/ig2/cZF-ZvON9f0Ewhebm-MhWahBRp73y0e8D3p77MPpAaM-oc6tDKxjG2nKKpqxJRdYNgG3NEHoQjKxSEjMeADkCFlizHDf2A.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2560x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-182307327_9141",
    "also": [],
    "source": "moibiztvr"
@@ -131,6 +138,7 @@
    "place": "Центр культуры и досуга",
    "price": "200 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/chas-akterskogo-masterstva-trening-po-plastike-i-stsenicheskoy-rechi",
    "also": [],
    "source": "tver.kassir.ru"
@@ -145,6 +153,7 @@
    "place": "Киноконцертный зал Панорама",
    "price": "1800 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/teatr/schelkunchik-klassicheskiy-balet",
    "also": [],
    "source": "tver.kassir.ru"
@@ -159,6 +168,7 @@
    "place": "Рельсы",
    "price": "300 ₽",
    "description": null,
+   "image": null,
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
@@ -173,6 +183,7 @@
    "place": "Котокафе «Мур-мяу», ул. Симеоновская, 60",
    "price": "500 ₽",
    "description": "Мастер-класс по созданию новогодней открытки из бумаги, ниток и вышивки в котокафе «Мур-мяу». Подходит и тем, кто раньше не вышивал; участие стоит 500 ₽.",
+   "image": "https://sun9-45.userapi.com/s/v1/ig2/op7CZXyHnmNrt75Mzrli-7Hltzb9mi2wUol75CcLSwRqD2hKvLlcogybXabyzFKtxQ2u6cOK30yZU7HiVQqbUSpkQmc-jQ.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119740",
    "also": [],
    "source": "afisha69"
@@ -187,6 +198,7 @@
    "place": "Ресторан Богемия, Калинина, 3",
    "price": null,
    "description": "Новогодняя викторина в стиле семи телепередач — от «Кто хочет стать миллионером?» до «Своей игры», с вопросами на эрудицию, смекалку и логику. Длительность 2–2,5 часа, 18+.",
+   "image": "https://sun9-4.userapi.com/s/v1/ig2/MMbTG7QWFukDbN3wdlIDGb34h-qfq41mV9fCewKzwXbb-EPtA-Ef65HU0Ffa8i_3e47AhlAsXRfLYb3UnK4Ie4X8.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2400x2400&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90468",
    "also": [],
    "source": "spravkatver"
@@ -201,6 +213,7 @@
    "place": "ККЗ \"Панорама\"",
    "price": "от 1800 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/klassicheskiy-balet-shchelkunchik/",
    "also": [],
    "source": "koncerttver.ru"
@@ -215,6 +228,7 @@
    "place": null,
    "price": null,
    "description": "Вторая часть лекции Татьяны и Сергея Левиных о Моцарте: продолжение разговора о творчестве гения, новых материалах и знаменитом Реквиеме.",
+   "image": "https://sun9-7.userapi.com/s/v1/ig2/0mOe33s-Pz1ur36Lwd72diN7b7FY2BuRouFYca2p_LN-Th3MnQcRJK7LXLhxswPraQ0Swj2hm9tPbyem6XCPvLwsjUeu1Q.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1280x853&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-188259486_7996",
    "also": [],
    "source": "bogolyubsky_cc"
@@ -229,6 +243,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1236",
    "also": [],
    "source": "teatr-afisha"
@@ -243,6 +258,7 @@
    "place": "Тверь, ул. Советская 54, лекционный зал ТГМВЦ",
    "price": null,
    "description": "Открытие выставки «AgNO₃. Новый век светописи», посвящённой 200-летию первого фотографического изображения и 5-летию Фотолаборатории XIX века. Экспозиция знакомит с мастерами ранней светописи.",
+   "image": "https://sun9-6.userapi.com/s/v1/ig2/H4N-GqlYWNZqwSIsW0o7Gd5e4LZ4Zcz6clY4niy02rSyNHPcNKOkokUDzQJx5AKBzpeTCvC8juVScJDjx7uD1WPA.jpg?quality=95&as=32x20,48x30,72x45,108x68,160x100,240x150,360x225,480x300,540x338,640x400,720x450,1080x675,1280x800,1440x901,2560x1601&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-215199548_465",
    "also": [],
    "source": "19vek"
@@ -257,6 +273,7 @@
    "place": "Лекционный зал ТГМВЦ, Тверь",
    "price": null,
    "description": "Фотовыставка проекта Фотолаборатории XIX века: портреты и виды Твери и области, снятые амбротипией на форматную камеру 1870 года по рецептуре прошлого века.",
+   "image": "https://sun9-63.userapi.com/s/v1/ig2/pjs7iNfHSjLFI47wTTjeUg_XdfLzYa4gpTmH78LP1UIMTTDuXGpo_NA_28TveuswMZ2Etu2pAdEL2oy3LAD9TAi8.jpg?quality=95&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527,1280x1809,1320x1866&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-215199548_462",
    "also": [],
    "source": "19vek"
@@ -271,6 +288,7 @@
    "place": "Библиотека семейного чтения им. П. А. Кропоткина",
    "price": "бесплатно",
    "description": "Выставка Музея тверского быта о старинном тверском пряничном промысле: реплики резных досок, кухонный инвентарь и образцы печатных пряников, в том числе «пряничный горох». Вход свободный, 0+.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/aj-da-prjanik-vkusen-da-sladok-v-tveri-otkrylas-vystavka-o-starinnom-prjanichnom-promysle/",
    "also": [],
    "source": "tverlife.ru"
@@ -285,6 +303,7 @@
    "place": "Тверь, ул. Орджоникидзе",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall6713759_16881",
    "also": [],
    "source": "kakao_champion"
@@ -299,6 +318,7 @@
    "place": "Музей живописи Валентина Сидорова На тёплой земле, бул. Радищева, 41",
    "price": null,
    "description": "Выставка живописи «Зимний вернисаж» в музее Валентина Сидорова «На тёплой земле». Экспозиция открыта с 8 декабря по 12 января 2027 года.",
+   "image": "https://sun9-69.userapi.com/s/v1/ig2/lxq_4o7DPReqqj6tihbiGS24oRdcsq9uPezdRj_wH_1tmem_5ies9CducFnvS5aXYuJ9N7f-7lzcqB1nPbRrPARV.jpg?quality=95&crop=0,0,1277,1805&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x678,540x763,640x905,720x1018,1080x1527,1277x1805&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90439",
    "also": [
     "https://vk.ru/wall-221251433_5088"
@@ -315,6 +335,7 @@
    "place": "Тверский краеведческий музей, ул. Советская, 5",
    "price": null,
    "description": "Основной выставочный проект Константина Путинцева в Тверском краеведческом музее: акварели и графика, посвящённые духу странствий и открытий.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
    "also": [],
    "source": "tverlife.ru"
@@ -329,6 +350,7 @@
    "place": "Музей-заповедник «Торжок», Гостиница Пожарских",
    "price": null,
    "description": "Персональная выставка заслуженного художника России Ольги Волокитиной в Музее-заповеднике «Торжок»: 70 пейзажей, натюрмортов и графических портретов, проникнутых ощущением сказки русской природы.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/v-torzhke-otkrylas-vystavka-zasluzhennogo-hudozhnika-rossii-olgi-volokitinoj/",
    "also": [],
    "source": "tverlife.ru"
@@ -343,6 +365,7 @@
    "place": "Тверской императорский дворец, ул. Советская, 3",
    "price": null,
    "description": "Выставка «Отличники» показывает, в частности, этюд Генриха Семирадского «Дорога из Рима в Альбано» с итальянским пейзажем; к экспозиции выпущен каталог и лимитированная коллекция сувениров.",
+   "image": "https://sun9-72.userapi.com/s/v1/ig2/Pf4KTOHjb9arMQdJa8zvYaolEToK16MtfZsjDSiPFfNm_zUl1z1GHToL1VNsmSwtQJUiVWdW58j8sycXT-dA0jCPwPG2Fw.jpg?quality=95&crop=0,0,2560,1850&as=32x23,48x35,72x52,108x78,160x116,240x173,360x260,480x347,540x390,640x462,720x520,1080x780,1280x925,1440x1041,2560x1850&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-35652362_18388",
    "also": [
     "https://vk.ru/wall-74350584_22920",
@@ -363,6 +386,7 @@
    "place": "Галерея пейзажа имени Е.И. Зверькова, ул. Пушкинская, 6",
    "price": null,
    "description": "Выставка произведений тверского живописца Евгения Карасёва, приуроченная к его 100-летию: пейзажи из собрания семьи художника, выполненные в традициях тверской школы пейзажной живописи.",
+   "image": "https://sun9-52.userapi.com/s/v1/ig2/CP6Iemu5clfIziudpAeDvZCqciszkpofagmylPZBKHWw5SaIGen8raRmISc79xNEf-Q-IN25qPhcJ9JHy8JWdhlHFfV0Tg.jpg?quality=95&crop=0,11,1692,2538&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1692x2538&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-35652362_18379",
    "also": [
     "https://tverlife.ru/mesta/v-tveri-otkryvajut-vystavku-zabytogo-genija-pejzazha/"
@@ -379,6 +403,7 @@
    "place": "Библиотека семейного чтения имени П. А. Кропоткина, ул. Фурманова, д. 1, корп. А",
    "price": "бесплатно",
    "description": "Выставка живописи участников арт-студии «Мастерская идей»: Северное сияние, рождественские улочки и морские пейзажи, написанные любителями под руководством Николая Дулько и Владимира Туричева.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/ot-severnogo-sijanija-do-rozhdestvenskih-ulochek-vystavka-kotoraja-raskrasit-dekabr/",
    "also": [],
    "source": "tverlife.ru"
@@ -393,6 +418,7 @@
    "place": "Музейно-выставочный центр им. Л. Чайкиной, Тверь",
    "price": null,
    "description": "Выставка в Музейно-выставочном центре им. Л. Чайкиной: традиционные рушники, этнографические костюмы, ювелирные украшения, авторские панно и портреты.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/tver-zazhigaet-ot-ajvazovskogo-do-mastera-i-margarity-gid-po-glavnym-sobytijam-vyhodnyh/",
    "also": [],
    "source": "tverlife.ru"
@@ -407,6 +433,7 @@
    "place": "Музей живописи В. М. Сидорова «На тёплой земле»",
    "price": null,
    "description": "Экспозиция более чем из 300 фотографий богослужений и мероприятий с участием Патриарха Кирилла в России и за рубежом, приуроченная к его 80-летнему юбилею.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/tver-zazhigaet-ot-ajvazovskogo-do-mastera-i-margarity-gid-po-glavnym-sobytijam-vyhodnyh/",
    "also": [],
    "source": "tverlife.ru"
@@ -421,6 +448,7 @@
    "place": "наб. реки Лазури, 9А",
    "price": null,
    "description": "Новогодняя программа РМИ с 6 декабря по 14 января: обновлённая экспозиция, концерты, спектакли, детские программы и новогодний кинопоказ. Программа будет дополняться.",
+   "image": "https://sun9-40.userapi.com/s/v1/ig2/hKtkKMt-6CLCElr1mFZrtajvS05qnubysMsjt1aSf_zo9_UegS3wGN5NiLz1481QBDXFluzEQn6ZEJFwJeMUPTzZ.jpg?quality=95&crop=0,0,1270,1270&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1270x1270&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119609",
    "also": [],
    "source": "afisha69"
@@ -435,6 +463,7 @@
    "place": "Тверский краеведческий музей, ул. Советская, 5",
    "price": null,
    "description": "Фотовыставка о Русском Севере в Тверском краеведческом музее: снежные поля, северное сияние и сцены быта коренных народов. Авторы — Пак Чжун Гон из Кореи и Константин Путинцев. 0+.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
    "also": [],
    "source": "tverlife.ru"
@@ -449,6 +478,7 @@
    "place": "Музей живописи Валентина Сидорова, Тверь",
    "price": null,
    "description": "Предрождественская выставка в Музее живописи Валентина Сидорова официально открыта и продлится до Крещения.",
+   "image": "https://sun9-9.userapi.com/s/v1/ig2/84DoV3usQkE19GxmlSxl2RnSZYyyGOjy0F0rbpkcGTa2wb4i8wmXsG_3-Ga9fH9Lw3jETENn1QAP41u4Fgss3eYR.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-221251433_5090",
    "also": [],
    "source": "club221251433"
@@ -463,6 +493,7 @@
    "place": "Арт-цоколь Музея живописи Валентина Сидорова «На тёплой земле», б-р Радищева, 41",
    "price": null,
    "description": "Предпраздничная выставка в Арт-цоколе Музея живописи Валентина Сидорова: объёмные стеклянные витражи Елены Буровой, авторские куклы и живопись Елены Дегтярёвой и Ольги Котенёвой-Пушко.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/ot-nebes-do-zemnyh-chudes-v-tveri-otkrylas-predprazdnichnaja-vystavka/",
    "also": [],
    "source": "tverlife.ru"
@@ -477,6 +508,7 @@
    "place": "Тверской императорский дворец, Венециановский зал, ул. Советская, 3",
    "price": null,
    "description": "В Венециановском зале показывают «Портрет Стромилова» Лавра Плахова, ученика Венецианова, — образ провинциального помещика, написанный во время работы в усадьбах Вышневолоцкого уезда.",
+   "image": "https://sun9-2.userapi.com/s/v1/ig2/G4PPikuyx2O_o8L6sju7_7u1wR3TEqS4GoylMxUnLQke_7kn8VpfV1wnGKGc3VuUSYwHzANRJRY_6Z8Y-1c1ANC9.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-35652362_18350",
    "also": [],
    "source": "tvergallery"
@@ -491,6 +523,7 @@
    "place": "Тверской камерный театр, Двор Пролетарки, 7",
    "price": "бесплатно",
    "description": "Выставка работ с ретро-арт-вечеринки «Акцент» продолжает работать в Тверском камерном театре; экспозиция бесплатна и открыта для всех посетителей.",
+   "image": "https://sun9-47.userapi.com/s/v1/ig2/Mc352CkJfMu0nL5hU2js4th8F4_BuLx_1mW1XICwTFxZZUUJZPwWSRr1WEWOopJPDvYrlMAYrQYlqdkrbPREoypK6lZxLw.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1707x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-236106931_674",
    "also": [],
    "source": "club236106931"
@@ -505,6 +538,7 @@
    "place": "Тверской камерный театр, Двор Пролетарки, 7",
    "price": null,
    "description": "Выставка картин с советской арт-вечеринки арт-проекта «Акцент» в Тверском камерном театре. Часть работ уже продана, оставшиеся экспонаты можно посмотреть или забрать с собой.",
+   "image": "https://sun9-81.userapi.com/s/v1/ig2/YLdEl_aA1mmk3iy9QiRf-z3fwaogOEuTE7H4Co6ka-V8QC_nGM3yuMu4nxI0ZVHyRMZZOx-eoHA7IGFia2Ls2Q3H.jpg?quality=95&as=32x44,48x67,72x100,108x150,160x222,240x333,360x500,480x666,540x749,640x888,720x999,1080x1499,1280x1776,1440x1998,1476x2048&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-236106931_669",
    "also": [],
    "source": "club236106931"
@@ -519,6 +553,7 @@
    "place": "Тверской государственный музейно-выставочный центр, ул. Советская, 54",
    "price": null,
    "description": "Выставка работ парижских мастеров начала XX века из частной коллекции Павла Башмакова: живопись, иллюстрации и эксперименты с формой и цветом. Экспозиция работает до 14 февраля в Тверском музейно-выставочном центре на улице Советской, 54.",
+   "image": null,
    "url": "https://vk.ru/wall-227262166_373",
    "also": [],
    "source": "tver_side"
@@ -533,6 +568,7 @@
    "place": "Городской сад",
    "price": null,
    "description": "Всем гостям колеса обозрения в Городском саду бесплатно наливают горячий чай, акция длится с 6 декабря по 10 января.",
+   "image": "https://sun9-39.userapi.com/s/v1/ig2/3Wl0dwxVE6K3aBs8Rt6vsgR6Sye4XfoAUfo8YtCMUHhYgraaqr0k7EmVKDirEYLGkS8-uchozt51B3Jay1dPBr07.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119710",
    "also": [],
    "source": "afisha69"
@@ -547,6 +583,7 @@
    "place": "Лекционный зал ТГМВЦ",
    "price": null,
    "description": "Фотовыставка проекта Фотолаборатории XIX века: портреты и виды Твери и области, снятые в амбротипии форматной камерой 1870 года. Для любителей истории фотографии и тех, кто хочет тихо поразмышлять среди стеклянных изображений родного края.",
+   "image": "https://sun9-54.userapi.com/s/v1/ig2/dk0Ri2acSVfTKWnbguOZoUtw4ZarJdhCY_LEVnQSDDoK1kWJ5PhXgg6UaEieg0peUCVBfnNX2TTCxiA784_PYV_2wDCXiQ.jpg?quality=95&crop=0,0,1754,2481&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x764,640x905,720x1018,1080x1528,1280x1811,1440x2037,1754x2481&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90453",
    "also": [
     "https://tverlife.ru/mesta/v-tveri-pokazhut-foto-po-tehnologijam-pozaproshlogo-stoletija/"
@@ -563,6 +600,7 @@
    "place": "МБУК «Тверской городской музейно-выставочный центр», Большой зал",
    "price": null,
    "description": "Выставка более 100 оригинальных работ Дали, Пикассо, Матисса, Шагала и других мастеров Парижской школы, разделённая на шесть тематических разделов. Экспонаты впервые показываются в Твери.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/v-tveri-vpervye-pokazyvajut-100-originalnyh-shedevrov-parizhskoj-shkoly/",
    "also": [],
    "source": "tverlife.ru"
@@ -577,6 +615,7 @@
    "place": "Тверь, ул. Пушкинская, д. 6",
    "price": null,
    "description": "Выставка к 100-летию со дня рождения тверского художника Евгения Карасёва: живопись, графические натурные зарисовки и фотохроника мастера пейзажа, любившего родную землю. Открыта до 17 января, 6+.",
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/pAlUekUoAVtsuwDoOJQ7DXeNPVFK3ZrNaXcL3PiTjlhhT56emmiElmhThqXbRz8klqJfqfBypNhvOf_CDN5JZhecrzx7PQ.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-223061401_1015",
    "also": [],
    "source": "club223061401"
@@ -591,6 +630,7 @@
    "place": "Эксперимент Лэнд",
    "price": "500 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
    "also": [],
    "source": "tver.kassir.ru"
@@ -605,6 +645,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1545",
    "also": [],
    "source": "teatr-afisha"
@@ -619,6 +660,7 @@
    "place": "Тверский краеведческий музей, ул. Советская, 5",
    "price": null,
    "description": "Пешеходная тематическая экскурсия по Твери о боях на подступах к Калинину, двухмесячной оккупации и освобождении города 16 декабря 1941 года. Используется радиогид.",
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/ZkuuHaJe647R-CFszzC_XcQCTJy8mwvyL8Rj52pcBA0w49yMzkUUuMYtjIqKqyyfV-4xnA5MqTQVuyp_62c_qiUV.jpg?quality=95&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527,1280x1810,1358x1920&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-22098014_15785",
    "also": [],
    "source": "tvermuzeum"
@@ -633,6 +675,7 @@
    "place": "Библиотека Горького, Деловой информационный центр",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261216-3/",
    "also": [],
    "source": "tverlib.ru"
@@ -647,6 +690,7 @@
    "place": "Библиотека Горького, Славянский зал",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261216-1/",
    "also": [],
    "source": "tverlib.ru"
@@ -661,6 +705,7 @@
    "place": "Библиотека Горького, Отдел патентно-технической и экологической информации",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261216-2/",
    "also": [],
    "source": "tverlib.ru"
@@ -675,6 +720,7 @@
    "place": "Библиотека Горького, Актовый зал",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261216/",
    "also": [],
    "source": "tverlib.ru"
@@ -689,6 +735,7 @@
    "place": null,
    "price": null,
    "description": "Семинар Центра «Мой бизнес» о маркировке отдельных видов сладостей и кондитерских изделий в системе «Честный знак».",
+   "image": "https://sun9-81.userapi.com/s/v1/ig2/cZF-ZvON9f0Ewhebm-MhWahBRp73y0e8D3p77MPpAaM-oc6tDKxjG2nKKpqxJRdYNgG3NEHoQjKxSEjMeADkCFlizHDf2A.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2560x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-182307327_9141",
    "also": [],
    "source": "moibiztvr"
@@ -703,6 +750,7 @@
    "place": "Котокафе Мур-мяу, ул. Симеоновская, 60",
    "price": "1000₽",
    "description": null,
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/Z8lUQV12zoi9E-it4yl6qPb1V6rsc9bFNT9WQYDEk4kgx0faeZ6T1rPVXXQIm9xxUCAIf2ZAkrNTnsLgWWfIuzGe6paDVw.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119771",
    "also": [],
    "source": "afisha69"
@@ -717,6 +765,7 @@
    "place": "Центр современной культуры «Рельсы», Тверь, ул. Трёхсвятская, д. 18А",
    "price": "бесплатно",
    "description": null,
+   "image": "https://sun9-53.userapi.com/s/v1/ig2/-eVNaUo31yXdnqUJ414Iy4ef-9C8ZBFrg73iA8kGbu7gPDteTZWDFsBsV1j_tMWg8fhGSlxUF5osNGSMkUEpUYpb.jpg?quality=95&crop=0,0,1280,853&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1280x853&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-208523171_16194",
    "also": [],
    "source": "tverbesplatno"
@@ -731,6 +780,7 @@
    "place": "Котокафе Мур-мяу, ул. Симеоновская, 60",
    "price": "1000₽",
    "description": null,
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/Z8lUQV12zoi9E-it4yl6qPb1V6rsc9bFNT9WQYDEk4kgx0faeZ6T1rPVXXQIm9xxUCAIf2ZAkrNTnsLgWWfIuzGe6paDVw.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119771",
    "also": [],
    "source": "afisha69"
@@ -745,6 +795,7 @@
    "place": "Детский музейный центр Тверского краеведческого музея, ул. Советская, 3А",
    "price": null,
    "description": null,
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/Abdt597FE5e9DZY8xTZcZK107eUj6WOVtl6bWv_PepK4cqlz2_1r8bMG8yEoVHseM_Za983JK58Tz8GeILkYTkZ2gez6xg.jpg?quality=95&as=32x21,48x31,72x47,108x70,160x104,240x155,360x233,480x311,540x350,640x414,720x466,1080x699,1280x829,1440x933,2560x1658&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-22098014_15738",
    "also": [],
    "source": "tvermuzeum"
@@ -759,6 +810,7 @@
    "place": "Тверская академическая областная филармония имени С. Я. Лемешева",
    "price": null,
    "description": "Торжественная программа к 85-летию освобождения Калинина в Тверской филармонии: ведущие солисты, Симфонический оркестр под управлением Евгения Афанасьева и Хоровая капелла Максима Перадзе. 6+.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/muzyka-pamjati-koncert-k-jubileju-osvobozhdenija-goroda-kalinina/",
    "also": [
     "https://tverlife.ru/mesta/muzyka-na-ljuboj-vkus-dekabrskie-koncerty-v-tverskoj-filarmonii/"
@@ -775,6 +827,7 @@
    "place": "ТЦ Плаза (Свободный пер, 9, оф. 313)",
    "price": "750 рублей",
    "description": "Открытый разговор с психологами о балансе «давать — принимать»: почему давать бывает проще, чем получать, и как научиться принимать с благодарностью без чувства долга.",
+   "image": "https://sun9-65.userapi.com/s/v1/ig2/VnUkTEzSbJ5onas1hcAIs0Ze8L-8MEaHSa62fD_6wrPCwXtABuMh_aSq_ZJPLIQ6iQFwFgRTi91ek1O6v6DDZiMSQnXsxg.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,960x1280&from=bu&cs=960x0",
    "url": "https://vk.ru/wall-212069516_5597",
    "also": [],
    "source": "lectory_tver"
@@ -789,6 +842,7 @@
    "place": "Паб ПроПаб, Новоторжская, 18к1",
    "price": null,
    "description": "Викторина о мемах разных лет: команды отвечают на вопросы на эрудицию, смекалку и логику, ужинают в пабе и получают призы. 18+, возможна нецензурная лексика.",
+   "image": "https://sun9-51.userapi.com/s/v1/ig2/FWKtKQjJEFtjeqstrsUf7-FK56pkoB0QDFa634QwbpEpsN2ESOm-jEikYmaMmafmCVGGBttzccL-gQn5AGwDXqSf.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2400x2400&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90540",
    "also": [],
    "source": "spravkatver"
@@ -803,6 +857,7 @@
    "place": "Ресторан Богемия, Калинина, 3",
    "price": null,
    "description": "Развлекательная викторина по советскому кино: сцены, цитаты, саундтреки, персонажи и режиссёры, а один из туров посвящён новогодней тематике. Длительность 2–2,5 часа, 18+.",
+   "image": "https://sun9-82.userapi.com/s/v1/ig2/DrDwHOJw9DmPD5VOxqaBhPL16CrvF9s195JabyzT7wguycr8JGcSiohQt23nKuw95yHCJG5h-z-eD2gfmh7avrst.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2400x2400&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90525",
    "also": [],
    "source": "spravkatver"
@@ -817,6 +872,7 @@
    "place": "Тверь",
    "price": "1700 ₽",
    "description": null,
+   "image": null,
    "url": "https://lectory2.ru/",
    "also": [],
    "source": "lectory2.ru"
@@ -831,6 +887,7 @@
    "place": "ДК Металлист",
    "price": "1200 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/teatr/moya-jena-lgunya-nashe-vremya-1",
    "also": [],
    "source": "tver.kassir.ru"
@@ -845,6 +902,7 @@
    "place": "Дом 36, ул. Советская, 36",
    "price": "от 300 ₽",
    "description": "Просмотр и обсуждение художественного фильма «Доктор Вера» (1967) о молодом враче, спасавшем раненых в оккупированном Калинине.",
+   "image": "https://sun9-9.userapi.com/s/v1/ig2/pXT7PzN4S-PGlHH-imtYjI4n7t1ffmoTeFVUZmbbhInUDQBT8iwsAZuAIIkpaAyi6yAakgY1CdnfuZROVxx1WVU8.jpg?quality=95&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1280x1600,1440x1800,1728x2160&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-211140867_5486",
    "also": [
     "https://vk.ru/wall-211140867_5475"
@@ -861,6 +919,7 @@
    "place": "ТЦ Плаза (Свободный пер, 9, оф 313)",
    "price": "750 рублей",
    "description": "Встреча с психологами Еленой Васильевой и Русланом Габараевым о балансе «брать — давать»: откуда берётся чувство долга за подарок и как научиться дарить и получать в радость.",
+   "image": "https://sun9-85.userapi.com/s/v1/ig2/T5DAurdWPF3C6Zm2fjg9okdrp2tsfXTzpFLOJKRoU_m8qe-ONWteqzdx7m-w_UiWcGQgybc5i_5LkPw1ND0qk7EO-cko2A.jpg?quality=95&crop=0,0,1587,2245&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x764,640x905,720x1019,1080x1528,1280x1811,1440x2037,1587x2245&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-212069516_5570",
    "also": [
     "https://vk.ru/wall-212069516_5548",
@@ -878,6 +937,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1237",
    "also": [],
    "source": "teatr-afisha"
@@ -892,6 +952,7 @@
    "place": "Котокафе Мур-мяу, ул. Симеоновская, 60",
    "price": "1000₽",
    "description": "Мастер-класс по росписи обвесов в котокафе «Мур-мяу»: распишут фигурку, которая станет аксессуаром для сумки, рюкзака или ключей. Стоимость 1000 ₽, материалы, чай и общение с котиками включены.",
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/Z8lUQV12zoi9E-it4yl6qPb1V6rsc9bFNT9WQYDEk4kgx0faeZ6T1rPVXXQIm9xxUCAIf2ZAkrNTnsLgWWfIuzGe6paDVw.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119771",
    "also": [],
    "source": "afisha69"
@@ -906,6 +967,7 @@
    "place": "ДК \"Металлист\"",
    "price": "от 1200 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/moya-zhena-lgunya-2026/",
    "also": [],
    "source": "koncerttver.ru"
@@ -920,6 +982,7 @@
    "place": "ДК «Пролетарка»",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://dkproletarka.ru/afisha/gala-kontsert-xix-oblastnogo-detsko-yunosheskogo-festivalya-patrioticheskoy-pesni-otechestvo-2026/",
    "also": [],
    "source": "dkproletarka.ru"
@@ -934,6 +997,7 @@
    "place": "Центр культуры и досуга",
    "price": "300 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/prodoljaem-traditsii-art-masterskaya",
    "also": [],
    "source": "tver.kassir.ru"
@@ -948,6 +1012,7 @@
    "place": null,
    "price": null,
    "description": "Онлайн-семинар о том, как малому бизнесу Твери вырастить собственные ИТ-кадры, когда нет бюджета на рекрутинг, и как работа команды связана с продажами.",
+   "image": "https://sun9-81.userapi.com/s/v1/ig2/cZF-ZvON9f0Ewhebm-MhWahBRp73y0e8D3p77MPpAaM-oc6tDKxjG2nKKpqxJRdYNgG3NEHoQjKxSEjMeADkCFlizHDf2A.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2560x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-182307327_9141",
    "also": [],
    "source": "moibiztvr"
@@ -962,6 +1027,7 @@
    "place": "Библиотека Горького, Зал искусств",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261217/",
    "also": [],
    "source": "tverlib.ru"
@@ -976,6 +1042,7 @@
    "place": "ул. Хромова, 27",
    "price": "850 ₽",
    "description": null,
+   "image": "https://sun9-82.userapi.com/s/v1/ig2/duqax4TqU9OdcQwFO_bjn_uHzRoOys34mso8QvWUA2pIJuFi-qkUq4MbR_8paAYWNOsBLTJrJl3DW_6xvzNbsDCS.jpg?quality=95&crop=0,0,1240,1747&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1014,1080x1522,1240x1747&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119614",
    "also": [],
    "source": "afisha69"
@@ -990,6 +1057,7 @@
    "place": "Галерея пейзажа им. Е. И. Зверькова, Тверь, ул. Пушкинская, д. 6",
    "price": null,
    "description": null,
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/wtFfpCh3Bw43Kcwn5ajSe6ThTbRJgRP6fqFXKFNazPuiVmPd9_hIf1-POQUYYo7AOAiw39VzY5BCN8WaueXvypEmAh472A.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-223061401_999",
    "also": [],
    "source": "club223061401"
@@ -1004,6 +1072,7 @@
    "place": "Котокафе Мур-мяу, ул. Симеоновская, 60",
    "price": "650₽",
    "description": "Участники превратят деревянные палочки для мороженого в сказочного солдатика: раскрасят детали, нарисуют лицо и добавят элементы костюма. В стоимость включены материалы, чай, печенье и общение с котиками котокафе.",
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/MVsUV44EzM2m_3QAvSxscdNaOgvsD6lfGQhkA_KztHT75PfDMSApOd1DeZy3jYSy25SEA_WvDdc1-UHRbCQ7MvXZ.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119791",
    "also": [],
    "source": "afisha69"
@@ -1018,6 +1087,7 @@
    "place": "Библиотека Горького, Актовый зал",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261217-2/",
    "also": [],
    "source": "tverlib.ru"
@@ -1032,6 +1102,7 @@
    "place": "Тверская академическая областная филармония имени С. Я. Лемешева",
    "price": null,
    "description": "Джазовый концерт в филармонии имени Лемешева с участием американского вокалиста и танцора Тая Стивенса и Трио Олега Бутмана: от классических стандартов до авторских композиций и бродвейской классики. 12+.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/dzhaz-bez-granic-taj-stivens-i-trio-olega-butmana-17-dekabrja-v-tveri/",
    "also": [],
    "source": "tverlife.ru"
@@ -1046,6 +1117,7 @@
    "place": "Спорткомплекс \"Юбилейный\"",
    "price": "250 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/sport/massovoe-katanie-1",
    "also": [],
    "source": "tver.kassir.ru"
@@ -1060,6 +1132,7 @@
    "place": "Камерный театр Тверь",
    "price": "900 ₽",
    "description": "Сказочная постановка группы Кирилла Мазура проекта «Гримёрка» по мотивам пьесы Евгения Шварца «Два клёна» — история о смелости, трудолюбии, верности и настоящих испытаниях.",
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/YdqX1cAjtq4_rVtwe-3dmGfQvuhseWKTbQOg5L2mB-bWaPamUkX315PgvJq-90JyrH5ni_P2x6cD0HWZoIE8ySeC.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
    "url": "https://vk.com/wall-235332943_613",
    "also": [
     "https://vk.ru/wall-212069516_5575",
@@ -1077,6 +1150,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1502",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -1093,6 +1167,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1209",
    "also": [],
    "source": "teatr-afisha"
@@ -1107,6 +1182,7 @@
    "place": "ДК «Пролетарка»",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://dkproletarka.ru/afisha/novogodnyaya-kontsertnaya-programma-yelkiny-istorii/",
    "also": [],
    "source": "dkproletarka.ru"
@@ -1121,6 +1197,7 @@
    "place": "ДЦ Истоки, Петербургское шоссе, 95, стр. 1",
    "price": null,
    "description": "Дети от 6 лет сделают конверт для письма Деду Морозу. Занятие пройдёт в ДЦ «Истоки».",
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/l0zO4OMugVT-y9n_bo2se4uNlLx0v0mjFqm5HLnMLP6KgDZgI5yHJMD7frXuVC-3FlwvzKEfLQl6yIR0KgNcC9mHer8iZQ.jpg?quality=95&crop=0,0,640,904&as=32x45,48x68,72x102,108x153,160x226,240x339,360x508,480x678,540x763,640x904&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119644",
    "also": [],
    "source": "afisha69"
@@ -1135,6 +1212,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2602",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -1151,6 +1229,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "400 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/den-zimnih-chudes-v-mur-myau",
    "also": [],
    "source": "tver.kassir.ru"
@@ -1165,6 +1244,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1504",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -1181,6 +1261,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "400 ₽",
    "description": "Участники сделают новогоднюю открытку в котокафе «Мур-мяу». Стоимость — 400 ₽.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/sozdanie-novogodney-otkryitki_2026-12-18",
    "also": [
     "https://vk.ru/wall-83486606_119653"
@@ -1197,6 +1278,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": "Премьера музыкальной сказки «Щелкунчик» по мотивам Э. Т. А. Гофмана в Тверском театре драмы: история Мари и деревянного солдатика, музыка Чайковского, песни и танцы. До спектакля — встреча с Дедом Морозом и Снегурочкой. Возраст 6+.",
+   "image": "https://sun9-9.userapi.com/s/v1/ig2/TewtvLC1nzTNkA3szqAu-5Z287zQFRT9UdSklH965w0gRnTehUj55yIJd7llVJ4w0sU9m6PwOxbIBhnicMDEOgqXYgKd4w.jpg?quality=95&as=32x45,48x68,72x102,108x153,160x227,240x340,360x510,480x680,540x765,640x907,720x1020,1080x1530,1280x1813,1440x2040,1807x2560&from=bu&cs=1080x0",
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1255",
    "also": [
     "https://vk.ru/wall-38565348_90469",
@@ -1215,6 +1297,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "600 ₽",
    "description": "Мастер-класс по созданию котошара для ёлки в котокафе «Мур-мяу». Стоимость — 600 ₽.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/kotoshar-na-yolku_2026-12-18",
    "also": [
     "https://vk.ru/wall-83486606_119653"
@@ -1231,6 +1314,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "600 ₽",
    "description": "Роспись глиняных кулонов в котокафе «Мур-мяу». Стоимость — 600 ₽ за один кулон.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/rospis-glinyanyih-kulonov_2026-12-18",
    "also": [
     "https://vk.ru/wall-83486606_119653"
@@ -1247,6 +1331,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "650 ₽",
    "description": "Роспись магнитных мини-холстов в котокафе «Мур-мяу». Стоимость — 650 ₽.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/rospis-magnitnyih-mini-holstov_2026-12-18",
    "also": [
     "https://vk.ru/wall-83486606_119653"
@@ -1263,6 +1348,7 @@
    "place": "ул. Планерная, 4",
    "price": "850 ₽",
    "description": "Дети от 7 лет вырежут, склеят и украсят козочку из фоамирана — ёлочную игрушку или подарок. Все материалы включены в стоимость.",
+   "image": "https://sun9-82.userapi.com/s/v1/ig2/duqax4TqU9OdcQwFO_bjn_uHzRoOys34mso8QvWUA2pIJuFi-qkUq4MbR_8paAYWNOsBLTJrJl3DW_6xvzNbsDCS.jpg?quality=95&crop=0,0,1240,1747&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1014,1080x1522,1240x1747&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119614",
    "also": [],
    "source": "afisha69"
@@ -1277,6 +1363,7 @@
    "place": "Тверский краеведческий музей",
    "price": null,
    "description": "Лекция о культуре светской жизни и бальном этикете рубежа XIX–XX веков: мода и костюм для новогоднего бала, портнихи, модные магазины, куаферы, парфюм и украшения.",
+   "image": "https://sun9-53.userapi.com/s/v1/ig2/QNlO_uI8nXXaceXDPAewzfEFdhEhSis4tku1DdoGPuquDb55mQBJi60r1kqwQTm6l1TCiRbWUuw8j10cNComHBhp.jpg?quality=95&crop=0,0,1358,1920&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527,1280x1810,1358x1920&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-22098014_15768",
    "also": [],
    "source": "tvermuzeum"
@@ -1291,6 +1378,7 @@
    "place": "ДК Металлист",
    "price": "1200 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/shou/andrey-beburishvili-stand-ap",
    "also": [],
    "source": "tver.kassir.ru"
@@ -1305,6 +1393,7 @@
    "place": "Центр культуры и досуга",
    "price": "бесплатно",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/shou/pro_morozov-tv--skazka-vyihodit-v-pryamoy-efir",
    "also": [
     "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/"
@@ -1321,6 +1410,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "1000 ₽",
    "description": "Роспись новогодних пряников в котокафе «Мур-мяу»: 3 пряника за 1000 ₽, при записи вдвоём каждый получает открытку в подарок.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/rospis-novogodnih-pryanikov_2026-12-18",
    "also": [
     "https://vk.ru/wall-83486606_119653"
@@ -1337,6 +1427,7 @@
    "place": "бульвар Радищева, 4",
    "price": null,
    "description": "Арт-вечер с лекцией Николая Дулько о Сергее Дягилеве и русском балете: как он открыл Европе русскую музыку и балет и организовал «Русские сезоны». Длительность 2,5 часа, 18+, в стоимость входят вино и закуски.",
+   "image": "https://sun9-87.userapi.com/s/v1/ig2/OBkFBU3HXcbeTpwdl7mophUpdy0nGmdp6Yc2ssxDVCOvXI-WpdvyO11bPrXSmB0VMBu78vYXBUaNA-Engxi2101C.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90457",
    "also": [],
    "source": "spravkatver"
@@ -1351,6 +1442,7 @@
    "place": "Тверская филармония",
    "price": null,
    "description": "Сюжетный концерт «Мистер Икс» в Тверской филармонии: история таинственного циркового артиста, вдовы-наследницы и барона в исполнении солистов столичных музыкальных театров.",
+   "image": "https://sun9-40.userapi.com/s/v1/ig2/inOo50nWfuMDxGfAbWOUYc21cf-2YFqjWE0twbQM5ylbbqbk9H787NAVWiRYp8pWobElO-CY9_uhQb0gj824kBCO3E6GAA.jpg?quality=95&crop=0,0,1234,1721&as=32x45,48x67,72x100,108x151,160x223,240x335,360x502,480x669,540x753,640x893,720x1004,1080x1506,1234x1721&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90409",
    "also": [
     "https://tverlife.ru/mesta/zagadka-mistera-iks-v-tveri-ozhivjot-istorija-o-strasti-i-svetskih-intrigah/"
@@ -1367,6 +1459,7 @@
    "place": "ДК Химволокно",
    "price": null,
    "description": "Новогодний квартирник с героями Костей и Таней, Алисой и Сашей: юмор, новые забавные истории из жизни двух пар и праздничные сюрпризы. 14+.",
+   "image": "https://sun9-71.userapi.com/s/v1/ig2/x4eGN8qpBSlaVctwbvnP40yMI-5ebRGdJtPCfsqALFBsx3V5ygZ_zoDXQumZyyw_7jX7QWvO7DA-0U8_d6kcLwZ69gmcgQ.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
    "url": "https://vk.ru/wall-38565348_90498",
    "also": [
     "https://tverlife.ru/mesta/prazdnik-s-harakterom-novogodnij-kvartirnik-novye-istorii-jumor-i-sjurprizy/",
@@ -1384,6 +1477,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2667",
    "also": [],
    "source": "teatr-afisha"
@@ -1398,6 +1492,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1210",
    "also": [],
    "source": "teatr-afisha"
@@ -1412,6 +1507,7 @@
    "place": "Бар База, Тверь, ул. Красина 28",
    "price": null,
    "description": "Праздничный стендап-вечер со Снегурочками: шутки про бывших и ипотеку, гадалка, хороводы, интерактивы и караоке в конце. Для тех, кто любит новогоднее веселье без пафоса.",
+   "image": null,
    "url": "https://vk.ru/wall-241655552_236",
    "also": [],
    "source": "openmictver"
@@ -1426,6 +1522,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "1000 ₽",
    "description": "Создание интерьерного новогоднего украшения в котокафе «Мур-мяу». Стоимость — 1000 ₽, при записи вдвоём — 1800 ₽ за двоих.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/sozdanie-interernogo-ukrasheniya_2026-12-18",
    "also": [
     "https://vk.ru/wall-83486606_119653"
@@ -1442,6 +1539,7 @@
    "place": "Котокафе \"Мур-мяу\"",
    "price": "400 ₽",
    "description": "Новогодний квиз в котокафе «Мур-мяу». Стоимость — 400 ₽, каждый участник получит имбирный пряник в подарок.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/novogodniy-kviz_2026-12-18",
    "also": [
     "https://vk.ru/wall-83486606_119653"
@@ -1458,6 +1556,7 @@
    "place": "ДК \"Металлист\"",
    "price": "от 1500 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/andrey-beburishvili/",
    "also": [],
    "source": "koncerttver.ru"
@@ -1472,6 +1571,7 @@
    "place": "Тверь, ул. Орджоникидзе",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall6713759_16881",
    "also": [],
    "source": "kakao_champion"
@@ -1486,6 +1586,7 @@
    "place": "Дом 36, ул. Советская, 36",
    "price": "от 300 ₽",
    "description": "Историк Олег Усенко проведёт лекцию о «Золотом веке» правления Екатерины II.",
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/zaFy_bI67P2uaNmREJ_hXC2KFLYTzDg_3ZJQttdzmydTwSlAHBjpqulpTrpHyGFdZOSK34uBMT3_gRlc-gKhylMbC8ClNw.jpg?quality=95&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1015,1080x1522,1280x1804,1420x2001&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-211140867_5475",
    "also": [],
    "source": "dom36tver"
@@ -1500,6 +1601,7 @@
    "place": "Городской сад",
    "price": null,
    "description": "Гости в новогоднем костюме, рассказавшие стихотворение или спевшие песню оператору, получают сладкий сюрприз у колеса обозрения в Городском саду.",
+   "image": "https://sun9-39.userapi.com/s/v1/ig2/3Wl0dwxVE6K3aBs8Rt6vsgR6Sye4XfoAUfo8YtCMUHhYgraaqr0k7EmVKDirEYLGkS8-uchozt51B3Jay1dPBr07.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119710",
    "also": [],
    "source": "afisha69"
@@ -1514,6 +1616,7 @@
    "place": "Библиотека Горького, -15.00 Холл 1 этажа",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261219-1/",
    "also": [],
    "source": "tverlib.ru"
@@ -1528,6 +1631,7 @@
    "place": "Арт-студия Фабрика Мечты, 1-я ул. Вагонников, 19",
    "price": null,
    "description": "Бережная подготовка к празднику для детей от 1 до 2,5 лет: знакомство с образом Деда Мороза через картинки и игру, чтобы снизить тревожность. Проведёт ведущий Алексей Евстифеев, мест ограниченное количество.",
+   "image": "https://sun9-81.userapi.com/s/v1/ig2/PzCIhFRq_KNRzJiKDsRXLEjfuiRdt8W7-8XPRIy4wRWOKcX7vG5IS8oZgmX4-ZpzqYLrN9FcLFRgVzKKyWfZQwb2.jpg?quality=95&crop=0,0,1357,1920&as=32x45,48x68,72x102,108x153,160x226,240x340,360x509,480x679,540x764,640x906,720x1019,1080x1528,1280x1811,1357x1920&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119613",
    "also": [],
    "source": "afisha69"
@@ -1542,6 +1646,7 @@
    "place": "Тверской областной дом народного творчества",
    "price": "бесплатно",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/podklyuchay-novyiy-god-novogodnyaya-programma",
    "also": [],
    "source": "tver.kassir.ru"
@@ -1556,6 +1661,7 @@
    "place": "Бюро детских дел, ул. Троицкая, 1Б/27",
    "price": "3000 ₽",
    "description": null,
+   "image": "https://sun9-49.userapi.com/s/v1/ig2/1Jv4LXoxMgyY6mlQXMR5bIRW--bJvjMQ1U1tuacxc0pwywIyFeBhzt-mjZSiLUVWz0U17UcGUS5mxiyf2FDk3xz1-hdLtg.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119649",
    "also": [],
    "source": "afisha69"
@@ -1570,6 +1676,7 @@
    "place": "Арт-студия Фабрика Мечты, 1-я ул. Вагонников, 19",
    "price": "700 ₽",
    "description": "Игровая программа для детей 3–6,5 лет с ведущим Алексеем Евстифеевым: игры, конкурсы и стихи, в финале сюрприз и памятный приз каждому. Стоимость — 700 ₽.",
+   "image": "https://sun9-37.userapi.com/s/v1/ig2/rlId0vXfiuyBBpBvJvMMorFC8GIs03MsKr3f2O2G-O6gbp5otIoldN3RYkL95dbkTpOeHO3EjhT-EpVi-sFzM7VgR8BeJA.jpg?quality=95&crop=0,0,1080,1527&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119670",
    "also": [],
    "source": "afisha69"
@@ -1584,6 +1691,7 @@
    "place": "Ролевой чердак",
    "price": "700 ₽",
    "description": "Программа для детей 7–13 лет: мастер-классы по ёлочным игрушкам (изделие уносят домой), праздничное чаепитие с новогодним мультфильмом. До 15 гостей.",
+   "image": "https://sun9-7.userapi.com/s/v1/ig2/6ebTaBciu2js2wfQYuNnHt8P8_DDYDJW0c71SJnwWoBYwkhzMmU9TgE7L8NyvOtI2tVopQwsBYrjGR4BU12oBmWc.jpg?quality=95&crop=0,0,1000,1000&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1000x1000&from=bu&cs=1000x0",
    "url": "https://vk.ru/wall-243740525_4",
    "also": [],
    "source": "roleplayloft"
@@ -1598,6 +1706,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "950 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -1612,6 +1721,7 @@
    "place": "Бебеля 5/24",
    "price": "бесплатно",
    "description": "Новогодний маркет с участием кофейни АРЕО, кондитеров «ПОЛЬЗА» и варений «Тваренье Смелое-Варенье»: круассаны, глинтвейн, десерты без сахара и джемы из овощей и фруктов.",
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/m1EkhO0PSrEFu4LFkyOcZBeMgSbFb_QfSspTFctcIHAKSyHwE53YrlZpy0sBTcJ5dNXMDT22kgRw1UrgPR_NjX_p.jpg?quality=95&as=32x42,48x63,72x95,108x142,160x211,240x316,360x474,480x632,540x711,640x843,720x948,828x1090&from=bu&cs=828x0",
    "url": "https://vk.ru/wall-229012611_2078",
    "also": [],
    "source": "club229012611"
@@ -1626,6 +1736,7 @@
    "place": "Бебеля 5/24",
    "price": "бесплатно",
    "description": "Маркет авторских игрушек и сувениров: ватные ёлочные украшения «Мы из ваты», текстильные игрушки Ирины Калужиной, вязаные вещи «Доктор с жирафиком» и открытки «КВАКУШИНО».",
+   "image": "https://sun9-85.userapi.com/s/v1/ig2/LmUbxNVMiOBc-H4QKapHvGPqtBZyFATVl2OeffwWx8U0hWnYVVIiugzGQZv60mJnfFR2Klis5bOuxw-W9lYZycdt7nFo6w.jpg?quality=95&as=32x39,48x59,72x89,108x133,160x197,240x296,360x444,480x592,540x667,640x790,720x889,828x1022&from=bu&cs=828x0",
    "url": "https://vk.ru/wall-229012611_2081",
    "also": [],
    "source": "club229012611"
@@ -1640,6 +1751,7 @@
    "place": "Рельсы",
    "price": "бесплатно",
    "description": "Новогодний маркет с изделиями ручной работы: мастера представили сказочное семейство козочек и барашиков к наступающему 2027 году. 19 декабря с 12:00 до 19:00, Бебеля 5/24, вход свободный.",
+   "image": "https://sun9-81.userapi.com/s/v1/ig2/UVzT6fg9GWP01BzwlEXG_lGI_r0qymwmwMwnxKzSa_uba-inToGbZWuyu4ZYxaJ4WpDd45SGVtO8-shI-LXaKarF.jpg?quality=95&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://therails.cc/",
    "also": [
     "https://vk.ru/wall-19087605_11003",
@@ -1660,6 +1772,7 @@
    "place": "Ролевой чердак, ул. Медниковская, 55/25, 3 этаж",
    "price": "1300 ₽",
    "description": "Новогодняя вечеринка в теме «Маскарад»: настолки и ролевки, конкурсы с подарками, мастер-классы по ёлочным игрушкам и бал в 19:00. Приходят в костюмах и масках.",
+   "image": "https://sun9-50.userapi.com/s/v1/ig2/O9cd9-wSjMODcEGxMwUD8kd0Tcu35bJF4bib6gbLN8zQNZ5fAkQ52xA86WOhTkSOcTZj5SbJ2ONh6cR76g0qsALR.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-243740525_1",
    "also": [
     "https://vk.ru/wall-243740525_2"
@@ -1676,6 +1789,7 @@
    "place": null,
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall-201943527_10344",
    "also": [
     "https://vk.ru/wall-201943527_10341"
@@ -1692,6 +1806,7 @@
    "place": "Центр культуры и досуга",
    "price": "бесплатно",
    "description": "Первый день фестиваля «ПРО_МОРОЗОВ» в Центре культуры и досуга Лихославля: сказочная пресс-конференция, на которой Луми Тайкури и волшебные гости расскажут о своих владениях.",
+   "image": null,
    "url": "https://tver.kassir.ru/festivali/pro_morozov-festival-lihoslavlskogo-munitsipalnogo-okruga",
    "also": [
     "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/"
@@ -1708,6 +1823,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "950 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -1722,6 +1838,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1506",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -1738,6 +1855,7 @@
    "place": null,
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall-201943527_10344",
    "also": [
     "https://vk.ru/wall-201943527_10341"
@@ -1754,6 +1872,7 @@
    "place": "Библиотека Горького, Славянский зал",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261219-2/",
    "also": [],
    "source": "tverlib.ru"
@@ -1768,6 +1887,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1247",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -1784,6 +1904,7 @@
    "place": "ТГМВЦ, ул. Советская, 54, лекционный зал",
    "price": null,
    "description": "Мастер-класс в ТГМВЦ: распишут готовые гипсовые конфетки акриловыми красками, украсят новогодними наклейками и атласной лентой — в итоге 3 винтажные игрушки ручной работы.",
+   "image": "https://sun9-77.userapi.com/s/v1/ig2/3fOxngb4aHGDTzPuHCkxlPlXKNeE0nqZVTjYagNSp6VZr-EFils5VTvDjEtfRmnkcVi08vQkRHX8HVPYKQntuJwe.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119701",
    "also": [],
    "source": "afisha69"
@@ -1798,6 +1919,7 @@
    "place": "Бюро детских дел, ул. Троицкая, 1Б/27",
    "price": "3000 ₽",
    "description": "Зимняя программа для детей с Эльзой, Снеговиком и оленом Свеном: танцы, снежные угощения, дискотека, фотозона и встреча с Дедом Морозом. Стоимость 3000 ₽ за ребёнка и взрослого.",
+   "image": "https://sun9-49.userapi.com/s/v1/ig2/1Jv4LXoxMgyY6mlQXMR5bIRW--bJvjMQ1U1tuacxc0pwywIyFeBhzt-mjZSiLUVWz0U17UcGUS5mxiyf2FDk3xz1-hdLtg.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119649",
    "also": [],
    "source": "afisha69"
@@ -1812,6 +1934,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2585",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -1828,6 +1951,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "950 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -1842,6 +1966,7 @@
    "place": null,
    "price": "700 руб (билет на 1 день) / 1200 руб (абонемент на 2 дня)",
    "description": "Первый день мастер-класса Ренаты Нечаевой: крыловидные гусли (9 струн), история инструмента и первые мелодии за считанные минуты без музыкальной теории. Инструменты предоставляет преподаватель.",
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/DaJXQ9UOickHAq4syo3AGrgijcjq-iy64E-pdStE9aTY35Ur4Tr1qEc7guBvxdPaMeANj_SO5BcN6G_E_hwNt9om.jpg?quality=95&crop=0,0,1079,1280&as=32x38,48x57,72x85,108x128,160x190,240x285,360x427,480x569,540x641,640x759,720x854,1079x1280&from=bu&cs=1079x0",
    "url": "https://vk.ru/wall-188259486_8124",
    "also": [],
    "source": "bogolyubsky_cc"
@@ -1856,6 +1981,7 @@
    "place": "Ролевой чердак, ул. Медниковская, 55/25, 3 этаж",
    "price": "1300 ₽",
    "description": "Кастомная настольная игра «Бункер: отряд Дамблдора» — версия «Бункера» в теме Гарри Поттера: игроки собирают отряд Дамблдора и ищут среди своих тех, кто на стороне Тёмного Лорда.",
+   "image": "https://sun9-53.userapi.com/s/v1/ig2/4pTbhOuZ8E4acVmXfPjwu0wJabc9QWczL90l3M6YKLF07D9v2RU4KQqB6bXmjGtUjRgygcMlR4KgpJHq790Uc4K1.jpg?quality=95&crop=0,0,1000,1000&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1000x1000&from=bu&cs=1000x0",
    "url": "https://vk.ru/wall-243740525_24",
    "also": [],
    "source": "roleplayloft"
@@ -1870,6 +1996,7 @@
    "place": "Библиотека Горького, Зал искусств",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261219/",
    "also": [],
    "source": "tverlib.ru"
@@ -1884,6 +2011,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2568",
    "also": [],
    "source": "teatr-afisha"
@@ -1898,6 +2026,7 @@
    "place": "Бульвар Радищева, 31А",
    "price": null,
    "description": "Новогодний маскарад с DJ KAIDO: приходите в костюме, участвуйте в конкурсе лучшего образа и танцуйте до утра. Бульвар Радищева, 31А.",
+   "image": "https://sun9-83.userapi.com/s/v1/ig2/flHYK6b99P-HitHopYCidhf5-nXvucT7IVh-khjCBLdIMLLhT_tL1xGYKpjnEPaJ_ZwKpH0mYMmmzfcM0iTj6j8U_Ruxpw.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-228284909_714",
    "also": [],
    "source": "club228284909"
@@ -1912,6 +2041,7 @@
    "place": "ДК \"Металлист\"",
    "price": "от 2000 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/vashi-pelmeni-vyacheslav-myasnikov-i-andrey-rozhkov/",
    "also": [],
    "source": "koncerttver.ru"
@@ -1926,6 +2056,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261219-3/",
    "also": [],
    "source": "tverlib.ru"
@@ -1940,6 +2071,7 @@
    "place": "Ролевой чердак, ул. Медниковская, 55/25, 3 этаж",
    "price": "бесплатно",
    "description": "Новогодний маркет «КЛЮКВА» с изделиями авторов ручной работы — найти подарки себе и близким. Вход свободный для всех.",
+   "image": "https://sun9-40.userapi.com/s/v1/ig2/YEqdHDjk2F3K8iwN6knU1TnEvenR2DC7xxl0PtykNo1p_zd3gRe5A9SFP08RPWztVblL4MH8Rk9LjcwGiYwLOEJVZk37Ng.jpg?quality=95&as=32x17,48x25,72x37,108x56,160x83,240x125,360x187,480x250,540x281,640x333,720x375,1080x562,1280x667,1440x750,1920x1000&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-243740525_2",
    "also": [],
    "source": "roleplayloft"
@@ -1954,6 +2086,7 @@
    "place": "ДК «Пролетарка»",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://dkproletarka.ru/afisha/novogodniy-spektakl-neznayka-v-elochnom-gorode-moskovskogo-teatra-mimiki-i-zhesta/",
    "also": [],
    "source": "dkproletarka.ru"
@@ -1968,6 +2101,7 @@
    "place": "Детский центр Круиз, Бульвар Гусева, 62",
    "price": "2000 ₽",
    "description": null,
+   "image": "https://sun9-37.userapi.com/s/v1/ig2/ZWFgPJ5DVHoMS0B0zLAoleSq1lUd2A7GsVAPdVNLNzLwbi2w_40EXvNchNbKi07rJY0LbRk7NvfY9tJStBs6uNl0.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119801",
    "also": [],
    "source": "afisha69"
@@ -1982,6 +2116,7 @@
    "place": "Пряничный домик, ул. Левитана, 58",
    "price": "2500 руб.",
    "description": null,
+   "image": "https://sun9-63.userapi.com/s/v1/ig2/9uLJqU7cIWUC9jOxHdCqTSf76EYQjjFBG3lMq10J2Ty8xO4Jt-58_z1mz2hzH_Vlv_WjjIeoIVf4MWmR73YXiymHqldMyg.jpg?quality=95&crop=10,0,875,1168&as=32x43,48x64,72x96,108x144,160x214,240x320,360x481,480x641,540x721,640x854,720x961,875x1168&from=bu&cs=875x0",
    "url": "https://vk.ru/wall-83486606_119682",
    "also": [],
    "source": "afisha69"
@@ -1996,6 +2131,7 @@
    "place": "Центр детского и семейного чтения им. А.С. Пушкина, ул. Советская, д. 64",
    "price": null,
    "description": null,
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/JMR4kvaeqRp_Q7ohZzGzAAJrzRTTwmNE5VyN52gZa2wMBFPdvWj2ygIrjW3xoOcYs6lMKM5OvZ7G3ANIfUs-oUODS3H0aw.jpg?quality=95&crop=0,0,1080,1527&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119769",
    "also": [],
    "source": "afisha69"
@@ -2010,6 +2146,7 @@
    "place": "Академия Знайка, ул. Паши Савельевой, 46, ТЦ Дюна, 3 этаж",
    "price": "2027 ₽",
    "description": "Новогодняя сказка для малышей 2–4 лет: вместе с гномом Домовишкой и Снегурочкой ребята поиграют в зимние игры, помогут зажечь ёлочку и встретят Деда Мороза. Подарок включён, группа до 10–12 малышей.",
+   "image": "https://sun9-65.userapi.com/s/v1/ig2/uFmGPSOZMlPuELOCv8GG52Kkf5vf_PMNUXpSc2_8QpS-tsQPsoeDOr1Lk-Lvz635G_FXWwscKJbngb_sppSSan2L.jpg?quality=95&crop=0,0,1060,1484&as=32x45,48x67,72x101,108x151,160x224,240x336,360x504,480x672,540x756,640x896,720x1008,1060x1484&from=bu&cs=1060x0",
    "url": "https://vk.ru/wall-83486606_119799",
    "also": [],
    "source": "afisha69"
@@ -2024,6 +2161,7 @@
    "place": "ТРЦ «Рубин-1», зона фудкорта",
    "price": null,
    "description": "Детский маркет в ТРЦ «Рубин-1», где дети до 18 лет продают handmade-поделки, выпечку, игрушки, книги и услуги — от маникюра до аквагрима.",
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/btacyaWPew5S3QyJaAqoe1eoh05XjbgDlRax7spCHsUnyMh0ld9rLQ3WDWJs_hQxt4pFrbaZUPUp0Csv8rQDBO23.jpg?quality=95&crop=0,0,2560,2560&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2560x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119719",
    "also": [],
    "source": "afisha69"
@@ -2038,6 +2176,7 @@
    "place": "Ангар (танцевальный)",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.cc/d4voVX",
    "also": [],
    "source": "teatr-afisha"
@@ -2052,6 +2191,7 @@
    "place": null,
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall-83486606_119713",
    "also": [],
    "source": "afisha69"
@@ -2066,6 +2206,7 @@
    "place": "Центр детского и семейного чтения им. А.С. Пушкина, ул. Советская, д. 64",
    "price": null,
    "description": "Мастер-класс по росписи новогодних пряников в Центре детского и семейного чтения им. Пушкина, ведёт мастер Галина Сосновская. Каждый участник унесёт свой расписной пряник; запись обязательна.",
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/JMR4kvaeqRp_Q7ohZzGzAAJrzRTTwmNE5VyN52gZa2wMBFPdvWj2ygIrjW3xoOcYs6lMKM5OvZ7G3ANIfUs-oUODS3H0aw.jpg?quality=95&crop=0,0,1080,1527&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119769",
    "also": [],
    "source": "afisha69"
@@ -2080,6 +2221,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2586",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -2096,6 +2238,7 @@
    "place": "TENET Авто Премиум Тверь, ТПЗ Боровлёво-1, стр. 3",
    "price": null,
    "description": "Интерактивное новогоднее представление для детей и родителей: приключения Снеговика и Козы, фокусы, игры, танцы и встреча с Дедом Морозом и Снегурочкой. Ребята сами становятся героями сказки и помогают вернуть Новому году краски.",
+   "image": "https://sun9-39.userapi.com/s/v1/ig2/ECLmqQcrcoxlKEXSMLV2_P7Eqn-iVXHD8reux4rhBAjphGYAO2_Ew3jI88JjnczR-q4oMgMPDhTIH0sepFxRy6mblpH-CQ.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90572",
    "also": [],
    "source": "spravkatver"
@@ -2110,6 +2253,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "950 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -2124,6 +2268,7 @@
    "place": "Клуб Чудо, ул. Ленина, 10",
    "price": "750 руб.",
    "description": null,
+   "image": "https://sun9-48.userapi.com/s/v1/ig2/tWuBEciAgO-MV4KIRlUXb1VHEaMOTdKQRdzsrye5oadd70_MmlRsE0HNAc7FF2IjcNYVBfRgITdaE6ZB0Xdl-tCO.jpg?quality=95&crop=0,0,1019,1449&as=32x45,48x68,72x102,108x154,160x228,240x341,360x512,480x683,540x768,640x910,720x1024,1019x1449&from=bu&cs=1019x0",
    "url": "https://vk.ru/wall-83486606_119793",
    "also": [],
    "source": "afisha69"
@@ -2138,6 +2283,7 @@
    "place": null,
    "price": "4300 ₽",
    "description": null,
+   "image": null,
    "url": "https://lectory2.ru/",
    "also": [],
    "source": "lectory2.ru"
@@ -2152,6 +2298,7 @@
    "place": "«Рельсы»",
    "price": null,
    "description": "Новогодний маркет на «Рельсах» с брендами одежды: винтаж, вязаные вещи из натуральной пряжи, тверское производство Unke, головные уборы и аксессуары в винтажном стиле.",
+   "image": "https://sun9-81.userapi.com/s/v1/ig2/UVzT6fg9GWP01BzwlEXG_lGI_r0qymwmwMwnxKzSa_uba-inToGbZWuyu4ZYxaJ4WpDd45SGVtO8-shI-LXaKarF.jpg?quality=95&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-19087605_11003",
    "also": [
     "https://vk.ru/wall-19087605_11000",
@@ -2169,6 +2316,7 @@
    "place": "Арт-студия Фабрика Мечты, 1-я ул. Вагонников, 19",
    "price": "700 ₽",
    "description": "Интерактивная сказка, где дети поют, танцуют и помогают Красной Шапочке, а сюжет меняется благодаря зрителям. Постановку готовит Тверской колледж культуры им. Львова, режиссёр — Антон Кульманов.",
+   "image": "https://sun9-87.userapi.com/s/v1/ig2/puuBW4XURSoYXyPuMeq_-U64xKVt61rgfzS7Pqzoo8r2Qp5j_fb7OLqXmqlt5_oYysBtYrl5p1YqLMTZpvz6MQKX.jpg?quality=95&crop=0,0,1080,1527&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119646",
    "also": [],
    "source": "afisha69"
@@ -2183,6 +2331,7 @@
    "place": "Детский центр Круиз, Бульвар Гусева, 62",
    "price": "2000 ₽",
    "description": null,
+   "image": "https://sun9-37.userapi.com/s/v1/ig2/ZWFgPJ5DVHoMS0B0zLAoleSq1lUd2A7GsVAPdVNLNzLwbi2w_40EXvNchNbKi07rJY0LbRk7NvfY9tJStBs6uNl0.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119801",
    "also": [],
    "source": "afisha69"
@@ -2197,6 +2346,7 @@
    "place": "Пряничный домик, ул. Левитана, 58",
    "price": "2500 руб.",
    "description": "Камерная новогодняя ёлочка в «Пряничном домике» для детей 3–6 лет (могут приходить без родителей): интерактивное представление, дискотека с искусственным снегом и подарок каждому гостю.",
+   "image": "https://sun9-63.userapi.com/s/v1/ig2/9uLJqU7cIWUC9jOxHdCqTSf76EYQjjFBG3lMq10J2Ty8xO4Jt-58_z1mz2hzH_Vlv_WjjIeoIVf4MWmR73YXiymHqldMyg.jpg?quality=95&crop=10,0,875,1168&as=32x43,48x64,72x96,108x144,160x214,240x320,360x481,480x641,540x721,640x854,720x961,875x1168&from=bu&cs=875x0",
    "url": "https://vk.ru/wall-83486606_119682",
    "also": [],
    "source": "afisha69"
@@ -2211,6 +2361,7 @@
    "place": "Библиотека им. А. С. Пушкина, ул. Советская, 64",
    "price": "бесплатно",
    "description": "Встреча с семейным психологом Владимиром Анисимовым о воспитании без крика и вседозволенности: как ставить границы и справляться с капризами. Вход свободный, вопросы можно задать заранее в комментариях.",
+   "image": "https://sun9-83.userapi.com/s/v1/ig2/rLwu2lS9715XPH2-y7ZJP2SZUEaXgKAAQq3M4n6WoRcdXez85177cwKcXh_sJUT4lXEERvHbX1g0mF5kUh3eaPlX.jpg?quality=95&crop=0,0,1358,1919&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x678,540x763,640x904,720x1017,1080x1526,1280x1809,1358x1919&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119612",
    "also": [],
    "source": "afisha69"
@@ -2225,6 +2376,7 @@
    "place": "Удача Юго-Запад, дер. Кривцово, ул. Летняя, 5",
    "price": "бесплатно",
    "description": "Команда Деда Мороза проведёт новогоднюю программу на центральной площади посёлка, а в конце заберёт письма из волшебного ящика. Вход свободный.",
+   "image": "https://sun9-85.userapi.com/s/v1/ig2/j8NRzaQEHarxAmTntQqB6TONUcBbvHvZbVajJaB6XPDDTvokjue8xRymky0gzWXm3azQMfP9OuRdxT6o4cDQRnyVVgR9VA.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119642",
    "also": [],
    "source": "afisha69"
@@ -2239,6 +2391,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "950 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -2253,6 +2406,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1508",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -2269,6 +2423,7 @@
    "place": "Тверской императорский дворец, ул. Советская, 3",
    "price": null,
    "description": "Торжественное закрытие выставки «Крылов Победы»: кураторская экскурсия Алексея Зинатулина о баснях Крылова как оружии сатиры в годы войны и монспектакль «Басни по Крылову». 12+.",
+   "image": "https://sun9-65.userapi.com/s/v1/ig2/Q9oTQAJip6J8FqIwL8Kwc5ViQmr2sM3uMMYsxN7Wzm_g8rIZd6sadW5HMNmK5gR9D25x-WHat2gjyKWTmQrRFXUuCwChwA.jpg?quality=95&crop=0,0,1816,2560&as=32x45,48x68,72x101,108x152,160x226,240x338,360x507,480x677,540x761,640x902,720x1015,1080x1522,1280x1804,1440x2030,1816x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90477",
    "also": [
     "https://vk.ru/wall-35652362_18383"
@@ -2285,6 +2440,7 @@
    "place": "Клуб Чудо, ул. Ленина, 10",
    "price": "750 руб.",
    "description": "Камерный спектакль-квест до 12 участников: путешествие по зимнему лесу, встреча с бабой Марусей, игры, музыка, загадки и дискотека. Для детей 3–5 лет программа проходит с родителями, ребятам постарше — с заданиями и загадками.",
+   "image": "https://sun9-48.userapi.com/s/v1/ig2/tWuBEciAgO-MV4KIRlUXb1VHEaMOTdKQRdzsrye5oadd70_MmlRsE0HNAc7FF2IjcNYVBfRgITdaE6ZB0Xdl-tCO.jpg?quality=95&crop=0,0,1019,1449&as=32x45,48x68,72x102,108x154,160x228,240x341,360x512,480x683,540x768,640x910,720x1024,1019x1449&from=bu&cs=1019x0",
    "url": "https://vk.ru/wall-83486606_119793",
    "also": [],
    "source": "afisha69"
@@ -2299,6 +2455,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1249",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -2315,6 +2472,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "950 руб.",
    "description": "Мастер-класс в музее-мастерской карамели «Гриняшкино»: под руководством мастера за 45 минут участники создают 3 карамельных изделия разных форм и вкусов, знакомятся с историей сладостей и забирают леденцы с собой.",
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -2329,6 +2487,7 @@
    "place": "ТГМВЦ, ул. Советская, 54, Лекционный зал",
    "price": null,
    "description": "Участники соберут новогодний венок из шишек, еловых веток и ягод. Все материалы подготовлены, занятие длится 2,5–3 часа.",
+   "image": "https://sun9-85.userapi.com/s/v1/ig2/B5MkU3utCFFCZtZPODtc6BNTth8i_RgmFtLu6E5pHLrBFjS0ivu2yNAvk--s00ofYWbrM29mUkfvMmqRCikK0EN6.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119669",
    "also": [],
    "source": "afisha69"
@@ -2343,6 +2502,7 @@
    "place": "Детский центр Круиз, Бульвар Гусева, 62",
    "price": "2000 ₽",
    "description": "Новогодний праздник для малышей от 1 года: анимация, игры, творческий мастер-класс и бумажная дискотека в детском центре «Круиз».",
+   "image": "https://sun9-37.userapi.com/s/v1/ig2/ZWFgPJ5DVHoMS0B0zLAoleSq1lUd2A7GsVAPdVNLNzLwbi2w_40EXvNchNbKi07rJY0LbRk7NvfY9tJStBs6uNl0.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119801",
    "also": [],
    "source": "afisha69"
@@ -2357,6 +2517,7 @@
    "place": null,
    "price": null,
    "description": "Новогоднее цирковое шоу для детей: трюки, смех, бумажная дискотека и подарки, два сеанса 20 декабря — в 11:00 и 15:00.",
+   "image": null,
    "url": "https://vk.ru/wall-83486606_119713",
    "also": [],
    "source": "afisha69"
@@ -2371,6 +2532,7 @@
    "place": null,
    "price": "700 рублей",
    "description": "Пешеходная экскурсия по новогодней Твери; на прогулке гостям подают чай из старого термоса с семейной историей, которому более 50 лет.",
+   "image": "https://sun9-87.userapi.com/s/v1/ig2/xYWVJvZyI8nf2rnJ0QaRwZAiBVMwHBg2U7H9R09nEf1VHB7z6_Ht89lDpUnvQty-cgJUfTAmK2P6g22IrG70Ny9b.jpg?quality=95&crop=0,0,2047,2560&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1351,1280x1601,1440x1801,2047x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-212069516_5605",
    "also": [
     "https://vk.ru/wall-212069516_5578",
@@ -2388,6 +2550,7 @@
    "place": "Библиотека Горького, Славянский зал",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261220/",
    "also": [],
    "source": "tverlib.ru"
@@ -2402,6 +2565,7 @@
    "place": null,
    "price": "700 руб (билет на 1 день) / 1200 руб (абонемент на 2 дня)",
    "description": "Второй день мастер-класса Ренаты Нечаевой: шлемовидные гусли (18 струн), рассказ об инструменте и первые мелодии для новичков. Можно купить гусли по специальной цене и записаться на курс с января.",
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/DaJXQ9UOickHAq4syo3AGrgijcjq-iy64E-pdStE9aTY35Ur4Tr1qEc7guBvxdPaMeANj_SO5BcN6G_E_hwNt9om.jpg?quality=95&crop=0,0,1079,1280&as=32x38,48x57,72x85,108x128,160x190,240x285,360x427,480x569,540x641,640x759,720x854,1079x1280&from=bu&cs=1079x0",
    "url": "https://vk.ru/wall-188259486_8124",
    "also": [],
    "source": "bogolyubsky_cc"
@@ -2416,6 +2580,7 @@
    "place": "ул. Резинстроя, д. 7",
    "price": "1 400 рублей",
    "description": "Новогодняя программа для детей 4–6 лет: интерактивные испытания, творческий мастер-класс, бумажная дискотека и подарок каждому участнику. Стоимость 1400 ₽, число мест ограничено.",
+   "image": "https://sun9-65.userapi.com/s/v1/ig2/22nAb-8a8AdcUDu04MPMUv6EipR35W4tmiVNCMu8_-3qAQg_Gv-_1mvSBn-1Ato8fjVmWBfVxTpKaU2g_mWp6Wzw9tsbqg.jpg?quality=95&crop=0,0,1791,2389&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1080x1441,1280x1707,1440x1921,1791x2389&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119758",
    "also": [],
    "source": "afisha69"
@@ -2430,6 +2595,7 @@
    "place": "Языковая студия «Панда», ул. Оснабрюкская, 12, корпус 1",
    "price": "1500 ₽",
    "description": "Новогодняя неоновая вечеринка в языковой студии «Панда» для детей от 5 лет: конкурсы, танцы, мастер-класс, чаепитие, аквагрим и подарки. Дресс-код — белая футболка и светящиеся аксессуары.",
+   "image": "https://sun9-61.userapi.com/s/v1/ig2/Ofoo4aQL4-DWFLab6UXOGDF4o9VRsk5mG_KOYgUsl_ioToSWLcOykkZh__3vQADl4zTJmCGbHegm6iBEnOgTHT6X.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119738",
    "also": [],
    "source": "afisha69"
@@ -2444,6 +2610,7 @@
    "place": "Библиотека Горького, Отдел литературы на иностранных языках",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261220-1/",
    "also": [],
    "source": "tverlib.ru"
@@ -2458,6 +2625,7 @@
    "place": "ДК «Пролетарка»",
    "price": "500 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/samaya-zelenaya-elka/",
    "also": [
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2014/"
@@ -2474,6 +2642,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2569",
    "also": [],
    "source": "teatr-afisha"
@@ -2488,6 +2657,7 @@
    "place": "ДК \"Химволокно\"",
    "price": "от 850 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/kontsert-shkoly-tantsev-angar-sekrety-proizvodstva/",
    "also": [],
    "source": "koncerttver.ru"
@@ -2502,6 +2672,7 @@
    "place": "Дом 36, ул. Советская, 36",
    "price": "от 300 ₽",
    "description": "Обсуждение рождественской новеллы О'Генри «Дары волхвов» с Григорием Бакусом, Светланой Маркиной и Романом Гурским.",
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/zaFy_bI67P2uaNmREJ_hXC2KFLYTzDg_3ZJQttdzmydTwSlAHBjpqulpTrpHyGFdZOSK34uBMT3_gRlc-gKhylMbC8ClNw.jpg?quality=95&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1015,1080x1522,1280x1804,1420x2001&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-211140867_5475",
    "also": [],
    "source": "dom36tver"
@@ -2516,6 +2687,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -2530,6 +2702,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -2544,6 +2717,7 @@
    "place": "Бальный зал ОДК Пролетарка",
    "price": null,
    "description": "Иммерсивный танцевальный вечер по мотивам «Щелкунчика»: гости становятся героями новогодней сказки и участвуют в конкурсе на самую оригинальную маску. Дресс-код — классические или маскарадные образы, 16+.",
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/bWSpHu5exe37PxML0pJ2QTTZZfVMpEr4QUFXRajAJEw72L45vYsIrZGZh7gY9QyUlOLnLS-vp8qhI-dIocsKEmkE.jpg?quality=95&crop=0,0,1240,1753&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527,1240x1753&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-38565348_90490",
    "also": [],
    "source": "spravkatver"
@@ -2558,6 +2732,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2606",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -2574,6 +2749,7 @@
    "place": "ДК «Пролетарка»",
    "price": "300 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/tantsevalnyy-vecher-noch-zhivshikh-masok/",
    "also": [
     "https://dkproletarka.ru/afisha/tantsevalnyy-vecher-noch-zhivshikh-masok/"
@@ -2590,6 +2766,7 @@
    "place": "ДК «Пролетарка»",
    "price": "200 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/muzykalnaya-gostinaya-novogodniy-ogonyek/",
    "also": [],
    "source": "koncerttver.ru"
@@ -2604,6 +2781,7 @@
    "place": "ДЦ Истоки, Петербургское шоссе, 95, стр. 1",
    "price": "300 ₽",
    "description": "Интерактивный новогодний спектакль для детей от 3 лет, идёт с 21 по 25 декабря в 10:00 и 12:00. Стоимость билета 300 ₽.",
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/l0zO4OMugVT-y9n_bo2se4uNlLx0v0mjFqm5HLnMLP6KgDZgI5yHJMD7frXuVC-3FlwvzKEfLQl6yIR0KgNcC9mHer8iZQ.jpg?quality=95&crop=0,0,640,904&as=32x45,48x68,72x102,108x153,160x226,240x339,360x508,480x678,540x763,640x904&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119644",
    "also": [],
    "source": "afisha69"
@@ -2618,6 +2796,7 @@
    "place": "ДК «Пролетарка»",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://dkproletarka.ru/afisha/muzykalnaya-gostinaya-proletarskiy-ogonyek-posvyashchyennaya-novomu-godu/",
    "also": [],
    "source": "dkproletarka.ru"
@@ -2632,6 +2811,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -2646,6 +2826,7 @@
    "place": "Дом культуры посёлка Элеватор, ул. Центральная, 12",
    "price": null,
    "description": null,
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/Bz3dVCcW2QO1sf08ALdqz50SbfOfgrFa1L4SkUBPc_6rJndqGFQ9QsePZPsW9rddzo8GaeywuuoZpPZzN0y1eUgw.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119677",
    "also": [],
    "source": "afisha69"
@@ -2660,6 +2841,7 @@
    "place": "Театр Париж",
    "price": "350 ₽",
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-dk-himvolokno/e113",
    "also": [],
    "source": "teatr-afisha"
@@ -2674,6 +2856,7 @@
    "place": "Лихославльская центральная библиотека имени В.Н. Соколова",
    "price": "300 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/limonerudit-intellektualnaya-igra",
    "also": [],
    "source": "tver.kassir.ru"
@@ -2688,6 +2871,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -2702,6 +2886,7 @@
    "place": "ДК «Химволокно», пл. Гагарина, 1",
    "price": "350 рублей",
    "description": null,
+   "image": "https://sun9-4.userapi.com/s/v1/ig2/hNkoPICafhyT9QB2uggBue_JkHVWdf7gdD7CfG6E2cgfShafDU5uybgWk4-fVExFNuI0ZxfJ2Phnm0kCHQyvmPoA.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119674",
    "also": [],
    "source": "afisha69"
@@ -2716,6 +2901,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1491",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -2732,6 +2918,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2609",
    "also": [],
    "source": "teatr-afisha"
@@ -2746,6 +2933,7 @@
    "place": "Театр Премьер",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
@@ -2760,6 +2948,7 @@
    "place": "Тверь",
    "price": "2100 ₽",
    "description": null,
+   "image": null,
    "url": "https://lectory2.ru/",
    "also": [],
    "source": "lectory2.ru"
@@ -2774,6 +2963,7 @@
    "place": "Тверь, ул. Орджоникидзе",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall6713759_16881",
    "also": [],
    "source": "kakao_champion"
@@ -2788,6 +2978,7 @@
    "place": "Дом 36, ул. Советская, 36",
    "price": "от 300 ₽",
    "description": "Художник-педагог Марина Буланина проведёт мастер-класс по созданию новогодней открытки.",
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/zaFy_bI67P2uaNmREJ_hXC2KFLYTzDg_3ZJQttdzmydTwSlAHBjpqulpTrpHyGFdZOSK34uBMT3_gRlc-gKhylMbC8ClNw.jpg?quality=95&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1015,1080x1522,1280x1804,1420x2001&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-211140867_5475",
    "also": [],
    "source": "dom36tver"
@@ -2802,6 +2993,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -2816,6 +3008,7 @@
    "place": "Театр Париж",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-206028351_7690",
    "also": [],
    "source": "teatr-afisha"
@@ -2830,6 +3023,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -2844,6 +3038,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1493",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -2860,6 +3055,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2612",
    "also": [],
    "source": "teatr-afisha"
@@ -2874,6 +3070,7 @@
    "place": "Центр современной культуры «Рельсы», Тверь, ул. Трёхсвятская, д. 18А",
    "price": "бесплатно",
    "description": null,
+   "image": "https://sun9-53.userapi.com/s/v1/ig2/-eVNaUo31yXdnqUJ414Iy4ef-9C8ZBFrg73iA8kGbu7gPDteTZWDFsBsV1j_tMWg8fhGSlxUF5osNGSMkUEpUYpb.jpg?quality=95&crop=0,0,1280,853&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1280x853&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-208523171_16194",
    "also": [],
    "source": "tverbesplatno"
@@ -2888,6 +3085,7 @@
    "place": "Детский музейный центр Тверского краеведческого музея, ул. Советская, 3А",
    "price": null,
    "description": null,
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/Abdt597FE5e9DZY8xTZcZK107eUj6WOVtl6bWv_PepK4cqlz2_1r8bMG8yEoVHseM_Za983JK58Tz8GeILkYTkZ2gez6xg.jpg?quality=95&as=32x21,48x31,72x47,108x70,160x104,240x155,360x233,480x311,540x350,640x414,720x466,1080x699,1280x829,1440x933,2560x1658&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-22098014_15738",
    "also": [],
    "source": "tvermuzeum"
@@ -2902,6 +3100,7 @@
    "place": "ДК поселка Сахарово, ул. Маршала Василевского, 13",
    "price": "бесплатно",
    "description": "Новогодняя программа с яркими концертными номерами, праздничными песнями и музыкальными сюрпризами в ДК посёлка Сахарово. Вход свободный.",
+   "image": "https://sun9-47.userapi.com/s/v1/ig2/6JTCjmxu-xY3p2BvgdkDIAohAPQh3LetPA55iJOTc8MsjVRoxhrR9T_wLlB89a2bAcuOqwgI1WWfR0EdCpiajXIc.jpg?quality=95&crop=0,0,895,1194&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x961,895x1194&from=bu&cs=895x0",
    "url": "https://vk.ru/wall-83486606_119648",
    "also": [],
    "source": "afisha69"
@@ -2916,6 +3115,7 @@
    "place": "Театр Премьер",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
@@ -2930,6 +3130,7 @@
    "place": "Камерный театр Тверь",
    "price": "900 ₽",
    "description": "День рождения Тверского Камерного театра: любимый спектакль «Все звёзды тут», праздничный фуршет, розыгрыш подарков от театра и партнёров и тёплое общение с гостями.",
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/YdqX1cAjtq4_rVtwe-3dmGfQvuhseWKTbQOg5L2mB-bWaPamUkX315PgvJq-90JyrH5ni_P2x6cD0HWZoIE8ySeC.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
    "url": "https://vk.com/wall-235332943_613",
    "also": [
     "https://vk.ru/wall-212069516_5575"
@@ -2946,6 +3147,7 @@
    "place": "Двор Пролетарки, д. 7, ТЦ Морозовский, 4 этаж",
    "price": null,
    "description": "Праздничный вечер в честь первого дня рождения Тверского Камерного театра: спектакль «Все звёзды тут», фуршет, розыгрыш подарков и тёплое общение.",
+   "image": "https://sun9-54.userapi.com/s/v1/ig2/unX7_sAXgEH0aPfcH9gFah141N1HBetWpBoJDRMF-tVzhXlneAd3bgOpmU5dUcMgjWHZ8xW3dxKWvTuKVQDroMQz.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
    "url": "https://vk.ru/wall-38565348_90462",
    "also": [],
    "source": "spravkatver"
@@ -2960,6 +3162,7 @@
    "place": null,
    "price": "600 ₽",
    "description": "Психологическая игра в мафию: безопасно примерить роль своей тени, прокачать интуицию и провести время в компании. Ведёт Анастасия Осташкова.",
+   "image": "https://sun9-2.userapi.com/s/v1/ig2/4EsLsf0u9DEgc6OFXpPCefJTclWGxbnBrhhLDPAwcn87H0l1JHIp7I8yMqX46i9D_7Ytq3l64QXPef2S10s9OfP8k9qfkw.jpg?quality=95&crop=0,150,1080,1620&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-212069516_5525",
    "also": [],
    "source": "lectory_tver"
@@ -2974,6 +3177,7 @@
    "place": "Дом 36, ул. Советская, 36",
    "price": "от 300 ₽",
    "description": "Лекция искусствоведа Ульяны Ефремовой об истории рождественской ёлки как символа в искусстве и культуре.",
+   "image": "https://sun9-66.userapi.com/s/v1/ig2/zaFy_bI67P2uaNmREJ_hXC2KFLYTzDg_3ZJQttdzmydTwSlAHBjpqulpTrpHyGFdZOSK34uBMT3_gRlc-gKhylMbC8ClNw.jpg?quality=95&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1015,1080x1522,1280x1804,1420x2001&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-211140867_5475",
    "also": [],
    "source": "dom36tver"
@@ -2988,6 +3192,7 @@
    "place": "Тверской камерный театр, Двор Пролетарки, 7",
    "price": null,
    "description": "В день первого дня рождения театра — новогодний спектакль и мастер-класс от «Акцента» по созданию новогодних открыток для близких.",
+   "image": "https://sun9-47.userapi.com/s/v1/ig2/Mc352CkJfMu0nL5hU2js4th8F4_BuLx_1mW1XICwTFxZZUUJZPwWSRr1WEWOopJPDvYrlMAYrQYlqdkrbPREoypK6lZxLw.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1707x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-236106931_674",
    "also": [
     "https://vk.ru/wall-236106931_669"
@@ -3004,6 +3209,7 @@
    "place": "Дом культуры посёлка Элеватор, ул. Центральная, 12",
    "price": null,
    "description": null,
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/Bz3dVCcW2QO1sf08ALdqz50SbfOfgrFa1L4SkUBPc_6rJndqGFQ9QsePZPsW9rddzo8GaeywuuoZpPZzN0y1eUgw.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119677",
    "also": [],
    "source": "afisha69"
@@ -3018,6 +3224,7 @@
    "place": "Театр Париж",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-206028351_7690",
    "also": [],
    "source": "teatr-afisha"
@@ -3032,6 +3239,7 @@
    "place": "Дом культуры посёлка Элеватор, ул. Центральная, 12",
    "price": null,
    "description": "Новогодний спектакль для самых маленьких (0+) в Доме культуры посёлка Элеватор: добрая волшебная история с яркими героями, музыкой, смехом и праздничным настроением.",
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/Bz3dVCcW2QO1sf08ALdqz50SbfOfgrFa1L4SkUBPc_6rJndqGFQ9QsePZPsW9rddzo8GaeywuuoZpPZzN0y1eUgw.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119677",
    "also": [],
    "source": "afisha69"
@@ -3046,6 +3254,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1495",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -3062,6 +3271,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2615",
    "also": [],
    "source": "teatr-afisha"
@@ -3076,6 +3286,7 @@
    "place": "Центр культуры и досуга",
    "price": "250 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/dekorativnaya-rospis-na-derevyannyih-spilah-master--klass",
    "also": [],
    "source": "tver.kassir.ru"
@@ -3090,6 +3301,7 @@
    "place": "Галерея пейзажа им. Е. И. Зверькова, Тверь, ул. Пушкинская, д. 6",
    "price": null,
    "description": null,
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/wtFfpCh3Bw43Kcwn5ajSe6ThTbRJgRP6fqFXKFNazPuiVmPd9_hIf1-POQUYYo7AOAiw39VzY5BCN8WaueXvypEmAh472A.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-223061401_999",
    "also": [],
    "source": "club223061401"
@@ -3104,6 +3316,7 @@
    "place": "Библиотека Горького, Зал искусств",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261224/",
    "also": [],
    "source": "tverlib.ru"
@@ -3118,6 +3331,7 @@
    "place": "Театр Премьер",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
@@ -3132,6 +3346,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -3146,6 +3361,7 @@
    "place": "Центр культуры и досуга",
    "price": "бесплатно",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/teatr/tayna-propavshey-iskryi-spektakl",
    "also": [],
    "source": "tver.kassir.ru"
@@ -3160,6 +3376,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2617",
    "also": [],
    "source": "teatr-afisha"
@@ -3174,6 +3391,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -3188,6 +3406,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1497",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -3204,6 +3423,7 @@
    "place": "Кванториум Тверская область",
    "price": "800 ₽",
    "description": null,
+   "image": "https://sun9-63.userapi.com/s/v1/ig2/C4d2leqrthuZJc0lhHmVveln49arOAM1FzrbqWfm20ZqlM__dryQklz30QduaI1WzdWDQQ52RxMnQ1OyLnjhBkVsCX6rVg.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119678",
    "also": [],
    "source": "afisha69"
@@ -3218,6 +3438,7 @@
    "place": "Тверь, Ролевой чердак, ул. Медниковская, 55/25, этаж 3",
    "price": "бесплатно",
    "description": "Открытая встреча детской студии нейробиологии и психологии «МозгоЛаб» для детей 7–14 лет: родители познакомятся с программой и зададут вопросы. На занятиях дети проводят эксперименты и собственные исследования.",
+   "image": "https://sun9-47.userapi.com/s/v1/ig2/hO7TKE8H5Z1oM8JI0ZFI-h_o44zxAK6atIeuc4A18sHg8a1v2B2Nqg6NwgJKxCVlCTQftbLZq1ClT5CI9iaGildO.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
    "url": "https://vk.ru/wall-222512655_9474",
    "also": [],
    "source": "roleplayloft"
@@ -3232,6 +3453,7 @@
    "place": "Библиотека Горького, Славянский зал",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261225/",
    "also": [],
    "source": "tverlib.ru"
@@ -3246,6 +3468,7 @@
    "place": "Дом культуры посёлка Элеватор, ул. Центральная, 12",
    "price": "100 р.",
    "description": "Новогодний концерт (0+) в Доме культуры посёлка Элеватор с праздничной программой, билет стоит 100 рублей.",
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/Bz3dVCcW2QO1sf08ALdqz50SbfOfgrFa1L4SkUBPc_6rJndqGFQ9QsePZPsW9rddzo8GaeywuuoZpPZzN0y1eUgw.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119677",
    "also": [],
    "source": "afisha69"
@@ -3260,6 +3483,7 @@
    "place": "Библиотека Горького, Отдел литературы на иностранных языках",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261225-1/",
    "also": [],
    "source": "tverlib.ru"
@@ -3274,6 +3498,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2570",
    "also": [],
    "source": "teatr-afisha"
@@ -3288,6 +3513,7 @@
    "place": "Театр Премьер",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
@@ -3302,6 +3528,7 @@
    "place": "ДК «Пролетарка»",
    "price": null,
    "description": "Инклюзивный новогодний бал в Большом концертном зале ОДК «Пролетарка»: танцевальные номера, ёлка и атмосфера парижского оперного театра, где каждый гость становится участником праздника. Возраст 16+.",
+   "image": null,
    "url": "https://dkproletarka.ru/afisha/inklyuzivnyy-novogodniy-bal-prizrak-opery-tanets-tysyachi-ogney/",
    "also": [
     "https://tverlife.ru/mesta/v-tveri-projdjot-inkljuzivnyj-bal-po-motivam-prizraka-opery/"
@@ -3318,6 +3545,7 @@
    "place": "Рельсы",
    "price": "300 ₽",
    "description": null,
+   "image": null,
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
@@ -3332,6 +3560,7 @@
    "place": "Тверь, ул. Орджоникидзе",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall6713759_16881",
    "also": [],
    "source": "kakao_champion"
@@ -3346,6 +3575,7 @@
    "place": "Городской сад",
    "price": null,
    "description": "После праздничного полёта на колесе обозрения в Городском саду гость получает мини-открытку с персональным предсказанием на 2027 год.",
+   "image": "https://sun9-39.userapi.com/s/v1/ig2/3Wl0dwxVE6K3aBs8Rt6vsgR6Sye4XfoAUfo8YtCMUHhYgraaqr0k7EmVKDirEYLGkS8-uchozt51B3Jay1dPBr07.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119710",
    "also": [],
    "source": "afisha69"
@@ -3360,6 +3590,7 @@
    "place": "Театр Премьер",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
@@ -3374,6 +3605,7 @@
    "place": "Дворец творчества детей и молодежи, ул. Дарвина, 3",
    "price": "200 руб.",
    "description": "Интерактивная программа для малышей до 4 лет во Дворце творчества детей и молодежи: песни, хороводы и волшебство вместе с Дедом Морозом и Снегурочкой.",
+   "image": "https://sun9-8.userapi.com/s/v1/ig2/28k9FQOuw6mOA-_KLrwOArI6u9w-w1AQGLrR7WhRtsSvUYoKxUBln6HlP9PS_T2h6TnR3E4fhY_R1ol_5jlpYqmcYTiQ7A.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119680",
    "also": [],
    "source": "afisha69"
@@ -3388,6 +3620,7 @@
    "place": "Тверской областной дом народного творчества",
    "price": "600 ₽",
    "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/tekstilnaya-brosh-tehnika-i-dekor-master-klass",
    "also": [],
    "source": "tver.kassir.ru"
@@ -3402,6 +3635,7 @@
    "place": "Лисий дом, Головинский переулок, дом 2",
    "price": "700 руб/ чел",
    "description": null,
+   "image": "https://sun9-71.userapi.com/s/v1/ig2/lu4u9w5CvAte1J-NdzqEQSzTc7H3JVccIFwPryZYqmQe8uGsUNEujN7iXAhEt9a_JuRnen_cq0r6OUdwiIsoDnhYojFLaA.jpg?quality=95&crop=0,0,1199,1312&as=32x35,48x53,72x79,108x118,160x175,240x263,360x394,480x525,540x591,640x700,720x788,1080x1182,1199x1312&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-228603899_585",
    "also": [],
    "source": "lisiedom"
@@ -3416,6 +3650,7 @@
    "place": null,
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall-201943527_10344",
    "also": [
     "https://vk.ru/wall-201943527_10341"
@@ -3432,6 +3667,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "1800 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -3446,6 +3682,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2668",
    "also": [],
    "source": "teatr-afisha"
@@ -3460,6 +3697,7 @@
    "place": "Дворец творчества детей и молодежи",
    "price": "200 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/kogda-zazhigayutsya-yelki/",
    "also": [],
    "source": "koncerttver.ru"
@@ -3474,6 +3712,7 @@
    "place": "Библиотека Горького, Зал искусств",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261226/",
    "also": [],
    "source": "tverlib.ru"
@@ -3488,6 +3727,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1489",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -3504,6 +3744,7 @@
    "place": "Лисий дом, Головинский переулок, дом 2",
    "price": "700 руб/ чел",
    "description": "Мастер-класс по катаным свечам из расплавленного натурального воска с ароматными травами от пчеловодов Татьяны и Алексея Жилиных, затем чаепитие с дегустацией разных сортов мёда.",
+   "image": "https://sun9-71.userapi.com/s/v1/ig2/lu4u9w5CvAte1J-NdzqEQSzTc7H3JVccIFwPryZYqmQe8uGsUNEujN7iXAhEt9a_JuRnen_cq0r6OUdwiIsoDnhYojFLaA.jpg?quality=95&crop=0,0,1199,1312&as=32x35,48x53,72x79,108x118,160x175,240x263,360x394,480x525,540x591,640x700,720x788,1080x1182,1199x1312&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-228603899_585",
    "also": [],
    "source": "lisiedom"
@@ -3518,6 +3759,7 @@
    "place": "Дворец творчества детей и молодежи, ул. Дарвина, 3",
    "price": "400 руб.",
    "description": null,
+   "image": "https://sun9-8.userapi.com/s/v1/ig2/28k9FQOuw6mOA-_KLrwOArI6u9w-w1AQGLrR7WhRtsSvUYoKxUBln6HlP9PS_T2h6TnR3E4fhY_R1ol_5jlpYqmcYTiQ7A.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119680",
    "also": [],
    "source": "afisha69"
@@ -3532,6 +3774,7 @@
    "place": null,
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.ru/wall-201943527_10344",
    "also": [
     "https://vk.ru/wall-201943527_10341"
@@ -3548,6 +3791,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1251",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -3564,6 +3808,7 @@
    "place": "Камерный театр Тверь",
    "price": "900 ₽",
    "description": "Новогодняя театральная интермедия для детей и родителей с двумя Дедами Морозами, Волком и Красной Шапочкой. Дети участвуют в играх, танцах, снежках и хороводах прямо в сказке.",
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/YdqX1cAjtq4_rVtwe-3dmGfQvuhseWKTbQOg5L2mB-bWaPamUkX315PgvJq-90JyrH5ni_P2x6cD0HWZoIE8ySeC.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
    "url": "https://vk.com/wall-235332943_613",
    "also": [
     "https://vk.ru/wall-212069516_5575",
@@ -3581,6 +3826,7 @@
    "place": "Библиотека им. А. И. Герцена, Тверской проспект, 5",
    "price": "бесплатно",
    "description": "Спектакль-перформанс театра «А ЧТО, ЕСЛИ?» о самообмане и привычных жизненных сценариях, сочетающий элементы комедии и мюзикла. Режиссёр — Инна Бондаренко, автор сценария — Александра Спиридонова.",
+   "image": null,
    "url": "https://tverlife.ru/mesta/spektakl-gde-vy-mozhete-vstretit-sebja-premera-ot-teatra-a-chto-esli-v-tveri/",
    "also": [],
    "source": "tverlife.ru"
@@ -3595,6 +3841,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "1800 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -3609,6 +3856,7 @@
    "place": "Рельсы",
    "price": "650 ₽",
    "description": null,
+   "image": null,
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
@@ -3623,6 +3871,7 @@
    "place": "Дворец творчества детей и молодежи",
    "price": "400 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/novogodniy-reys-skazka-pod-oblakami-dopolnitelnaya-obrazovatelnaya-obshcherazvivayushchaya-programma/",
    "also": [],
    "source": "koncerttver.ru"
@@ -3637,6 +3886,7 @@
    "place": null,
    "price": "650 ₽ / 455 ₽ (льготные)",
    "description": "Историк-урбанист и автор каналов «Архитектурные излишества» Павел Гнилорыбов расскажет, как менялся имидж Волги и её использование в разные века, а также что сегодня происходит в городах на реке.",
+   "image": null,
    "url": "https://vk.ru/wall-19087605_10958",
    "also": [],
    "source": "therails"
@@ -3651,6 +3901,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2577",
    "also": [],
    "source": "teatr-afisha"
@@ -3665,6 +3916,7 @@
    "place": "Арт-Чердак, Калинина, 15 стр. 7, Тверь",
    "price": "бесплатно",
    "description": "Праздничный концерт ко дню рождения площадки Арт Чердак со специальными гостями. Вход бесплатный, но требуется предварительная регистрация.",
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/KfRhjAYrJyweMgFvCxg-8MAyXnNzdoH28MypY_ZGCzsw2sE_McvOQ-KYJ5S7u3jYoo-HQhiZoycLkN4V3oSQkT03UOLxZw.jpg?quality=95&crop=0,0,2362,2362&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2362x2362&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-15901800_1893",
    "also": [
     "https://vk.ru/wall-199049864_1727",
@@ -3683,6 +3935,7 @@
    "place": "Академия Знайка, ул. Паши Савельевой, 46, ТЦ Дюна, 3 этаж",
    "price": "2027 ₽",
    "description": "Новогоднее приключение для детей 6–8 лет: Кролик потерял время, и вместе с Алисой ребята отправятся в Страну Чудес, чтобы спасти праздник. Подарок включён, группа до 20 детей.",
+   "image": "https://sun9-65.userapi.com/s/v1/ig2/uFmGPSOZMlPuELOCv8GG52Kkf5vf_PMNUXpSc2_8QpS-tsQPsoeDOr1Lk-Lvz635G_FXWwscKJbngb_sppSSan2L.jpg?quality=95&crop=0,0,1060,1484&as=32x45,48x67,72x101,108x151,160x224,240x336,360x504,480x672,540x756,640x896,720x1008,1060x1484&from=bu&cs=1060x0",
    "url": "https://vk.ru/wall-83486606_119799",
    "also": [],
    "source": "afisha69"
@@ -3697,6 +3950,7 @@
    "place": null,
    "price": null,
    "description": "Церемония награждения ролевого клуба: победителей определят в номинациях «Мастер года», «Игрок года», «Лучший персонаж» и других. Заявки принимают до 20 декабря, встреча 26 декабря в 19:00.",
+   "image": "https://sun9-2.userapi.com/s/v1/ig2/Wm-m_inKzMXhi2nUFogIT_Q7vWIzom91M2KcnFlU1__1XIMFkivEmIEhtI1ejlMv3IGHt2Iqh18bC5w7b1N9YTdu.jpg?quality=95&crop=0,0,1920,1080&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1920x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-222512655_9462",
    "also": [],
    "source": "roleplayloft"
@@ -3711,6 +3965,7 @@
    "place": "Ходят Слухи, Свободный пер. 3",
    "price": null,
    "description": "Последняя в году вечеринка сообщества SMENA: громкие танцы и шампанское в клубе «Ходят Слухи». Вход для гостей 18+.",
+   "image": "https://sun9-56.userapi.com/s/v1/ig2/x2xGIEPPtT0euLB2NuNwULjZUHx918NoPifE4XV7pxec3QOAcmlPhJhZVkxMqULQ1IdL3UXZQjWMQTbnT1Dyyeq7.jpg?quality=95&crop=0,0,1024,1280&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1024x1280&from=bu&cs=1024x0",
    "url": "https://vk.ru/wall-212290631_672",
    "also": [],
    "source": "smena.party"
@@ -3725,6 +3980,7 @@
    "place": "Чердак, Тверь",
    "price": "бесплатно",
    "description": "Группа Че выступит с концертом в тверском клубе Чердак. Вход бесплатный, но требуется предварительная регистрация.",
+   "image": null,
    "url": "https://vk.ru/wall-180111694_2556",
    "also": [],
    "source": "art_cherdak_tver"
@@ -3739,6 +3995,7 @@
    "place": "ДК «Пролетарка»",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2611/",
    "also": [
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2614/"
@@ -3755,6 +4012,7 @@
    "place": "Городской сад",
    "price": null,
    "description": "Всем, кто расскажет новогодний стих оператору, вручают фирменный ёлочный шарик у колеса обозрения в Городском саду.",
+   "image": "https://sun9-39.userapi.com/s/v1/ig2/3Wl0dwxVE6K3aBs8Rt6vsgR6Sye4XfoAUfo8YtCMUHhYgraaqr0k7EmVKDirEYLGkS8-uchozt51B3Jay1dPBr07.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119710",
    "also": [],
    "source": "afisha69"
@@ -3769,6 +4027,7 @@
    "place": "Пряничный домик, ул. Левитана, 58",
    "price": "2500 руб.",
    "description": "Камерная новогодняя ёлочка в «Пряничном домике» для детей 1,5–3 лет вместе с родителем: интерактивное представление, дискотека с искусственным снегом и подарок каждому гостю.",
+   "image": "https://sun9-63.userapi.com/s/v1/ig2/9uLJqU7cIWUC9jOxHdCqTSf76EYQjjFBG3lMq10J2Ty8xO4Jt-58_z1mz2hzH_Vlv_WjjIeoIVf4MWmR73YXiymHqldMyg.jpg?quality=95&crop=10,0,875,1168&as=32x43,48x64,72x96,108x144,160x214,240x320,360x481,480x641,540x721,640x854,720x961,875x1168&from=bu&cs=875x0",
    "url": "https://vk.ru/wall-83486606_119682",
    "also": [],
    "source": "afisha69"
@@ -3783,6 +4042,7 @@
    "place": "Театр Премьер",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
@@ -3797,6 +4057,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "1800 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -3811,6 +4072,7 @@
    "place": "Дворец творчества детей и молодежи, ул. Дарвина, 3",
    "price": "400 руб.",
    "description": null,
+   "image": "https://sun9-8.userapi.com/s/v1/ig2/28k9FQOuw6mOA-_KLrwOArI6u9w-w1AQGLrR7WhRtsSvUYoKxUBln6HlP9PS_T2h6TnR3E4fhY_R1ol_5jlpYqmcYTiQ7A.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119680",
    "also": [],
    "source": "afisha69"
@@ -3825,6 +4087,7 @@
    "place": null,
    "price": "бесплатно",
    "description": "Семейная новогодняя программа в парке: спасение Деда Мороза и Снегурочки, народные забавы, конкурсы, танцы и диджей. Вход для гостей парка бесплатный.",
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/ePVoZDTB9MMyiypZChD1jrEDhk8Td73FM8rsO10-0Xl42GKcAUw37nWMWzVmZ793XKz5rJtFi2F1JhLGZkeU7gm0.jpg?quality=95&crop=5,0,628,943&as=32x48,48x72,72x108,108x162,160x240,240x360,360x541,480x721,540x811,628x943&from=bu&cs=628x0",
    "url": "https://vk.ru/wall-83486606_119759",
    "also": [],
    "source": "afisha69"
@@ -3839,6 +4102,7 @@
    "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
    "price": "1800 руб.",
    "description": null,
+   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
@@ -3853,6 +4117,7 @@
    "place": "МБУ ДЦ \"Мир\"",
    "price": "470 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/skazka-modnaya-novogodnyaya/",
    "also": [],
    "source": "koncerttver.ru"
@@ -3867,6 +4132,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1487",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -3883,6 +4149,7 @@
    "place": "Дворец творчества детей и молодежи, ул. Дарвина, 3",
    "price": "400 руб.",
    "description": "Спектакль для зрителей от 5 лет: зрители становятся частью команды новогоднего рейса и преодолевают препятствия на пути к Новому году. После представления — Дед Мороз, Снегурочка и дискотека.",
+   "image": "https://sun9-8.userapi.com/s/v1/ig2/28k9FQOuw6mOA-_KLrwOArI6u9w-w1AQGLrR7WhRtsSvUYoKxUBln6HlP9PS_T2h6TnR3E4fhY_R1ol_5jlpYqmcYTiQ7A.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119680",
    "also": [],
    "source": "afisha69"
@@ -3897,6 +4164,7 @@
    "place": "Студия ПЛОМБИР, ул. Московская, 63",
    "price": "2800₽",
    "description": "Новогодняя игровая программа для детей 5+ о том, как сломавшийся Эльфон возвращает Эльфа к живым играм и общению. Билет стоит 2800 ₽ на ребёнка со сопровождающим.",
+   "image": "https://sun9-54.userapi.com/s/v1/ig2/v0gRJeE9gc6Gph5or9vY-w8KHnO4QuIwcz8y0fv9gO8lpvPciNI37qj3p0xPuFSVgP8GAiWLXt2w7cB-DOYrBXty.jpg?quality=95&crop=0,150,1080,1620&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119765",
    "also": [],
    "source": "afisha69"
@@ -3911,6 +4179,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1253",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -3927,6 +4196,7 @@
    "place": "Библиотека Горького, Отдел литературы на иностранных языках",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/20261227/",
    "also": [],
    "source": "tverlib.ru"
@@ -3941,6 +4211,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2625",
    "also": [],
    "source": "teatr-afisha"
@@ -3955,6 +4226,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-06/",
    "also": [],
    "source": "tverlib.ru"
@@ -3969,6 +4241,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/kluby/tverskoy-klub-chto-gde-kogda/",
    "also": [],
    "source": "tverlib.ru"
@@ -3983,6 +4256,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-01/",
    "also": [],
    "source": "tverlib.ru"
@@ -3997,6 +4271,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202611-10/",
    "also": [],
    "source": "tverlib.ru"
@@ -4011,6 +4286,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-07/",
    "also": [],
    "source": "tverlib.ru"
@@ -4025,6 +4301,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-02/",
    "also": [],
    "source": "tverlib.ru"
@@ -4039,6 +4316,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-11/",
    "also": [],
    "source": "tverlib.ru"
@@ -4053,6 +4331,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/kluby/kultura-zdorovesberezheniya/",
    "also": [],
    "source": "tverlib.ru"
@@ -4067,6 +4346,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/kluby/tverskoy-klub-pchelovodov/",
    "also": [],
    "source": "tverlib.ru"
@@ -4081,6 +4361,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-04/",
    "also": [],
    "source": "tverlib.ru"
@@ -4095,6 +4376,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-10/",
    "also": [],
    "source": "tverlib.ru"
@@ -4109,6 +4391,7 @@
    "place": "ДК «Пролетарка»",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2711/",
    "also": [
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2714/"
@@ -4125,6 +4408,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-08/",
    "also": [],
    "source": "tverlib.ru"
@@ -4139,6 +4423,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-03/",
    "also": [],
    "source": "tverlib.ru"
@@ -4153,6 +4438,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-12/",
    "also": [],
    "source": "tverlib.ru"
@@ -4167,6 +4453,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202611-13/",
    "also": [],
    "source": "tverlib.ru"
@@ -4181,6 +4468,7 @@
    "place": "Библиотека Горького",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-05/",
    "also": [],
    "source": "tverlib.ru"
@@ -4195,6 +4483,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -4209,6 +4498,7 @@
    "place": "Дом культуры посёлка Элеватор, ул. Центральная, 12",
    "price": null,
    "description": "Новогодняя дискотека (0+) в Доме культуры посёлка Элеватор по мотивам детектива о тайне пропавших часов.",
+   "image": "https://sun9-68.userapi.com/s/v1/ig2/Bz3dVCcW2QO1sf08ALdqz50SbfOfgrFa1L4SkUBPc_6rJndqGFQ9QsePZPsW9rddzo8GaeywuuoZpPZzN0y1eUgw.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119677",
    "also": [],
    "source": "afisha69"
@@ -4223,6 +4513,7 @@
    "place": "Тверской академический театр драмы",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1256",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -4239,6 +4530,7 @@
    "place": "Дом культуры поселка Сахарово, г. Тверь, ул. Маршала Василевского (пос. Сахарово), д. 13",
    "price": "1000 рублей",
    "description": null,
+   "image": "https://sun9-64.userapi.com/s/v1/ig2/rhODs5gPJLRw8go-yRCIdreAsvvOCqc_aqD3IZ0A6tVBzeXp9hSqVh3mbBY4KNVvBOTtM0T_4sHxfOxkvQCjlXhC16ZN2g.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119764",
    "also": [],
    "source": "afisha69"
@@ -4253,6 +4545,7 @@
    "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2619",
    "also": [],
    "source": "teatr-afisha"
@@ -4267,6 +4560,7 @@
    "place": "Тверской театр кукол",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1518",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
@@ -4283,6 +4577,7 @@
    "place": "Кванториум Тверская область",
    "price": "800 ₽",
    "description": "Новогодняя программа в Кванториуме для детей 6+: интерактивное шоу по мотивам «Майнкрафта» и «Роблокса», роспись фонарика, управление роботом и мастер-класс по 3D-ручке.",
+   "image": "https://sun9-63.userapi.com/s/v1/ig2/C4d2leqrthuZJc0lhHmVveln49arOAM1FzrbqWfm20ZqlM__dryQklz30QduaI1WzdWDQQ52RxMnQ1OyLnjhBkVsCX6rVg.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
    "url": "https://vk.ru/wall-83486606_119678",
    "also": [],
    "source": "afisha69"
@@ -4297,6 +4592,7 @@
    "place": "Театр Премьер",
    "price": null,
    "description": null,
+   "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
@@ -4311,6 +4607,7 @@
    "place": "КДЦ \"Тургиново\"",
    "price": "250 ₽",
    "description": null,
+   "image": null,
    "url": "https://www.koncerttver.ru/afisha/samaya-zelenaya-elka-v-turginovo/",
    "also": [],
    "source": "koncerttver.ru"
@@ -4325,6 +4622,7 @@
    "place": "ТЦ «Олимп», Тверской проспект, д. 2, 5 этаж",
    "price": null,
    "description": "Новогодний праздник для подопечных фонда «Добрый мир», на котором Дед Мороз вручит подарки детям, собранным по акции «Мой бизнес помогает».",
+   "image": "https://sun9-38.userapi.com/s/v1/ig2/mf-5GtXKeVsOP3zHoOJ7BF4hIPeoPS4RM8gYkfISq3SXwdoIbQsONfsULbzdk3tWzh6v4oEOM463TLZhHKbMnULVjXmhsg.jpg?quality=95&crop=0,0,2560,1707&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-182307327_9133",
    "also": [],
    "source": "moibiztvr"

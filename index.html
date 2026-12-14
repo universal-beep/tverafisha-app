@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Афиша Твери</title>
-<meta name="description" content="События Твери на ближайшие две недели: сегодня, завтра, выходные и фильтр по направлениям">
+<meta name="description" content="События Твери на ближайшие две недели: сегодня, завтра, выходные, поиск и фильтр по направлениям">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
@@ -17,6 +17,10 @@
     --accent-text: var(--tg-theme-button-text-color, #ffffff);
     --card: var(--tg-theme-secondary-bg-color, #f2f4f7);
     --line: rgba(120, 130, 145, .25);
+    --pill: rgba(120, 130, 145, .14);
+    --free: #15803d;
+    --free-bg: rgba(22, 163, 74, .14);
+    --star: #e0a100;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -26,6 +30,8 @@
       --link: var(--tg-theme-link-color, #6ab3f3);
       --accent: var(--tg-theme-button-color, #3b82f6);
       --card: var(--tg-theme-secondary-bg-color, #232e3c);
+      --free: #4ade80;
+      --free-bg: rgba(74, 222, 128, .14);
     }
   }
   * { box-sizing: border-box; }
@@ -42,7 +48,7 @@
   .stale { background: var(--card); border-left: 3px solid #e0a100; padding: 8px 12px; border-radius: 8px; font-size: 14px; margin: 6px 0 10px; }
 
   .tabs { display: flex; gap: 6px; overflow-x: auto; padding: 6px 0; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
-  .tabs::-webkit-scrollbar, .chips::-webkit-scrollbar { display: none; }
+  .tabs::-webkit-scrollbar, .chips::-webkit-scrollbar, .days::-webkit-scrollbar { display: none; }
   .tab, .chip {
     flex: none; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line);
     background: transparent; color: var(--text); font: inherit; cursor: pointer; white-space: nowrap;
@@ -52,31 +58,59 @@
   .chip { min-height: 38px; padding: 0 12px; font-size: 14px; background: var(--card); border-color: transparent; }
   .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); font-weight: 600; }
   .chip .n { opacity: .65; margin-left: 4px; font-variant-numeric: tabular-nums; }
-  .tab:focus-visible, .chip:focus-visible, .daybtn:focus-visible, summary:focus-visible, a:focus-visible, .reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tab:focus-visible, .chip:focus-visible, .daybtn:focus-visible, .tool:focus-visible, .icon:focus-visible,
+  summary:focus-visible, a:focus-visible, .reset:focus-visible, #q:focus-visible, .more-btn:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px;
+  }
 
-  .days { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 10px; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
-  .days::-webkit-scrollbar { display: none; }
+  /* Полоса дат: как у Яндекс.Афиши — пресеты сверху, под ними всегда видимый ряд дней с месяцами */
+  .days { display: flex; gap: 6px; align-items: center; overflow-x: auto; padding: 2px 0 10px; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
+  .month { flex: none; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--hint); padding: 0 2px; }
   .daybtn {
     flex: none; min-width: 54px; min-height: 60px; padding: 6px 8px; border-radius: 12px;
     border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit;
     cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
   }
+  .daybtn.in { border-color: rgba(31, 111, 235, .45); background: rgba(31, 111, 235, .07); }
   .daybtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
   .daybtn .wd { font-size: 11px; opacity: .75; }
   .daybtn .num { font-size: 16px; font-variant-numeric: tabular-nums; line-height: 1.1; }
   .daybtn .n { font-size: 11px; opacity: .65; font-variant-numeric: tabular-nums; }
 
+  /* Поиск и быстрые фильтры */
+  .toolbar { display: flex; gap: 8px; margin: 0 0 8px; }
+  #q {
+    flex: 1 1 auto; min-width: 0; min-height: 40px; padding: 0 14px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-size: 14px;
+  }
+  #q::placeholder { color: var(--hint); }
+  .tool {
+    flex: none; min-height: 40px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line);
+    background: transparent; color: var(--text); font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap;
+  }
+  .tool[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
+  .tool .n { opacity: .7; margin-left: 4px; font-variant-numeric: tabular-nums; }
+
   .summary { font-size: 14px; color: var(--hint); margin: 2px 0 6px; }
   .day { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--hint); margin: 18px 0 8px; }
-  .card { display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
-  .card:first-of-type { border-top: 0; }
-  .time { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 15px; padding-top: 1px; }
-  .time.none { font-weight: 400; color: var(--hint); font-size: 12px; line-height: 1.3; }
-  .title { font-weight: 600; font-size: 16px; color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
+
+  /* Карточка: обложка + контент, как у Афиши/KudaGo */
+  .card { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 12px; margin-bottom: 10px;
+          background: var(--card); border-radius: 14px; }
+  .cover { position: relative; width: 92px; height: 69px; border-radius: 10px; overflow: hidden;
+           display: flex; align-items: center; justify-content: center; background: rgba(120, 130, 145, .12); }
+  .cover .ph { font-size: 26px; }
+  .cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .body { min-width: 0; }
+  .title { font-weight: 600; font-size: 15.5px; color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
   .title:hover { text-decoration: underline; }
-  .meta { font-size: 14px; color: var(--hint); margin-top: 2px; overflow-wrap: anywhere; }
-  .tag { font-size: 12px; color: var(--hint); margin-top: 4px; }
-  .tag a { color: var(--link); margin-left: 6px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .pill { font-size: 12.5px; padding: 2px 9px; border-radius: 999px; background: var(--pill);
+          font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .pill.time { font-weight: 600; }
+  .pill.time.none { font-weight: 400; color: var(--hint); }
+  .pill.free { background: var(--free-bg); color: var(--free); font-weight: 600; }
+  .meta { font-size: 13.5px; color: var(--hint); margin-top: 6px; overflow-wrap: anywhere; }
   .descbox { margin-top: 4px; }
   .desc {
     font-size: 14px; color: var(--hint); overflow-wrap: anywhere;
@@ -87,7 +121,21 @@
     margin-top: 2px; padding: 0; border: 0; background: none; color: var(--link);
     font: inherit; font-size: 13px; cursor: pointer; text-align: left;
   }
-  .more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .foot { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+  .tag { font-size: 12px; color: var(--hint); flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+  .tag a { color: var(--link); margin-left: 6px; }
+  .actions { display: flex; gap: 6px; flex: none; }
+  .icon {
+    width: 34px; height: 34px; padding: 0; border-radius: 50%; border: 1px solid var(--line);
+    background: transparent; color: var(--hint); font-size: 15px; line-height: 1; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .icon[aria-pressed="true"] { color: var(--star); border-color: rgba(224, 161, 0, .5); }
+  .cta {
+    display: inline-flex; align-items: center; min-height: 34px; padding: 0 11px; border-radius: 999px;
+    border: 1px solid var(--line); color: var(--text); font-size: 13px; text-decoration: none; white-space: nowrap;
+  }
+  .cta:hover { background: var(--pill); }
 
   details { margin-top: 22px; background: var(--card); border-radius: 12px; padding: 4px 14px; }
   summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
@@ -96,10 +144,24 @@
   .run a { color: var(--text); text-decoration: none; font-weight: 500; overflow-wrap: anywhere; }
   .empty { text-align: center; padding: 36px 8px; color: var(--hint); }
   .reset { margin-top: 12px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--accent); color: var(--accent-text); font: inherit; cursor: pointer; }
+  .more-btn { display: block; width: 100%; min-height: 44px; margin: 4px 0 14px; border-radius: 999px;
+              border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; cursor: pointer; }
+  .more-btn:hover { background: var(--pill); }
   footer { margin-top: 26px; font-size: 12px; color: var(--hint); }
-  .skeleton { height: 64px; border-radius: 10px; background: var(--card); margin: 12px 0; opacity: .6; }
+  .skeleton { height: 96px; border-radius: 14px; background: var(--card); margin: 12px 0; opacity: .6; }
   @media (prefers-reduced-motion: no-preference) { .skeleton { animation: pulse 1.2s ease-in-out infinite; } }
   @keyframes pulse { 50% { opacity: .3; } }
+  .toast {
+    position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(8px);
+    background: var(--text); color: var(--bg); padding: 8px 16px; border-radius: 999px;
+    font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 10;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
+  @media (max-width: 360px) {
+    .card { grid-template-columns: 76px 1fr; }
+    .cover { width: 76px; height: 57px; }
+  }
 </style>
 </head>
 <body>
@@ -111,7 +173,14 @@
   <div id="stale" class="stale" hidden></div>
 
   <nav class="tabs" id="tabs" aria-label="Период"></nav>
-  <div class="days" id="days" role="group" aria-label="День" hidden></div>
+  <div class="days" id="days" role="group" aria-label="День"></div>
+
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="Поиск: концерт, музей…" aria-label="Поиск по событиям" enterkeyhint="search">
+    <button id="free" class="tool" type="button" aria-pressed="false">Бесплатные<span class="n" id="free-n"></span></button>
+    <button id="fav" class="tool" type="button" aria-pressed="false">★ Избранное<span class="n" id="fav-n"></span></button>
+  </div>
+
   <div class="chips" id="chips" role="group" aria-label="Направления"></div>
 
   <div class="summary" id="summary" aria-live="polite"></div>
@@ -120,6 +189,7 @@
   <details id="running" hidden><summary id="running-title"></summary><div id="running-list"></div></details>
   <footer id="footer"></footer>
 </div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="logic.js"></script>
 <script>
@@ -127,19 +197,29 @@
   var tg = window.Telegram && window.Telegram.WebApp;
   if (tg) { try { tg.ready(); tg.expand(); } catch (e) {} }
 
-  var TABS = [['today', 'Сегодня'], ['tomorrow', 'Завтра'], ['weekend', 'Выходные'], ['week', '7 дней'], ['all', '14 дней'], ['day', 'День']];
+  var TABS = [['today', 'Сегодня'], ['tomorrow', 'Завтра'], ['weekend', 'Выходные'], ['week', '7 дней'], ['all', '14 дней']];
   var EMOJI = { 'Театр': '🎭', 'Лекции и встречи': '🎓', 'Концерты и музыка': '🎵', 'Мастер-классы': '🎨',
                 'Выставки и экскурсии': '🖼', 'Кино': '🎬', 'Детям': '🧸', 'Бизнес и нетворкинг': '💼',
                 'Фестивали и ярмарки': '🎪', 'Спорт': '🏀', 'Танцы': '💃', 'Наука и IT': '🧪', 'Еда': '🍽',
                 'Город и история': '🏛', 'Прочее': '📌' };
+  var MONTH_SHORT = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
   var STORE = 'ta.cats';
+  var STORE_FAVS = 'ta.favs';
+  var PAGE = 40;                    // сколько карточек показываем за раз
+  var PLACEHOLDER = { 'Театр': '🎭', 'Лекции и встречи': '🎓', 'Концерты и музыка': '🎵', 'Мастер-классы': '🎨',
+                      'Выставки и экскурсии': '🖼', 'Кино': '🎬', 'Детям': '🧸', 'Бизнес и нетворкинг': '💼',
+                      'Фестивали и ярмарки': '🎪', 'Спорт': '🏀', 'Танцы': '💃', 'Наука и IT': '🧪', 'Еда': '🍽',
+                      'Город и история': '🏛', 'Прочее': '📌' };
 
   var today0 = TA.moscowToday();
   var state = { range: TA.parseParams(location.search), day: TA.parseDay(location.search, today0) || today0,
-                cats: [], feed: null, today: today0 };
+                cats: [], q: '', free: false, fav: false, favs: [], feed: null, today: today0,
+                limit: PAGE };
 
-  function load() { try { return JSON.parse(localStorage.getItem(STORE) || '[]'); } catch (e) { return []; } }
-  function save() { try { localStorage.setItem(STORE, JSON.stringify(state.cats)); } catch (e) {} }
+  function load(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch (e) { return fallback; } }
+  function save(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+  state.cats = load(STORE, []);
+  state.favs = load(STORE_FAVS, []);
 
   function el(tag, attrs, children) {
     var n = document.createElement(tag);
@@ -161,32 +241,59 @@
 
   function stamp(iso) { return iso ? iso.slice(8, 10) + '.' + iso.slice(5, 7) + ' ' + iso.slice(11, 16) : ''; }
 
+  var toastTimer;
+  function toast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 1800);
+  }
+
+  /** Опции фильтров для TA.select: поиск, «бесплатные», избранное. */
+  function opts() { return { free: state.free, q: state.q, fav: state.fav, favs: state.favs }; }
+  function resetPaging() { state.limit = PAGE; }
+
+  function share(e) {
+    var data = { title: e.title, text: e.title + ' — афиша Твери', url: e.url };
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(e.url).then(function () { toast('Ссылка скопирована'); },
+                                               function () { toast('Не удалось скопировать ссылку'); });
+    }
+  }
+
   function renderTabs() {
     var nav = document.getElementById('tabs'); nav.textContent = '';
     TABS.forEach(function (t) {
       nav.appendChild(el('button', { class: 'tab', type: 'button', 'aria-pressed': String(state.range === t[0]), text: t[1],
         onclick: function () {
-          state.range = t[0];
-          var url = t[0] === 'day' ? '?d=day&day=' + state.day : '?d=' + t[0];
-          try { history.replaceState(null, '', url); } catch (e) {}
+          state.range = t[0]; resetPaging();
+          try { history.replaceState(null, '', '?d=' + t[0]); } catch (e) {}
           render();
         } }));
     });
   }
 
-  /** Полоса дней под вкладками: видна только в режиме «День», счётчик — событий дня. */
+  /** Полоса дат всегда видна: переключение на конкретный день одним тапом, месяцы подписаны. */
   function renderDays() {
-    var box = document.getElementById('days');
-    box.hidden = state.range !== 'day';
-    box.textContent = '';
-    if (box.hidden) return;
+    var box = document.getElementById('days'); box.textContent = '';
+    var range = TA.rangeFor(state.range, state.today, state.day);
+    var lastMonth = null;
     TA.dayList(state.today, 14).forEach(function (iso) {
+      var m = iso.slice(5, 7);
+      if (m !== lastMonth) {
+        box.appendChild(el('span', { class: 'month', text: MONTH_SHORT[Number(m) - 1] }));
+        lastMonth = m;
+      }
       var s = TA.shortDay(iso);
-      var n = TA.select(state.feed.events, [iso, iso], state.cats).total;
-      box.appendChild(el('button', { class: 'daybtn', type: 'button', 'aria-pressed': String(iso === state.day),
+      var n = TA.select(state.feed.events, [iso, iso], state.cats, opts()).total;
+      var pressed = state.range === 'day' && iso === state.day;
+      var inRange = iso >= range[0] && iso <= range[1];
+      box.appendChild(el('button', { class: 'daybtn' + (inRange && !pressed ? ' in' : ''), type: 'button',
+        'aria-pressed': String(pressed),
         'aria-label': TA.dayLabel(iso, state.today) + (n ? ', событий: ' + n : ', событий нет'),
         onclick: function () {
-          state.day = iso; state.range = 'day';
+          state.day = iso; state.range = 'day'; resetPaging();
           try { history.replaceState(null, '', '?d=day&day=' + iso); } catch (e) {}
           render();
         } },
@@ -198,51 +305,97 @@
   function renderChips(counts) {
     var box = document.getElementById('chips'); box.textContent = '';
     box.appendChild(el('button', { class: 'chip', type: 'button', 'aria-pressed': String(state.cats.length === 0), text: 'Все',
-      onclick: function () { state.cats = TA.toggleCategory(state.cats, null); save(); render(); } }));
+      onclick: function () { state.cats = TA.toggleCategory(state.cats, null); save(STORE, state.cats); resetPaging(); render(); } }));
     state.feed.categories.forEach(function (c) {
       var n = counts[c] || 0;
       if (!n && state.cats.indexOf(c) < 0) return;   // пустые направления не показываем, выбранные оставляем
       box.appendChild(el('button', { class: 'chip', type: 'button', 'aria-pressed': String(state.cats.indexOf(c) >= 0),
-        onclick: function () { state.cats = TA.toggleCategory(state.cats, c); save(); render(); } },
+        onclick: function () { state.cats = TA.toggleCategory(state.cats, c); save(STORE, state.cats); resetPaging(); render(); } },
         [document.createTextNode((EMOJI[c] || '•') + ' ' + c), el('span', { class: 'n', text: String(n) })]));
     });
   }
 
   function card(e) {
-    var meta = [e.place, e.price].filter(Boolean).join(' · ');
-    var also = (e.also || []).map(function (u, i) { return link(u, String(i + 2)); });
-    var tag = el('div', { class: 'tag' }, [document.createTextNode((EMOJI[e.category] || '') + ' ' + e.category)]);
-    if (also.length) { tag.appendChild(document.createTextNode(' · ещё:')); also.forEach(function (a) { tag.appendChild(a); }); }
-    var col = el('div', {}, [link(e.url, e.title, 'title')]);
+    var cover = el('div', { class: 'cover' }, [el('span', { class: 'ph', text: PLACEHOLDER[e.category] || '📌' })]);
+    if (e.image) {
+      var img = el('img', { src: e.image, alt: '', loading: 'lazy', decoding: 'async' });
+      img.addEventListener('error', function () { img.remove(); });   // нет картинки — остаётся эмодзи-заглушка
+      cover.appendChild(img);
+    }
+
+    var body = el('div', { class: 'body' }, [link(e.url, e.title, 'title')]);
+    var pills = el('div', { class: 'pills' }, [
+      el('span', { class: 'pill time' + (e.time ? '' : ' none'), text: TA.timeLabel(e) })
+    ]);
+    var price = TA.priceLabel(e);
+    if (price) pills.appendChild(el('span', { class: 'pill' + (TA.isFree(e) ? ' free' : ''), text: price }));
+    body.appendChild(pills);
+    if (e.place) body.appendChild(el('div', { class: 'meta', text: e.place }));
+
     if (e.description) {
-      var body = el('div', { class: 'desc', text: e.description });
-      var box = el('div', { class: 'descbox' }, [body]);
+      var desc = el('div', { class: 'desc', text: e.description });
+      var box = el('div', { class: 'descbox' }, [desc]);
       if (e.description.length > 70) {
-        var btn = el('button', { class: 'more', type: 'button', text: 'Подробнее' });
+        var btn = el('button', { class: 'more', type: 'button', text: 'Ещё' });
         btn.addEventListener('click', function () {
-          var open = body.classList.toggle('open');
-          btn.textContent = open ? 'Свернуть' : 'Подробнее';
+          var open = desc.classList.toggle('open');
+          btn.textContent = open ? 'Свернуть' : 'Ещё';
         });
         box.appendChild(btn);
       }
-      col.appendChild(box);
+      body.appendChild(box);
     }
-    if (meta) col.appendChild(el('div', { class: 'meta', text: meta }));
-    col.appendChild(tag);
-    return el('div', { class: 'card' }, [el('div', { class: e.time ? 'time' : 'time none', text: TA.timeLabel(e) }), col]);
+
+    var tag = el('div', { class: 'tag' }, [document.createTextNode((EMOJI[e.category] || '') + ' ' + e.category)]);
+    (e.also || []).forEach(function (u, i) { tag.appendChild(document.createTextNode(' · ещё: ')); tag.appendChild(link(u, String(i + 1))); });
+
+    var faved = state.favs.indexOf(e.id) >= 0;
+    var star = el('button', { class: 'icon', type: 'button', text: faved ? '★' : '☆',
+      'aria-pressed': String(faved), 'aria-label': faved ? 'Убрать из избранного' : 'В избранное',
+      onclick: function () {
+        state.favs = TA.toggleFav(state.favs, e.id);
+        save(STORE_FAVS, state.favs);
+        render();
+      } });
+    var plane = el('button', { class: 'icon', type: 'button', text: '✈', 'aria-label': 'Поделиться',
+      onclick: function () { share(e); } });
+    var actions = el('div', { class: 'actions' }, [star, plane, link(e.url, 'Открыть ↗', 'cta')]);
+    body.appendChild(el('div', { class: 'foot' }, [tag, actions]));
+
+    return el('div', { class: 'card' }, [cover, body]);
+  }
+
+  function renderToolbar() {
+    var range = TA.rangeFor(state.range, state.today, state.day);
+    var freeN = TA.select(state.feed.events, range, [], { free: true, q: state.q, fav: state.fav, favs: state.favs }).total;
+    var favN = TA.select(state.feed.events, range, [], { fav: true, favs: state.favs, q: state.q }).total;
+    var freeBtn = document.getElementById('free');
+    freeBtn.setAttribute('aria-pressed', String(state.free));
+    document.getElementById('free-n').textContent = freeN ? ' ' + freeN : '';
+    var favBtn = document.getElementById('fav');
+    favBtn.setAttribute('aria-pressed', String(state.fav));
+    document.getElementById('fav-n').textContent = favN ? ' ' + favN : '';
+    document.getElementById('q').value = state.q;
   }
 
   function render() {
     var range = TA.rangeFor(state.range, state.today, state.day);
-    var r = TA.select(state.feed.events, range, state.cats);
-    renderTabs(); renderDays(); renderChips(r.counts);
+    var r = TA.select(state.feed.events, range, state.cats, opts());
+    renderTabs(); renderDays(); renderToolbar(); renderChips(r.counts);
 
     var list = document.getElementById('list'); list.textContent = '';
     var multiDay = range[0] !== range[1];
-    TA.groupByDate(r.regular).forEach(function (g) {
+    var shown = r.regular.slice(0, state.limit);
+    TA.groupByDate(shown).forEach(function (g) {
       if (multiDay || state.range === 'day') list.appendChild(el('div', { class: 'day', text: TA.dayLabel(g.date, state.today) }));
       g.events.forEach(function (e) { list.appendChild(card(e)); });
     });
+    if (r.regular.length > shown.length) {
+      var rest = r.regular.length - shown.length;
+      list.appendChild(el('button', { class: 'more-btn', type: 'button',
+        text: 'Показать ещё ' + Math.min(rest, PAGE) + ' (осталось ' + rest + ')',
+        onclick: function () { state.limit += PAGE; render(); } }));
+    }
 
     var seriesBox = document.getElementById('series'); seriesBox.textContent = '';
     seriesBox.hidden = r.series.length === 0;
@@ -251,14 +404,21 @@
       r.series.forEach(function (e) { seriesBox.appendChild(card(e)); });
     }
 
-    var summary = (r.regular.length + r.series.length) ? 'Событий: ' + (r.regular.length + r.series.length) : '';
-    if (state.cats.length) summary += (summary ? ' · ' : '') + 'фильтр: ' + state.cats.join(', ');
-    document.getElementById('summary').textContent = summary;
+    var parts = ['Событий: ' + (r.regular.length + r.series.length)];
+    if (state.cats.length) parts.push('фильтр: ' + state.cats.join(', '));
+    if (state.free) parts.push('только бесплатные');
+    if (state.fav) parts.push('избранное');
+    if (state.q.trim()) parts.push('поиск: «' + state.q.trim() + '»');
+    document.getElementById('summary').textContent = parts.join(' · ');
 
     if (!r.regular.length && !r.running.length && !r.series.length) {
-      var empty = el('div', { class: 'empty' }, [el('div', { text: state.cats.length ? 'По выбранным направлениям на этот период ничего нет.' : 'На этот период событий не нашлось.' })]);
-      if (state.cats.length) empty.appendChild(el('button', { class: 'reset', type: 'button', text: 'Снять фильтры', onclick: function () { state.cats = []; save(); render(); } }));
-      else if (state.range !== 'all') empty.appendChild(el('button', { class: 'reset', type: 'button', text: 'Показать 14 дней', onclick: function () { state.range = 'all'; render(); } }));
+      var empty = el('div', { class: 'empty' }, [el('div', { text: describeEmpty() })]);
+      empty.appendChild(el('button', { class: 'reset', type: 'button', text: 'Сбросить фильтры',
+        onclick: function () { clearFilters(); } }));
+      if (!hasFilters() && state.range !== 'all') {
+        empty.appendChild(el('button', { class: 'reset', type: 'button', text: 'Показать 14 дней',
+          onclick: function () { state.range = 'all'; resetPaging(); render(); } }));
+      }
       list.appendChild(empty);
     }
 
@@ -274,10 +434,38 @@
     }
   }
 
+  function hasFilters() { return state.cats.length > 0 || state.free || state.fav || !!state.q.trim(); }
+
+  function clearFilters() {
+    state.cats = []; state.free = false; state.fav = false; state.q = '';
+    save(STORE, state.cats);
+    resetPaging(); render();
+  }
+
+  function describeEmpty() {
+    if (state.q.trim()) return 'По запросу «' + state.q.trim() + '» ничего не нашлось.';
+    if (state.fav) return 'В избранном пока пусто на этот период.';
+    if (state.free) return 'Бесплатных событий на этот период нет.';
+    if (state.cats.length) return 'По выбранным направлениям на этот период ничего нет.';
+    return 'На этот период событий не нашлось.';
+  }
+
+  document.getElementById('q').addEventListener('input', function () {
+    state.q = this.value; resetPaging(); render();
+  });
+  document.getElementById('free').addEventListener('click', function () {
+    state.free = !state.free; resetPaging(); render();
+  });
+  document.getElementById('fav').addEventListener('click', function () {
+    state.fav = !state.fav; resetPaging(); render();
+  });
+
   function boot(feed) {
     state.feed = feed;
-    var known = new Set(feed.categories);
-    state.cats = load().filter(function (c) { return known.has(c); });
+    var known = new Set(feed.events.map(function (e) { return e.id; }));
+    state.cats = state.cats.filter(function (c) { return feed.categories.indexOf(c) >= 0; });
+    state.favs = state.favs.filter(function (id) { return known.has(id); });   // вычистили устаревшие закладки
+    save(STORE, state.cats); save(STORE_FAVS, state.favs);
     document.getElementById('updated').textContent = 'обновлено ' + stamp(feed.generated_at);
     var ageH = (Date.now() - new Date(feed.generated_at).getTime()) / 3600000;
     if (ageH > 36) {
