@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:28:46+03:00",
+ "generated_at": "2026-12-15T11:05:13+03:00",
  "window": {
   "start": "2026-12-15",
   "end": "2026-12-28"
@@ -23,21 +23,6 @@
  ],
  "failed_sources": [],
  "events": [
-  {
-   "id": "234180ed84",
-   "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-12-15",
-   "end": null,
-   "time": "09:00",
-   "category": "Спорт",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
   {
    "id": "ece95421d0",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
@@ -99,19 +84,19 @@
    "source": "tverbesplatno"
   },
   {
-   "id": "bdc689776c",
-   "title": "«Фабричные». Иммерсивный променад по Морозовскому городку",
-   "date": "2026-12-06",
-   "end": "2026-12-27",
-   "time": "13:00",
-   "category": "Выставки и экскурсии",
-   "place": "Рельсы",
-   "price": "950 ₽",
+   "id": "aa55b5bb0d",
+   "title": "Настольный теннис (для всех желающих)",
+   "date": "2026-12-15",
+   "end": null,
+   "time": "11:00",
+   "category": "Спорт",
+   "place": "Спорткомплекс \"Юбилейный\"",
+   "price": "250 ₽",
    "description": null,
    "image": null,
-   "url": "https://therails.cc/",
+   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
    "also": [],
-   "source": "therails.cc"
+   "source": "tver.kassir.ru"
   },
   {
    "id": "f6408675e1",
@@ -437,21 +422,6 @@
    "url": "https://tverlife.ru/mesta/tver-zazhigaet-ot-ajvazovskogo-do-mastera-i-margarity-gid-po-glavnym-sobytijam-vyhodnyh/",
    "also": [],
    "source": "tverlife.ru"
-  },
-  {
-   "id": "4f4cad81e4",
-   "title": "Новогодняя программа в РМИ",
-   "date": "2026-12-06",
-   "end": "2027-01-14",
-   "time": null,
-   "category": "Прочее",
-   "place": "наб. реки Лазури, 9А",
-   "price": null,
-   "description": "Новогодняя программа РМИ с 6 декабря по 14 января: обновлённая экспозиция, концерты, спектакли, детские программы и новогодний кинопоказ. Программа будет дополняться.",
-   "image": "https://sun9-40.userapi.com/s/v1/ig2/hKtkKMt-6CLCElr1mFZrtajvS05qnubysMsjt1aSf_zo9_UegS3wGN5NiLz1481QBDXFluzEQn6ZEJFwJeMUPTzZ.jpg?quality=95&crop=0,0,1270,1270&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1270x1270&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119609",
-   "also": [],
-   "source": "afisha69"
   },
   {
    "id": "101c0960af",
@@ -1093,6 +1063,21 @@
    "source": "tverlib.ru"
   },
   {
+   "id": "d327caa3cc",
+   "title": "Кружок набросков",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "18:00",
+   "category": "Мастер-классы",
+   "place": "Рельсы",
+   "price": "350 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc"
+  },
+  {
    "id": "64129fa98e",
    "title": "Джаз без границ: Тай Стивенс и Трио Олега Бутмана",
    "date": "2026-12-17",
@@ -1384,23 +1369,6 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "03470a79e1",
-   "title": "Про_Морозов ТВ — сказка выходит в прямой эфир!",
-   "date": "2026-12-18",
-   "end": null,
-   "time": "18:00",
-   "category": "Детям",
-   "place": "Центр культуры и досуга",
-   "price": "бесплатно",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/shou/pro_morozov-tv--skazka-vyihodit-v-pryamoy-efir",
-   "also": [
-    "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/"
-   ],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "b4da3560d7",
    "title": "Роспись новогодних пряников",
    "date": "2026-12-18",
@@ -1605,6 +1573,21 @@
    "url": "https://vk.ru/wall-83486606_119710",
    "also": [],
    "source": "afisha69"
+  },
+  {
+   "id": "6b859259eb",
+   "title": "Фестиваль ПРО_МОРОЗОВ",
+   "date": "2026-12-18",
+   "end": null,
+   "time": null,
+   "category": "Фестивали и ярмарки",
+   "place": "Центр культуры и досуга Лихославля",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/",
+   "also": [],
+   "source": "tverlife.ru"
   },
   {
    "id": "7a30299436",
@@ -2337,6 +2320,21 @@
    "source": "afisha69"
   },
   {
+   "id": "f6ec5238bb",
+   "title": "«Фабричные». Иммерсивный променад по Морозовскому городку",
+   "date": "2026-12-20",
+   "end": "2026-12-27",
+   "time": "13:00",
+   "category": "Выставки и экскурсии",
+   "place": "Рельсы",
+   "price": "950 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc"
+  },
+  {
    "id": "fd92686401",
    "title": "Новогодняя ёлочка для детей 3–6 лет",
    "date": "2026-12-20",
@@ -2348,21 +2346,6 @@
    "description": "Камерная новогодняя ёлочка в «Пряничном домике» для детей 3–6 лет (могут приходить без родителей): интерактивное представление, дискотека с искусственным снегом и подарок каждому гостю.",
    "image": "https://sun9-63.userapi.com/s/v1/ig2/9uLJqU7cIWUC9jOxHdCqTSf76EYQjjFBG3lMq10J2Ty8xO4Jt-58_z1mz2hzH_Vlv_WjjIeoIVf4MWmR73YXiymHqldMyg.jpg?quality=95&crop=10,0,875,1168&as=32x43,48x64,72x96,108x144,160x214,240x320,360x481,480x641,540x721,640x854,720x961,875x1168&from=bu&cs=875x0",
    "url": "https://vk.ru/wall-83486606_119682",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "9c6a02302a",
-   "title": "Ребёнок в семье: любить или воспитывать?",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "13:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека им. А. С. Пушкина, ул. Советская, 64",
-   "price": "бесплатно",
-   "description": "Встреча с семейным психологом Владимиром Анисимовым о воспитании без крика и вседозволенности: как ставить границы и справляться с капризами. Вход свободный, вопросы можно задать заранее в комментариях.",
-   "image": "https://sun9-83.userapi.com/s/v1/ig2/rLwu2lS9715XPH2-y7ZJP2SZUEaXgKAAQq3M4n6WoRcdXez85177cwKcXh_sJUT4lXEERvHbX1g0mF5kUh3eaPlX.jpg?quality=95&crop=0,0,1358,1919&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x678,540x763,640x904,720x1017,1080x1526,1280x1809,1358x1919&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119612",
    "also": [],
    "source": "afisha69"
   },

@@ -48,22 +48,14 @@
   .stale { background: var(--card); border-left: 3px solid #e0a100; padding: 8px 12px; border-radius: 8px; font-size: 14px; margin: 6px 0 10px; }
 
   .tabs { display: flex; gap: 6px; overflow-x: auto; padding: 6px 0; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
-  .tabs::-webkit-scrollbar, .chips::-webkit-scrollbar, .days::-webkit-scrollbar { display: none; }
-  .tab, .chip {
+  .tabs::-webkit-scrollbar, .days::-webkit-scrollbar { display: none; }
+  .tab {
     flex: none; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line);
     background: transparent; color: var(--text); font: inherit; cursor: pointer; white-space: nowrap;
   }
   .tab[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
-  .chips { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0 10px; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
-  .chip { min-height: 38px; padding: 0 12px; font-size: 14px; background: var(--card); border-color: transparent; }
-  .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); font-weight: 600; }
-  .chip .n { opacity: .65; margin-left: 4px; font-variant-numeric: tabular-nums; }
-  .tab:focus-visible, .chip:focus-visible, .daybtn:focus-visible, .tool:focus-visible, .icon:focus-visible,
-  summary:focus-visible, a:focus-visible, .reset:focus-visible, #q:focus-visible, .more-btn:focus-visible {
-    outline: 2px solid var(--accent); outline-offset: 2px;
-  }
 
-  /* Полоса дат: как у Яндекс.Афиши — пресеты сверху, под ними всегда видимый ряд дней с месяцами */
+  /* Полоса дат: переключение на конкретный день одним тапом, месяцы подписаны */
   .days { display: flex; gap: 6px; align-items: center; overflow-x: auto; padding: 2px 0 10px; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
   .month { flex: none; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--hint); padding: 0 2px; }
   .daybtn {
@@ -91,51 +83,96 @@
   .tool[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
   .tool .n { opacity: .7; margin-left: 4px; font-variant-numeric: tabular-nums; }
 
+  /* Направления: переносятся на несколько строк — все теги всегда видны */
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 10px; }
+  .chip {
+    min-height: 34px; padding: 0 11px; border-radius: 999px; border: 0;
+    background: var(--card); color: var(--text); font: inherit; font-size: 13.5px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 5px;
+  }
+  .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); font-weight: 600; }
+  .chip .n { opacity: .65; font-variant-numeric: tabular-nums; font-size: 12.5px; }
+
   .summary { font-size: 14px; color: var(--hint); margin: 2px 0 6px; }
   .day { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--hint); margin: 18px 0 8px; }
 
-  /* Карточка: обложка + контент, как у Афиши/KudaGo */
-  .card { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 12px; margin-bottom: 10px;
-          background: var(--card); border-radius: 14px; }
-  .cover { position: relative; width: 92px; height: 69px; border-radius: 10px; overflow: hidden;
-           display: flex; align-items: center; justify-content: center; background: rgba(120, 130, 145, .12); }
-  .cover .ph { font-size: 26px; }
-  .cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  /* Карточка: иконка направления + выжимка, как на afisha.ru; тап открывает шторку */
+  .card {
+    display: grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 12px; margin-bottom: 10px;
+    background: var(--card); border-radius: 14px; cursor: pointer; position: relative; border: 1px solid transparent;
+  }
+  .card:hover { border-color: var(--line); }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .ic {
+    position: relative; width: 56px; height: 56px; border-radius: 14px; background: var(--pill);
+    display: flex; align-items: center; justify-content: center; overflow: hidden; flex: none;
+  }
+  .ic .ph { font-size: 27px; line-height: 1; }
+  .ic img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; display: block; }
+  .ic.big { width: 64px; height: 64px; border-radius: 16px; }
+  .ic.big .ph { font-size: 31px; }
   .body { min-width: 0; }
-  .title { font-weight: 600; font-size: 15.5px; color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
-  .title:hover { text-decoration: underline; }
-  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .prow { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; min-width: 0; }
   .pill { font-size: 12.5px; padding: 2px 9px; border-radius: 999px; background: var(--pill);
-          font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+          font-variant-numeric: tabular-nums; }
   .pill.time { font-weight: 600; }
   .pill.time.none { font-weight: 400; color: var(--hint); }
   .pill.free { background: var(--free-bg); color: var(--free); font-weight: 600; }
-  .meta { font-size: 13.5px; color: var(--hint); margin-top: 6px; overflow-wrap: anywhere; }
-  .descbox { margin-top: 4px; }
-  .desc {
-    font-size: 14px; color: var(--hint); overflow-wrap: anywhere;
-    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  .star {
+    flex: none; width: 32px; height: 32px; padding: 0; border-radius: 50%; border: 0;
+    background: transparent; color: var(--hint); font-size: 17px; line-height: 1; cursor: pointer;
   }
-  .desc.open { display: block; -webkit-line-clamp: none; }
-  .more {
-    margin-top: 2px; padding: 0; border: 0; background: none; color: var(--link);
-    font: inherit; font-size: 13px; cursor: pointer; text-align: left;
+  .star[aria-pressed="true"] { color: var(--star); }
+  .star:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .title { font-weight: 600; font-size: 15.5px; line-height: 1.3; overflow-wrap: anywhere; }
+  .excerpt { font-size: 14px; line-height: 1.35; margin-top: 4px; color: var(--text); opacity: .78;
+             display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .place { font-size: 13.5px; color: var(--hint); margin-top: 5px; overflow-wrap: anywhere; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .tg { font-size: 12.5px; padding: 2.5px 10px; border-radius: 999px; background: var(--pill); overflow-wrap: anywhere; }
+  .tg a { color: var(--link); text-decoration: none; margin-left: 4px; }
+
+  /* Шторка: полная карточка события без перехода на внешние сайты */
+  .sheet { position: fixed; inset: 0; z-index: 20; display: flex; align-items: flex-end; justify-content: center; }
+  .sheet[hidden] { display: none; }
+  .sheet-bd { position: absolute; inset: 0; background: rgba(10, 14, 20, .5); border: 0; padding: 0; }
+  .sheet-panel {
+    position: relative; width: 100%; max-width: 640px; max-height: 88vh; overflow-y: auto;
+    background: var(--bg); border-radius: 20px 20px 0 0; padding: 10px 16px calc(20px + env(safe-area-inset-bottom));
+    box-shadow: 0 -8px 40px rgba(0, 0, 0, .25);
   }
-  .foot { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
-  .tag { font-size: 12px; color: var(--hint); flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
-  .tag a { color: var(--link); margin-left: 6px; }
-  .actions { display: flex; gap: 6px; flex: none; }
-  .icon {
-    width: 34px; height: 34px; padding: 0; border-radius: 50%; border: 1px solid var(--line);
-    background: transparent; color: var(--hint); font-size: 15px; line-height: 1; cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
+  @media (prefers-reduced-motion: no-preference) {
+    .sheet-panel { animation: up .22s ease-out; }
+    @keyframes up { from { transform: translateY(24px); opacity: .6; } }
   }
-  .icon[aria-pressed="true"] { color: var(--star); border-color: rgba(224, 161, 0, .5); }
-  .cta {
-    display: inline-flex; align-items: center; min-height: 34px; padding: 0 11px; border-radius: 999px;
-    border: 1px solid var(--line); color: var(--text); font-size: 13px; text-decoration: none; white-space: nowrap;
+  .grab { width: 40px; height: 4px; border-radius: 2px; background: var(--line); margin: 2px auto 10px; }
+  .sheet-x {
+    position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 15px; cursor: pointer;
   }
-  .cta:hover { background: var(--pill); }
+  .sheet-x:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .sheet-head { display: flex; gap: 12px; align-items: flex-start; padding-right: 40px; }
+  .sheet-title { font-size: 19px; line-height: 1.25; margin: 0; overflow-wrap: anywhere; }
+  .sheet-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .sheet-place { font-size: 15px; margin-top: 10px; overflow-wrap: anywhere; }
+  .sheet-photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; margin-top: 12px; display: block; }
+  .sheet-desc { font-size: 15px; line-height: 1.5; margin-top: 12px; white-space: pre-line; overflow-wrap: anywhere; }
+  .sheet-also { font-size: 14px; color: var(--hint); margin-top: 10px; }
+  .sheet-also a { color: var(--link); margin-right: 8px; }
+  .sheet-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .act {
+    flex: 1 1 38%; min-height: 44px; border-radius: 999px; border: 1px solid var(--line);
+    background: transparent; color: var(--text); font: inherit; font-size: 14.5px; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none;
+    white-space: nowrap;
+  }
+  .act.primary { flex-basis: 100%; }
+  .act:hover { background: var(--pill); }
+  .act[aria-pressed="true"] { color: var(--star); border-color: rgba(224, 161, 0, .5); }
+  .act.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
+  .act.primary:hover { filter: brightness(1.06); }
+  .act:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   details { margin-top: 22px; background: var(--card); border-radius: 12px; padding: 4px 14px; }
   summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
@@ -154,13 +191,14 @@
   .toast {
     position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(8px);
     background: var(--text); color: var(--bg); padding: 8px 16px; border-radius: 999px;
-    font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 10;
+    font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 30;
   }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
   @media (max-width: 360px) {
-    .card { grid-template-columns: 76px 1fr; }
-    .cover { width: 76px; height: 57px; }
+    .card { grid-template-columns: 48px 1fr; }
+    .ic { width: 48px; height: 48px; }
+    .ic .ph { font-size: 23px; }
   }
 </style>
 </head>
@@ -189,6 +227,16 @@
   <details id="running" hidden><summary id="running-title"></summary><div id="running-list"></div></details>
   <footer id="footer"></footer>
 </div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="sheet-bd" id="sheet-bd" aria-label="Закрыть"></button>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title" id="sheet-panel">
+    <div class="grab"></div>
+    <button class="sheet-x" id="sheet-x" type="button" aria-label="Закрыть">✕</button>
+    <div id="sheet-content"></div>
+    <div class="sheet-acts" id="sheet-acts"></div>
+  </div>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="logic.js"></script>
@@ -202,19 +250,27 @@
                 'Выставки и экскурсии': '🖼', 'Кино': '🎬', 'Детям': '🧸', 'Бизнес и нетворкинг': '💼',
                 'Фестивали и ярмарки': '🎪', 'Спорт': '🏀', 'Танцы': '💃', 'Наука и IT': '🧪', 'Еда': '🍽',
                 'Город и история': '🏛', 'Прочее': '📌' };
+  /* Короткие названия для чипов — чтобы все теги помещались без обрезки */
+  var SHORT = { 'Лекции и встречи': 'Лекции', 'Концерты и музыка': 'Концерты', 'Выставки и экскурсии': 'Выставки',
+                'Бизнес и нетворкинг': 'Бизнес', 'Фестивали и ярмарки': 'Фестивали', 'Город и история': 'Город',
+                'Мастер-классы': 'Мастер-классы', 'Наука и IT': 'Наука и IT' };
+  /* Иконки направлений: PNG из app/icons/ (прозрачный фон); нет файла — остаётся эмодзи */
+  var ICONS = { 'Театр': 'icons/teatr.png', 'Лекции и встречи': 'icons/lekcii.png',
+                'Концерты и музыка': 'icons/koncerty.png', 'Мастер-классы': 'icons/master.png',
+                'Выставки и экскурсии': 'icons/vystavki.png', 'Кино': 'icons/kino.png',
+                'Детям': 'icons/detyam.png', 'Бизнес и нетворкинг': 'icons/biznes.png',
+                'Фестивали и ярмарки': 'icons/festival.png', 'Спорт': 'icons/sport.png',
+                'Танцы': 'icons/tancy.png', 'Наука и IT': 'icons/nauka.png', 'Еда': 'icons/eda.png',
+                'Город и история': 'icons/gorod.png', 'Прочее': 'icons/prochee.png' };
   var MONTH_SHORT = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
   var STORE = 'ta.cats';
   var STORE_FAVS = 'ta.favs';
-  var PAGE = 40;                    // сколько карточек показываем за раз
-  var PLACEHOLDER = { 'Театр': '🎭', 'Лекции и встречи': '🎓', 'Концерты и музыка': '🎵', 'Мастер-классы': '🎨',
-                      'Выставки и экскурсии': '🖼', 'Кино': '🎬', 'Детям': '🧸', 'Бизнес и нетворкинг': '💼',
-                      'Фестивали и ярмарки': '🎪', 'Спорт': '🏀', 'Танцы': '💃', 'Наука и IT': '🧪', 'Еда': '🍽',
-                      'Город и история': '🏛', 'Прочее': '📌' };
+  var PAGE = 40;
 
   var today0 = TA.moscowToday();
   var state = { range: TA.parseParams(location.search), day: TA.parseDay(location.search, today0) || today0,
                 cats: [], q: '', free: false, fav: false, favs: [], feed: null, today: today0,
-                limit: PAGE };
+                limit: PAGE, sheetId: null };
 
   function load(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch (e) { return fallback; } }
   function save(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
@@ -249,7 +305,6 @@
     toastTimer = setTimeout(function () { t.classList.remove('show'); }, 1800);
   }
 
-  /** Опции фильтров для TA.select: поиск, «бесплатные», избранное. */
   function opts() { return { free: state.free, q: state.q, fav: state.fav, favs: state.favs }; }
   function resetPaging() { state.limit = PAGE; }
 
@@ -262,6 +317,129 @@
     }
   }
 
+  /** Плитка с иконкой направления: PNG из icons/, иначе эмодзи-заглушка. */
+  function iconTile(cat, big) {
+    var tile = el('div', { class: 'ic' + (big ? ' big' : '') }, [el('span', { class: 'ph', text: EMOJI[cat] || '📌' })]);
+    var src = ICONS[cat];
+    if (src) {
+      var img = el('img', { src: src, alt: '', loading: 'lazy', decoding: 'async' });
+      img.addEventListener('error', function () { img.remove(); });   // файла ещё нет — остаётся эмодзи
+      tile.appendChild(img);
+    }
+    return tile;
+  }
+
+  function pillsFor(e) {
+    var pills = el('div', { class: 'pills' }, [
+      el('span', { class: 'pill time' + (e.time ? '' : ' none'), text: TA.timeLabel(e) })
+    ]);
+    var price = TA.priceLabel(e);
+    if (price) pills.appendChild(el('span', { class: 'pill' + (TA.isFree(e) ? ' free' : ''), text: price }));
+    if (e.end) pills.appendChild(el('span', { class: 'pill', text: 'до ' + e.end.slice(8, 10) + '.' + e.end.slice(5, 7) }));
+    return pills;
+  }
+
+  function starBtn(e, cls, label) {
+    var faved = state.favs.indexOf(e.id) >= 0;
+    var txt = label ? (faved ? '★ В избранном' : '☆ В избранное') : (faved ? '★' : '☆');
+    return el('button', { class: cls, type: 'button', text: txt,
+      'aria-pressed': String(faved), 'aria-label': faved ? 'Убрать из избранного' : 'В избранное',
+      onclick: function (ev) {
+        ev.stopPropagation();
+        state.favs = TA.toggleFav(state.favs, e.id);
+        save(STORE_FAVS, state.favs);
+        render();
+        if (state.sheetId === e.id) openSheet(e);   // обновили звезду и в шторке
+      } });
+  }
+
+  /** Карточка-плитка: иконка, время/цена, название, выжимка, площадка, теги. Тап — шторка. */
+  function card(e) {
+    var body = el('div', { class: 'body' }, [
+      el('div', { class: 'prow' }, [pillsFor(e), starBtn(e, 'star')]),
+      el('div', { class: 'title', text: e.title })
+    ]);
+    var ex = TA.excerpt(e.description);
+    if (ex) body.appendChild(el('div', { class: 'excerpt', text: ex }));
+    if (e.place) body.appendChild(el('div', { class: 'place', text: e.place }));
+
+    var tags = el('div', { class: 'tags' }, [
+      el('span', { class: 'tg', text: (EMOJI[e.category] || '') + ' ' + e.category })
+    ]);
+    (e.also || []).forEach(function (u, i) {
+      var t = el('span', { class: 'tg' }, [document.createTextNode('ссылка '), link(u, String(i + 1))]);
+      tags.appendChild(t);
+    });
+    body.appendChild(tags);
+
+    var c = el('div', { class: 'card', role: 'button', tabindex: '0',
+      'aria-label': e.title + '. Подробности' }, [iconTile(e.category), body]);
+    c.addEventListener('click', function () { openSheet(e); });
+    c.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openSheet(e); }
+    });
+    return c;
+  }
+
+  /* ---------- Шторка с полной информацией ---------- */
+  var lastFocus = null;
+
+  function openSheet(e) {
+    state.sheetId = e.id;
+    lastFocus = document.activeElement;
+    var c = document.getElementById('sheet-content');
+    c.textContent = '';
+
+    var head = el('div', { class: 'sheet-head' }, [iconTile(e.category, true)]);
+    head.appendChild(el('div', {}, [
+      el('h2', { class: 'sheet-title', id: 'sheet-title', text: e.title }),
+      (function () { var m = el('div', { class: 'sheet-meta' }, [pillsFor(e)]);
+        m.appendChild(el('span', { class: 'pill', text: TA.dayLabel(e.date, state.today) }));
+        return m; })()
+    ]));
+    c.appendChild(head);
+
+    if (e.place) c.appendChild(el('div', { class: 'sheet-place', text: '📍 ' + e.place }));
+    c.appendChild(el('div', { class: 'tags' }, [
+      el('span', { class: 'tg', text: (EMOJI[e.category] || '') + ' ' + e.category })
+    ]));
+    if (e.image) {
+      var ph = el('img', { class: 'sheet-photo', src: e.image, alt: '', loading: 'lazy', decoding: 'async' });
+      ph.addEventListener('error', function () { ph.remove(); });
+      c.appendChild(ph);
+    }
+    if (e.description) c.appendChild(el('div', { class: 'sheet-desc', text: e.description }));
+    if (e.also && e.also.length) {
+      var also = el('div', { class: 'sheet-also', text: 'Ещё по теме: ' });
+      e.also.forEach(function (u, i) { also.appendChild(link(u, 'ссылка ' + (i + 1))); });
+      c.appendChild(also);
+    }
+
+    var acts = document.getElementById('sheet-acts');
+    acts.textContent = '';
+    acts.appendChild(starBtn(e, 'act', true));
+    acts.appendChild(el('button', { class: 'act', type: 'button', text: '✈ Поделиться',
+      onclick: function () { share(e); } }));
+    acts.appendChild(link(e.url, 'Открыть источник ↗', 'act primary'));
+
+    document.getElementById('sheet').hidden = false;
+    document.body.style.overflow = 'hidden';
+    document.getElementById('sheet-x').focus();
+  }
+
+  function closeSheet() {
+    document.getElementById('sheet').hidden = true;
+    document.body.style.overflow = '';
+    state.sheetId = null;
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+  }
+  document.getElementById('sheet-x').addEventListener('click', closeSheet);
+  document.getElementById('sheet-bd').addEventListener('click', closeSheet);
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !document.getElementById('sheet').hidden) closeSheet();
+  });
+
+  /* ---------- Рендер ---------- */
   function renderTabs() {
     var nav = document.getElementById('tabs'); nav.textContent = '';
     TABS.forEach(function (t) {
@@ -274,7 +452,6 @@
     });
   }
 
-  /** Полоса дат всегда видна: переключение на конкретный день одним тапом, месяцы подписаны. */
   function renderDays() {
     var box = document.getElementById('days'); box.textContent = '';
     var range = TA.rangeFor(state.range, state.today, state.day);
@@ -311,58 +488,8 @@
       if (!n && state.cats.indexOf(c) < 0) return;   // пустые направления не показываем, выбранные оставляем
       box.appendChild(el('button', { class: 'chip', type: 'button', 'aria-pressed': String(state.cats.indexOf(c) >= 0),
         onclick: function () { state.cats = TA.toggleCategory(state.cats, c); save(STORE, state.cats); resetPaging(); render(); } },
-        [document.createTextNode((EMOJI[c] || '•') + ' ' + c), el('span', { class: 'n', text: String(n) })]));
+        [document.createTextNode((EMOJI[c] || '•') + ' ' + (SHORT[c] || c)), el('span', { class: 'n', text: String(n) })]));
     });
-  }
-
-  function card(e) {
-    var cover = el('div', { class: 'cover' }, [el('span', { class: 'ph', text: PLACEHOLDER[e.category] || '📌' })]);
-    if (e.image) {
-      var img = el('img', { src: e.image, alt: '', loading: 'lazy', decoding: 'async' });
-      img.addEventListener('error', function () { img.remove(); });   // нет картинки — остаётся эмодзи-заглушка
-      cover.appendChild(img);
-    }
-
-    var body = el('div', { class: 'body' }, [link(e.url, e.title, 'title')]);
-    var pills = el('div', { class: 'pills' }, [
-      el('span', { class: 'pill time' + (e.time ? '' : ' none'), text: TA.timeLabel(e) })
-    ]);
-    var price = TA.priceLabel(e);
-    if (price) pills.appendChild(el('span', { class: 'pill' + (TA.isFree(e) ? ' free' : ''), text: price }));
-    body.appendChild(pills);
-    if (e.place) body.appendChild(el('div', { class: 'meta', text: e.place }));
-
-    if (e.description) {
-      var desc = el('div', { class: 'desc', text: e.description });
-      var box = el('div', { class: 'descbox' }, [desc]);
-      if (e.description.length > 70) {
-        var btn = el('button', { class: 'more', type: 'button', text: 'Ещё' });
-        btn.addEventListener('click', function () {
-          var open = desc.classList.toggle('open');
-          btn.textContent = open ? 'Свернуть' : 'Ещё';
-        });
-        box.appendChild(btn);
-      }
-      body.appendChild(box);
-    }
-
-    var tag = el('div', { class: 'tag' }, [document.createTextNode((EMOJI[e.category] || '') + ' ' + e.category)]);
-    (e.also || []).forEach(function (u, i) { tag.appendChild(document.createTextNode(' · ещё: ')); tag.appendChild(link(u, String(i + 1))); });
-
-    var faved = state.favs.indexOf(e.id) >= 0;
-    var star = el('button', { class: 'icon', type: 'button', text: faved ? '★' : '☆',
-      'aria-pressed': String(faved), 'aria-label': faved ? 'Убрать из избранного' : 'В избранное',
-      onclick: function () {
-        state.favs = TA.toggleFav(state.favs, e.id);
-        save(STORE_FAVS, state.favs);
-        render();
-      } });
-    var plane = el('button', { class: 'icon', type: 'button', text: '✈', 'aria-label': 'Поделиться',
-      onclick: function () { share(e); } });
-    var actions = el('div', { class: 'actions' }, [star, plane, link(e.url, 'Открыть ↗', 'cta')]);
-    body.appendChild(el('div', { class: 'foot' }, [tag, actions]));
-
-    return el('div', { class: 'card' }, [cover, body]);
   }
 
   function renderToolbar() {
@@ -431,6 +558,12 @@
         var place = e.place ? ' · ' + e.place.split(',')[0] : '';
         rl.appendChild(el('div', { class: 'run' }, [link(e.url, e.title), el('span', { class: 'until', text: ' · до ' + e.end.slice(8, 10) + '.' + e.end.slice(5, 7) + place })]));
       });
+    }
+
+    // шторка: если событие ещё в выдаче — обновляем содержимое, иначе закрываем
+    if (state.sheetId) {
+      var open = state.feed.events.filter(function (x) { return x.id === state.sheetId; })[0];
+      if (open) openSheet(open); else closeSheet();
     }
   }
 

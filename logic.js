@@ -55,6 +55,20 @@
   /** Подпись цены для карточки: бесплатные подсвечиваем словом. */
   function priceLabel(ev) { return isFree(ev) ? 'бесплатно' : (ev.price || ''); }
 
+  /** Краткая выжимка для карточки: первое предложение (или обрыв по слову) до max символов.
+   *  Из названия не всегда понятно, что за мероприятие — в описании нужна суть. */
+  function excerpt(text, max) {
+    if (!text) return '';
+    max = max || 140;
+    var t = String(text).replace(/\s+/g, ' ').trim();
+    if (t.length <= max) return t;
+    var head = t.slice(0, max + 1);
+    var m = head.match(/^(.*[.!?…])\s/);          // предложения, целиком уместившиеся в зону
+    if (m && m[1].length >= 40) return m[1];
+    var sp = head.lastIndexOf(' ');
+    return head.slice(0, sp > 40 ? sp : max).replace(/[,.:;–-]+$/, '') + '…';
+  }
+
   /** Добавить/убрать событие в избранном (id события, хранится в localStorage). */
   function toggleFav(list, id) {
     return list.indexOf(id) >= 0 ? list.filter(function (x) { return x !== id; }) : list.concat([id]);
@@ -145,5 +159,6 @@
   return { RANGES: RANGES, moscowToday: moscowToday, addDays: addDays, rangeFor: rangeFor, select: select,
            groupByDate: groupByDate, dayLabel: dayLabel, parseParams: parseParams, toggleCategory: toggleCategory,
            timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay,
-           isFree: isFree, matchQuery: matchQuery, priceLabel: priceLabel, toggleFav: toggleFav };
+           isFree: isFree, matchQuery: matchQuery, priceLabel: priceLabel, toggleFav: toggleFav,
+           excerpt: excerpt };
 });
