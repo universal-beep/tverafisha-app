@@ -324,8 +324,11 @@
     var src = ICONS[cat];
     if (src) {
       var img = el('img', { src: src, alt: '', loading: 'lazy', decoding: 'async' });
+      var dropPh = function () { var ph = tile.querySelector('.ph'); if (ph) ph.remove(); };
+      img.addEventListener('load', dropPh);                           // PNG есть — эмодзи больше не нужен
       img.addEventListener('error', function () { img.remove(); });   // файла ещё нет — остаётся эмодзи
       tile.appendChild(img);
+      if (img.complete && img.naturalWidth) dropPh();                // отдан из кэша, load уже был
     }
     return tile;
   }
