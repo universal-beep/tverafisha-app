@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:13:22+03:00",
+ "generated_at": "2026-12-15T13:37:30+03:00",
  "window": {
   "start": "2026-12-15",
   "end": "2026-12-28"
@@ -84,11 +84,11 @@
    "source": "tverbesplatno"
   },
   {
-   "id": "2207171073",
+   "id": "ae90afea56",
    "title": "Настольный теннис (для всех желающих)",
    "date": "2026-12-15",
    "end": null,
-   "time": "13:00",
+   "time": "14:00",
    "category": "Спорт",
    "place": "Спорткомплекс \"Юбилейный\"",
    "price": "250 ₽",
@@ -1003,21 +1003,6 @@
    "source": "tverlib.ru"
   },
   {
-   "id": "137d167309",
-   "title": "Мастер-класс Козочка из фоамирана",
-   "date": "2026-12-17",
-   "end": null,
-   "time": "16:30",
-   "category": "Мастер-классы",
-   "place": "ул. Хромова, 27",
-   "price": "850 ₽",
-   "description": null,
-   "image": "https://sun9-82.userapi.com/s/v1/ig2/duqax4TqU9OdcQwFO_bjn_uHzRoOys34mso8QvWUA2pIJuFi-qkUq4MbR_8paAYWNOsBLTJrJl3DW_6xvzNbsDCS.jpg?quality=95&crop=0,0,1240,1747&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1014,1080x1522,1240x1747&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119614",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
    "id": "d97bd90e48",
    "title": "Рисовальные классы",
    "date": "2026-12-17",
@@ -1322,21 +1307,6 @@
     "https://vk.ru/wall-83486606_119653"
    ],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "1a2c89ac36",
-   "title": "Мастер-класс Козочка из фоамирана",
-   "date": "2026-12-18",
-   "end": null,
-   "time": "17:20",
-   "category": "Мастер-классы",
-   "place": "ул. Планерная, 4",
-   "price": "850 ₽",
-   "description": "Дети от 7 лет вырежут, склеят и украсят козочку из фоамирана — ёлочную игрушку или подарок. Все материалы включены в стоимость.",
-   "image": "https://sun9-82.userapi.com/s/v1/ig2/duqax4TqU9OdcQwFO_bjn_uHzRoOys34mso8QvWUA2pIJuFi-qkUq4MbR_8paAYWNOsBLTJrJl3DW_6xvzNbsDCS.jpg?quality=95&crop=0,0,1240,1747&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1014,1080x1522,1240x1747&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119614",
-   "also": [],
-   "source": "afisha69"
   },
   {
    "id": "e36a63edf6",
@@ -3626,6 +3596,21 @@
    "source": "openmictver"
   },
   {
+   "id": "69c1f2cdc6",
+   "title": "Музыкальное конфетти",
+   "date": "2026-12-26",
+   "end": null,
+   "time": "13:00",
+   "category": "Концерты и музыка",
+   "place": "Библиотека Горького, Актовый зал",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlib.ru/ru/event/2026/20261226-1/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "75f91d433c",
    "title": "Карамельная Ёлка",
    "date": "2026-12-26",
@@ -4196,6 +4181,21 @@
    "description": null,
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-06/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "ee7c2ea8d0",
+   "title": "«Цветение. Краски ушедшего лета»",
+   "date": "2026-12-27",
+   "end": null,
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Библиотека Горького",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlib.ru/ru/event/vistavki/202612-13/",
    "also": [],
    "source": "tverlib.ru"
   },

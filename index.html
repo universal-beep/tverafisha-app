@@ -201,6 +201,10 @@
     .ic { width: 48px; height: 48px; }
     .ic .ph { font-size: 23px; }
   }
+  @media (max-width: 420px) {
+    .toolbar { flex-wrap: wrap; }
+    #q { flex: 1 1 100%; }   /* поиск отдельной строкой — не схлопывается до 1-2 знаков */
+  }
 </style>
 </head>
 <body>
@@ -346,7 +350,7 @@
   function starBtn(e, cls, label) {
     var faved = state.favs.indexOf(e.id) >= 0;
     var txt = label ? (faved ? '★ В избранном' : '☆ В избранное') : (faved ? '★' : '☆');
-    return el('button', { class: cls, type: 'button', text: txt,
+    return el('button', { class: cls, type: 'button', text: txt, 'data-fk': 'star:' + e.id,
       'aria-pressed': String(faved), 'aria-label': faved ? 'Убрать из избранного' : 'В избранное',
       onclick: function (ev) {
         ev.stopPropagation();
@@ -376,10 +380,11 @@
     });
     body.appendChild(tags);
 
-    var c = el('div', { class: 'card', role: 'button', tabindex: '0',
+    var c = el('div', { class: 'card', role: 'button', tabindex: '0', 'data-fk': 'card:' + e.id,
       'aria-label': e.title + '. Подробности' }, [iconTile(e.category), body]);
     c.addEventListener('click', function () { openSheet(e); });
     c.addEventListener('keydown', function (ev) {
+      if (ev.target !== ev.currentTarget) return;   // вложенные кнопки/ссылки обрабатывают ввод сами
       if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openSheet(e); }
     });
     return c;
@@ -447,7 +452,8 @@
   function renderTabs() {
     var nav = document.getElementById('tabs'); nav.textContent = '';
     TABS.forEach(function (t) {
-      nav.appendChild(el('button', { class: 'tab', type: 'button', 'aria-pressed': String(state.range === t[0]), text: t[1],
+      nav.appendChild(el('button', { class: 'tab', type: 'button', 'data-fk': 'tab:' + t[0],
+        'aria-pressed': String(state.range === t[0]), text: t[1],
         onclick: function () {
           state.range = t[0]; resetPaging();
           try { history.replaceState(null, '', '?d=' + t[0]); } catch (e) {}
@@ -471,6 +477,7 @@
       var pressed = state.range === 'day' && iso === state.day;
       var inRange = iso >= range[0] && iso <= range[1];
       box.appendChild(el('button', { class: 'daybtn' + (inRange && !pressed ? ' in' : ''), type: 'button',
+        'data-fk': 'day:' + iso,
         'aria-pressed': String(pressed),
         'aria-label': TA.dayLabel(iso, state.today) + (n ? ', событий: ' + n : ', событий нет'),
         onclick: function () {
@@ -485,12 +492,14 @@
 
   function renderChips(counts) {
     var box = document.getElementById('chips'); box.textContent = '';
-    box.appendChild(el('button', { class: 'chip', type: 'button', 'aria-pressed': String(state.cats.length === 0), text: 'Все',
+    box.appendChild(el('button', { class: 'chip', type: 'button', 'data-fk': 'chip:all',
+      'aria-pressed': String(state.cats.length === 0), text: 'Все',
       onclick: function () { state.cats = TA.toggleCategory(state.cats, null); save(STORE, state.cats); resetPaging(); render(); } }));
     state.feed.categories.forEach(function (c) {
       var n = counts[c] || 0;
       if (!n && state.cats.indexOf(c) < 0) return;   // пустые направления не показываем, выбранные оставляем
-      box.appendChild(el('button', { class: 'chip', type: 'button', 'aria-pressed': String(state.cats.indexOf(c) >= 0),
+      box.appendChild(el('button', { class: 'chip', type: 'button', 'data-fk': 'chip:' + c,
+        'aria-pressed': String(state.cats.indexOf(c) >= 0),
         onclick: function () { state.cats = TA.toggleCategory(state.cats, c); save(STORE, state.cats); resetPaging(); render(); } },
         [document.createTextNode((EMOJI[c] || '•') + ' ' + (SHORT[c] || c)), el('span', { class: 'n', text: String(n) })]));
     });
@@ -510,6 +519,8 @@
   }
 
   function render() {
+    var ae = document.activeElement;
+    var fk = ae && ae.getAttribute ? ae.getAttribute('data-fk') : null;   // куда вернуть фокус после пересборки
     var range = TA.rangeFor(state.range, state.today, state.day);
     var r = TA.select(state.feed.events, range, state.cats, opts());
     renderTabs(); renderDays(); renderToolbar(); renderChips(r.counts);
@@ -523,7 +534,7 @@
     });
     if (r.regular.length > shown.length) {
       var rest = r.regular.length - shown.length;
-      list.appendChild(el('button', { class: 'more-btn', type: 'button',
+      list.appendChild(el('button', { class: 'more-btn', type: 'button', 'data-fk': 'more',
         text: 'Показать ещё ' + Math.min(rest, PAGE) + ' (осталось ' + rest + ')',
         onclick: function () { state.limit += PAGE; render(); } }));
     }
@@ -568,6 +579,12 @@
     if (state.sheetId) {
       var open = state.feed.events.filter(function (x) { return x.id === state.sheetId; })[0];
       if (open) openSheet(open); else closeSheet();
+    }
+
+    // фокус: контролы пересоздались — возвращаем на элемент с тем же ключом (вне шторки)
+    if (fk && document.getElementById('sheet').hidden) {
+      var again = document.querySelector('[data-fk="' + fk.replace(/["\\]/g, '') + '"]');
+      if (again) again.focus();
     }
   }
 
