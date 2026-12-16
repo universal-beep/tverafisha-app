@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:33:04+03:00",
+ "generated_at": "2026-12-16T20:30:10+03:00",
  "window": {
   "start": "2026-12-16",
   "end": "2026-12-29"
@@ -23,81 +23,6 @@
  ],
  "failed_sources": [],
  "events": [
-  {
-   "id": "64d5aecb4d",
-   "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "09:00",
-   "category": "Спорт",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "5bd7373514",
-   "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "09:00",
-   "category": "Выставки и экскурсии",
-   "place": "Мемориальный комплекс \"Медное\"",
-   "price": "550 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "50b23ffdf4",
-   "title": "Во имя тебя, Родина! Выставка",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "10:00",
-   "category": "Выставки и экскурсии",
-   "place": "Тверской областной дом народного творчества",
-   "price": "бесплатно",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/muzey/vo-imya-tebya-rodina-vyistavka",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "81e02a6c1a",
-   "title": "Искусство современной вышивки. Всероссийская выставка",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "10:00",
-   "category": "Выставки и экскурсии",
-   "place": "Тверской областной дом народного творчества",
-   "price": "бесплатно",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "d4c9e7b608",
-   "title": "Физика, которая удивляет",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "10:00",
-   "category": "Детям",
-   "place": "Эксперимент Лэнд",
-   "price": "500 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
   {
    "id": "ccd9d0a09a",
    "title": "Здравствуйте, мои дорогие…",
@@ -341,36 +266,6 @@
    "source": "spravkatver"
   },
   {
-   "id": "dd776c3301",
-   "title": "Кельтская арфа при свечах",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "19:00",
-   "category": "Лекции и встречи",
-   "place": "Тверь",
-   "price": "1700 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://lectory2.ru/",
-   "also": [],
-   "source": "lectory2.ru"
-  },
-  {
-   "id": "c9da9f406d",
-   "title": "Моя жена лгунья. Наше время",
-   "date": "2026-12-16",
-   "end": null,
-   "time": "19:00",
-   "category": "Театр",
-   "place": "ДК Металлист",
-   "price": "1200 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/teatr/moya-jena-lgunya-nashe-vremya-1",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
    "id": "db4309ff86",
    "title": "Просмотр и обсуждение фильма Доктор Вера",
    "date": "2026-12-16",
@@ -579,21 +474,6 @@
     "https://tverlife.ru/mesta/v-tveri-otkryvajut-vystavku-zabytogo-genija-pejzazha/"
    ],
    "source": "tvergallery"
-  },
-  {
-   "id": "4e1b78933a",
-   "title": "Гала‑концерт XIX областного детско‑юношеского фестиваля патриотической песни «Отечество‑2026»",
-   "date": "2026-12-16",
-   "end": null,
-   "time": null,
-   "category": "Детям",
-   "place": "ДК «Пролетарка»",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://dkproletarka.ru/afisha/gala-kontsert-xix-oblastnogo-detsko-yunosheskogo-festivalya-patrioticheskoy-pesni-otechestvo-2026/",
-   "also": [],
-   "source": "dkproletarka.ru"
   },
   {
    "id": "e403ec768e",
@@ -808,6 +688,81 @@
    "source": "club223061401"
   },
   {
+   "id": "4db319a9fe",
+   "title": "Настольный теннис (для всех желающих)",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "09:00",
+   "category": "Спорт",
+   "place": "Спорткомплекс \"Юбилейный\"",
+   "price": "250 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "2022e8d17c",
+   "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "09:00",
+   "category": "Выставки и экскурсии",
+   "place": "Мемориальный комплекс \"Медное\"",
+   "price": "550 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "64189c68f4",
+   "title": "Во имя тебя, Родина! Выставка",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "10:00",
+   "category": "Выставки и экскурсии",
+   "place": "Тверской областной дом народного творчества",
+   "price": "бесплатно",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/muzey/vo-imya-tebya-rodina-vyistavka",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "15262d9dbb",
+   "title": "Искусство современной вышивки. Всероссийская выставка",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "10:00",
+   "category": "Выставки и экскурсии",
+   "place": "Тверской областной дом народного творчества",
+   "price": "бесплатно",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "b9c3e8b7b0",
+   "title": "Физика, которая удивляет",
+   "date": "2026-12-17",
+   "end": null,
+   "time": "10:00",
+   "category": "Детям",
+   "place": "Эксперимент Лэнд",
+   "price": "500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
    "id": "ea3f5d1a6c",
    "title": "Продолжаем традиции. Арт-мастерская",
    "date": "2026-12-17",
@@ -1008,21 +963,6 @@
    "source": "dkproletarka.ru"
   },
   {
-   "id": "890abb0b33",
-   "title": "Оригинальный конверт для письма Деда Мороза",
-   "date": "2026-12-18",
-   "end": null,
-   "time": "10:00",
-   "category": "Мастер-классы",
-   "place": "ДЦ Истоки, Петербургское шоссе, 95, стр. 1",
-   "price": null,
-   "description": "Дети от 6 лет сделают конверт для письма Деду Морозу. Занятие пройдёт в ДЦ «Истоки».",
-   "image": "https://sun9-38.userapi.com/s/v1/ig2/l0zO4OMugVT-y9n_bo2se4uNlLx0v0mjFqm5HLnMLP6KgDZgI5yHJMD7frXuVC-3FlwvzKEfLQl6yIR0KgNcC9mHer8iZQ.jpg?quality=95&crop=0,0,640,904&as=32x45,48x68,72x102,108x153,160x226,240x339,360x508,480x678,540x763,640x904&from=bu&cs=640x0",
-   "url": "https://vk.ru/wall-83486606_119644",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
    "id": "0c5aba6c53",
    "title": "Алиса в стране чудес",
    "date": "2026-12-18",
@@ -1080,12 +1020,10 @@
    "category": "Детям",
    "place": "Котокафе \"Мур-мяу\"",
    "price": "400 ₽",
-   "description": "Участники сделают новогоднюю открытку в котокафе «Мур-мяу». Стоимость — 400 ₽.",
-   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
+   "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/sozdanie-novogodney-otkryitki_2026-12-18",
-   "also": [
-    "https://vk.ru/wall-83486606_119653"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1116,12 +1054,10 @@
    "category": "Детям",
    "place": "Котокафе \"Мур-мяу\"",
    "price": "600 ₽",
-   "description": "Мастер-класс по созданию котошара для ёлки в котокафе «Мур-мяу». Стоимость — 600 ₽.",
-   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
+   "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/kotoshar-na-yolku_2026-12-18",
-   "also": [
-    "https://vk.ru/wall-83486606_119653"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1133,12 +1069,10 @@
    "category": "Детям",
    "place": "Котокафе \"Мур-мяу\"",
    "price": "600 ₽",
-   "description": "Роспись глиняных кулонов в котокафе «Мур-мяу». Стоимость — 600 ₽ за один кулон.",
-   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
+   "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/rospis-glinyanyih-kulonov_2026-12-18",
-   "also": [
-    "https://vk.ru/wall-83486606_119653"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1150,12 +1084,10 @@
    "category": "Детям",
    "place": "Котокафе \"Мур-мяу\"",
    "price": "650 ₽",
-   "description": "Роспись магнитных мини-холстов в котокафе «Мур-мяу». Стоимость — 650 ₽.",
-   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
+   "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/rospis-magnitnyih-mini-holstov_2026-12-18",
-   "also": [
-    "https://vk.ru/wall-83486606_119653"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1189,6 +1121,23 @@
    "source": "tver.kassir.ru"
   },
   {
+   "id": "03470a79e1",
+   "title": "Про_Морозов ТВ — сказка выходит в прямой эфир!",
+   "date": "2026-12-18",
+   "end": null,
+   "time": "18:00",
+   "category": "Детям",
+   "place": "Центр культуры и досуга",
+   "price": "бесплатно",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/shou/pro_morozov-tv--skazka-vyihodit-v-pryamoy-efir",
+   "also": [
+    "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/"
+   ],
+   "source": "tver.kassir.ru"
+  },
+  {
    "id": "b4da3560d7",
    "title": "Роспись новогодних пряников",
    "date": "2026-12-18",
@@ -1197,12 +1146,10 @@
    "category": "Детям",
    "place": "Котокафе \"Мур-мяу\"",
    "price": "1000 ₽",
-   "description": "Роспись новогодних пряников в котокафе «Мур-мяу»: 3 пряника за 1000 ₽, при записи вдвоём каждый получает открытку в подарок.",
-   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
+   "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/rospis-novogodnih-pryanikov_2026-12-18",
-   "also": [
-    "https://vk.ru/wall-83486606_119653"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1309,12 +1256,10 @@
    "category": "Детям",
    "place": "Котокафе \"Мур-мяу\"",
    "price": "1000 ₽",
-   "description": "Создание интерьерного новогоднего украшения в котокафе «Мур-мяу». Стоимость — 1000 ₽, при записи вдвоём — 1800 ₽ за двоих.",
-   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
+   "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/sozdanie-interernogo-ukrasheniya_2026-12-18",
-   "also": [
-    "https://vk.ru/wall-83486606_119653"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1326,12 +1271,10 @@
    "category": "Детям",
    "place": "Котокафе \"Мур-мяу\"",
    "price": "400 ₽",
-   "description": "Новогодний квиз в котокафе «Мур-мяу». Стоимость — 400 ₽, каждый участник получит имбирный пряник в подарок.",
-   "image": "https://sun9-61.userapi.com/s/v1/ig2/zrx4kWH1auwg1R5uMy8jXq9-x-LF5C6I8JhcHoCZEue5GWcaWkWFsiMci7fMOEQmkxxGcT9z_eESb1RjMR5ZZHfS.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
+   "description": null,
+   "image": null,
    "url": "https://tver.kassir.ru/detyam/kotokafe-mur-myau/novogodniy-kviz_2026-12-18",
-   "also": [
-    "https://vk.ru/wall-83486606_119653"
-   ],
+   "also": [],
    "source": "tver.kassir.ru"
   },
   {
@@ -1395,21 +1338,6 @@
    "source": "afisha69"
   },
   {
-   "id": "6b859259eb",
-   "title": "Фестиваль ПРО_МОРОЗОВ",
-   "date": "2026-12-18",
-   "end": null,
-   "time": null,
-   "category": "Фестивали и ярмарки",
-   "place": "Центр культуры и досуга Лихославля",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://tverlife.ru/mesta/v-gosti-k-lumi-tajkuri-kvest-horovody-i-vstrecha-s-volshebnikami-na-festivale-pro_morozov/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
    "id": "7a30299436",
    "title": "Новогодние подарки четвероногим друзьям",
    "date": "2026-12-19",
@@ -1438,21 +1366,6 @@
    "url": "https://tver.kassir.ru/detyam/podklyuchay-novyiy-god-novogodnyaya-programma",
    "also": [],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "28fc21e4de",
-   "title": "Холодное сердце и тайна ледяного Эльма",
-   "date": "2026-12-19",
-   "end": null,
-   "time": "11:00",
-   "category": "Детям",
-   "place": "Бюро детских дел, ул. Троицкая, 1Б/27",
-   "price": "3000 ₽",
-   "description": null,
-   "image": "https://sun9-49.userapi.com/s/v1/ig2/1Jv4LXoxMgyY6mlQXMR5bIRW--bJvjMQ1U1tuacxc0pwywIyFeBhzt-mjZSiLUVWz0U17UcGUS5mxiyf2FDk3xz1-hdLtg.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
-   "url": "https://vk.ru/wall-83486606_119649",
-   "also": [],
-   "source": "afisha69"
   },
   {
    "id": "921456c3e6",
@@ -1694,21 +1607,6 @@
    "description": "Мастер-класс в ТГМВЦ: распишут готовые гипсовые конфетки акриловыми красками, украсят новогодними наклейками и атласной лентой — в итоге 3 винтажные игрушки ручной работы.",
    "image": "https://sun9-77.userapi.com/s/v1/ig2/3fOxngb4aHGDTzPuHCkxlPlXKNeE0nqZVTjYagNSp6VZr-EFils5VTvDjEtfRmnkcVi08vQkRHX8HVPYKQntuJwe.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-83486606_119701",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "79c0d0c43f",
-   "title": "Холодное сердце и тайна ледяного Эльма",
-   "date": "2026-12-19",
-   "end": null,
-   "time": "14:30",
-   "category": "Детям",
-   "place": "Бюро детских дел, ул. Троицкая, 1Б/27",
-   "price": "3000 ₽",
-   "description": "Зимняя программа для детей с Эльзой, Снеговиком и оленом Свеном: танцы, снежные угощения, дискотека, фотозона и встреча с Дедом Морозом. Стоимость 3000 ₽ за ребёнка и взрослого.",
-   "image": "https://sun9-49.userapi.com/s/v1/ig2/1Jv4LXoxMgyY6mlQXMR5bIRW--bJvjMQ1U1tuacxc0pwywIyFeBhzt-mjZSiLUVWz0U17UcGUS5mxiyf2FDk3xz1-hdLtg.jpg?quality=95&crop=0,0,640,960&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960&from=bu&cs=640x0",
-   "url": "https://vk.ru/wall-83486606_119649",
    "also": [],
    "source": "afisha69"
   },
@@ -2095,21 +1993,6 @@
    "source": "therails"
   },
   {
-   "id": "2d695ef801",
-   "title": "Приключение Красной Шапочки на Новогодней ёлке",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "12:00",
-   "category": "Театр",
-   "place": "Арт-студия Фабрика Мечты, 1-я ул. Вагонников, 19",
-   "price": "700 ₽",
-   "description": "Интерактивная сказка, где дети поют, танцуют и помогают Красной Шапочке, а сюжет меняется благодаря зрителям. Постановку готовит Тверской колледж культуры им. Львова, режиссёр — Антон Кульманов.",
-   "image": "https://sun9-87.userapi.com/s/v1/ig2/puuBW4XURSoYXyPuMeq_-U64xKVt61rgfzS7Pqzoo8r2Qp5j_fb7OLqXmqlt5_oYysBtYrl5p1YqLMTZpvz6MQKX.jpg?quality=95&crop=0,0,1080,1527&as=32x45,48x68,72x102,108x153,160x226,240x339,360x509,480x679,540x763,640x905,720x1018,1080x1527&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119646",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
    "id": "40524756b3",
    "title": "Новогодние ёлки в детском центре Круиз",
    "date": "2026-12-20",
@@ -2151,21 +2034,6 @@
    "description": "Камерная новогодняя ёлочка в «Пряничном домике» для детей 3–6 лет (могут приходить без родителей): интерактивное представление, дискотека с искусственным снегом и подарок каждому гостю.",
    "image": "https://sun9-63.userapi.com/s/v1/ig2/9uLJqU7cIWUC9jOxHdCqTSf76EYQjjFBG3lMq10J2Ty8xO4Jt-58_z1mz2hzH_Vlv_WjjIeoIVf4MWmR73YXiymHqldMyg.jpg?quality=95&crop=10,0,875,1168&as=32x43,48x64,72x96,108x144,160x214,240x320,360x481,480x641,540x721,640x854,720x961,875x1168&from=bu&cs=875x0",
    "url": "https://vk.ru/wall-83486606_119682",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "b1e1dd6309",
-   "title": "Встреча с Дедом Морозом",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "13:30",
-   "category": "Детям",
-   "place": "Удача Юго-Запад, дер. Кривцово, ул. Летняя, 5",
-   "price": "бесплатно",
-   "description": "Команда Деда Мороза проведёт новогоднюю программу на центральной площади посёлка, а в конце заберёт письма из волшебного ящика. Вход свободный.",
-   "image": "https://sun9-85.userapi.com/s/v1/ig2/j8NRzaQEHarxAmTntQqB6TONUcBbvHvZbVajJaB6XPDDTvokjue8xRymky0gzWXm3azQMfP9OuRdxT6o4cDQRnyVVgR9VA.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119642",
    "also": [],
    "source": "afisha69"
   },
@@ -2560,21 +2428,6 @@
    "source": "koncerttver.ru"
   },
   {
-   "id": "bbca4a2c1a",
-   "title": "Детский новогодний интерактивный спектакль Дело вредное-короедное",
-   "date": "2026-12-21",
-   "end": "2026-12-25",
-   "time": null,
-   "category": "Детям",
-   "place": "ДЦ Истоки, Петербургское шоссе, 95, стр. 1",
-   "price": "300 ₽",
-   "description": "Интерактивный новогодний спектакль для детей от 3 лет, идёт с 21 по 25 декабря в 10:00 и 12:00. Стоимость билета 300 ₽.",
-   "image": "https://sun9-38.userapi.com/s/v1/ig2/l0zO4OMugVT-y9n_bo2se4uNlLx0v0mjFqm5HLnMLP6KgDZgI5yHJMD7frXuVC-3FlwvzKEfLQl6yIR0KgNcC9mHer8iZQ.jpg?quality=95&crop=0,0,640,904&as=32x45,48x68,72x102,108x153,160x226,240x339,360x508,480x678,540x763,640x904&from=bu&cs=640x0",
-   "url": "https://vk.ru/wall-83486606_119644",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
    "id": "fa1a11d0c5",
    "title": "Музыкальная гостиная «Пролетарский огонёк», посвящённая Новому году",
    "date": "2026-12-21",
@@ -2879,21 +2732,6 @@
    "source": "tvermuzeum"
   },
   {
-   "id": "a86aacf762",
-   "title": "Новогодний концерт Заметай 2026",
-   "date": "2026-12-23",
-   "end": null,
-   "time": "18:30",
-   "category": "Концерты и музыка",
-   "place": "ДК поселка Сахарово, ул. Маршала Василевского, 13",
-   "price": "бесплатно",
-   "description": "Новогодняя программа с яркими концертными номерами, праздничными песнями и музыкальными сюрпризами в ДК посёлка Сахарово. Вход свободный.",
-   "image": "https://sun9-47.userapi.com/s/v1/ig2/6JTCjmxu-xY3p2BvgdkDIAohAPQh3LetPA55iJOTc8MsjVRoxhrR9T_wLlB89a2bAcuOqwgI1WWfR0EdCpiajXIc.jpg?quality=95&crop=0,0,895,1194&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x961,895x1194&from=bu&cs=895x0",
-   "url": "https://vk.ru/wall-83486606_119648",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
    "id": "8d2ebb9427",
    "title": "Варвара-краса, длинная коса",
    "date": "2026-12-23",
@@ -3048,21 +2886,6 @@
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
    "source": "teatr-afisha"
-  },
-  {
-   "id": "783b784bb7",
-   "title": "Роспись по дереву",
-   "date": "2026-12-24",
-   "end": null,
-   "time": "14:00",
-   "category": "Мастер-классы",
-   "place": "Калашниковский дом культуры, Филиал МБУК ЦКиД",
-   "price": "150 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/obrazovanie/rospis-po-derevu",
-   "also": [],
-   "source": "tver.kassir.ru"
   },
   {
    "id": "24113a356e",
@@ -4050,8 +3873,8 @@
    "source": "tverlib.ru"
   },
   {
-   "id": "9968ee530b",
-   "title": "«Калинин 1941 … : к 85-летию освобождения города от немецко-фашистских захватчиков»",
+   "id": "93ea2dbb64",
+   "title": "«Идёт Коза рогатая…»",
    "date": "2026-12-27",
    "end": null,
    "time": null,
@@ -4060,7 +3883,7 @@
    "price": null,
    "description": null,
    "image": null,
-   "url": "https://tverlib.ru/ru/event/vistavki/202612-14/",
+   "url": "https://tverlib.ru/ru/event/vistavki/202612-15/",
    "also": [],
    "source": "tverlib.ru"
   },
@@ -4585,21 +4408,6 @@
     "https://vk.ru/wall-241655552_283"
    ],
    "source": "openmictver"
-  },
-  {
-   "id": "23036bcd84",
-   "title": "Новогодний концерт",
-   "date": "2026-12-29",
-   "end": null,
-   "time": "18:30",
-   "category": "Концерты и музыка",
-   "place": "ДЦ Истоки, Петербургское шоссе, 95, стр. 1",
-   "price": null,
-   "description": "Праздничный новогодний концерт в ДЦ «Истоки» для зрителей от 3 лет.",
-   "image": "https://sun9-38.userapi.com/s/v1/ig2/l0zO4OMugVT-y9n_bo2se4uNlLx0v0mjFqm5HLnMLP6KgDZgI5yHJMD7frXuVC-3FlwvzKEfLQl6yIR0KgNcC9mHer8iZQ.jpg?quality=95&crop=0,0,640,904&as=32x45,48x68,72x102,108x153,160x226,240x339,360x508,480x678,540x763,640x904&from=bu&cs=640x0",
-   "url": "https://vk.ru/wall-83486606_119644",
-   "also": [],
-   "source": "afisha69"
   },
   {
    "id": "7b1ec6a8a8",
