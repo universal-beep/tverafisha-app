@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T15:48:53+03:00",
+ "generated_at": "2026-12-21T18:58:38+03:00",
  "window": {
-  "start": "2026-12-20",
-  "end": "2027-01-02"
+  "start": "2026-12-21",
+  "end": "2027-01-03"
  },
  "categories": [
   "Театр",
@@ -21,42 +21,8 @@
   "Город и история",
   "Прочее"
  ],
- "failed_sources": [
-  "lectory2.ru",
-  "koncerttver.ru",
-  "dkproletarka.ru"
- ],
+ "failed_sources": [],
  "events": [
-  {
-   "id": "819d77ffd4",
-   "title": "Физика, которая удивляет",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "10:00",
-   "category": "Детям",
-   "place": "Эксперимент Лэнд",
-   "price": "500 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "a08365df7e",
-   "title": "Новогодние ёлки в детском центре Круиз",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "10:30",
-   "category": "Детям",
-   "place": "Детский центр Круиз, Бульвар Гусева, 62",
-   "price": "2000 ₽",
-   "description": null,
-   "image": "https://sun9-37.userapi.com/s/v1/ig2/ZWFgPJ5DVHoMS0B0zLAoleSq1lUd2A7GsVAPdVNLNzLwbi2w_40EXvNchNbKi07rJY0LbRk7NvfY9tJStBs6uNl0.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119801",
-   "also": [],
-   "source": "afisha69"
-  },
   {
    "id": "c3bbe4acd7",
    "title": "Выставка живописи «Русский Нил»",
@@ -71,116 +37,6 @@
    "url": "https://vk.ru/wall-208523171_16103",
    "also": [],
    "source": "tverbesplatno"
-  },
-  {
-   "id": "b4da430b0d",
-   "title": "Городок Снежностей",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "11:00",
-   "category": "Детям",
-   "place": "Академия Знайка, ул. Паши Савельевой, 46, ТЦ Дюна, 3 этаж",
-   "price": "2027 ₽",
-   "description": "Новогодняя сказка для малышей 2–4 лет: вместе с гномом Домовишкой и Снегурочкой ребята поиграют в зимние игры, помогут зажечь ёлочку и встретят Деда Мороза. Подарок включён, группа до 10–12 малышей.",
-   "image": "https://sun9-65.userapi.com/s/v1/ig2/uFmGPSOZMlPuELOCv8GG52Kkf5vf_PMNUXpSc2_8QpS-tsQPsoeDOr1Lk-Lvz635G_FXWwscKJbngb_sppSSan2L.jpg?quality=95&crop=0,0,1060,1484&as=32x45,48x67,72x101,108x151,160x224,240x336,360x504,480x672,540x756,640x896,720x1008,1060x1484&from=bu&cs=1060x0",
-   "url": "https://vk.ru/wall-83486606_119799",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "8cea5a4c76",
-   "title": "Новогодние концерты ANGAR",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "11:00",
-   "category": "Концерты и музыка",
-   "place": "Ангар (танцевальный)",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://vk.cc/d4voVX",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "533e9e6044",
-   "title": "Алиса в стране чудес",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "12:00",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2586",
-   "also": [
-    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
-   ],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "50384322c2",
-   "title": "Карамельные чудеса",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "12:00",
-   "category": "Мастер-классы",
-   "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
-   "price": "950 руб.",
-   "description": null,
-   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119802",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "68f03048c1",
-   "title": "Новогоднее приключение в зимнем лесу",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "12:00",
-   "category": "Театр",
-   "place": "Клуб Чудо, ул. Ленина, 10",
-   "price": "750 руб.",
-   "description": null,
-   "image": "https://sun9-48.userapi.com/s/v1/ig2/tWuBEciAgO-MV4KIRlUXb1VHEaMOTdKQRdzsrye5oadd70_MmlRsE0HNAc7FF2IjcNYVBfRgITdaE6ZB0Xdl-tCO.jpg?quality=95&crop=0,0,1019,1449&as=32x45,48x68,72x102,108x154,160x228,240x341,360x512,480x683,540x768,640x910,720x1024,1019x1449&from=bu&cs=1019x0",
-   "url": "https://vk.ru/wall-83486606_119793",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "8fbcb3a205",
-   "title": "Новогодний маркет на Рельсах",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "12:00",
-   "category": "Фестивали и ярмарки",
-   "place": "«Рельсы»",
-   "price": null,
-   "description": "Новогодний маркет на «Рельсах» с брендами одежды: винтаж, вязаные вещи из натуральной пряжи, тверское производство Unke, головные уборы и аксессуары в винтажном стиле.",
-   "image": "https://sun9-81.userapi.com/s/v1/ig2/UVzT6fg9GWP01BzwlEXG_lGI_r0qymwmwMwnxKzSa_uba-inToGbZWuyu4ZYxaJ4WpDd45SGVtO8-shI-LXaKarF.jpg?quality=95&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-19087605_11003",
-   "also": [
-    "https://vk.ru/wall-19087605_11000",
-    "https://vk.ru/wall-19087605_10987"
-   ],
-   "source": "therails"
-  },
-  {
-   "id": "40524756b3",
-   "title": "Новогодние ёлки в детском центре Круиз",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "12:30",
-   "category": "Детям",
-   "place": "Детский центр Круиз, Бульвар Гусева, 62",
-   "price": "2000 ₽",
-   "description": null,
-   "image": "https://sun9-37.userapi.com/s/v1/ig2/ZWFgPJ5DVHoMS0B0zLAoleSq1lUd2A7GsVAPdVNLNzLwbi2w_40EXvNchNbKi07rJY0LbRk7NvfY9tJStBs6uNl0.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119801",
-   "also": [],
-   "source": "afisha69"
   },
   {
    "id": "f6ec5238bb",
@@ -198,168 +54,28 @@
    "source": "therails.cc"
   },
   {
-   "id": "9d73d0b2de",
-   "title": "Карамельные чудеса",
-   "date": "2026-12-20",
+   "id": "6aa116d7e6",
+   "title": "Алиса в стране чудес",
+   "date": "2026-12-21",
    "end": null,
-   "time": "13:30",
-   "category": "Мастер-классы",
-   "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
-   "price": "950 руб.",
-   "description": null,
-   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119802",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "3688352f80",
-   "title": "Емеля",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "14:00",
+   "time": "15:00",
    "category": "Театр",
-   "place": "Тверской театр кукол",
+   "place": "Тверской ТЮЗ",
    "price": null,
    "description": null,
    "image": null,
-   "url": "https://quicktickets.ru/tver-teatr-kukol/s1508",
+   "url": "https://quicktickets.ru/tver-tuz/s2606",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
    "source": "teatr-afisha"
   },
   {
-   "id": "7dd5ec7eb2",
-   "title": "Закрытие выставки Крылов Победы. Кураторская экскурсия и моноспектакль",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "14:00",
-   "category": "Выставки и экскурсии",
-   "place": "Тверской императорский дворец, ул. Советская, 3",
-   "price": null,
-   "description": "Торжественное закрытие выставки «Крылов Победы»: кураторская экскурсия Алексея Зинатулина о баснях Крылова как оружии сатиры в годы войны и моноспектакль «Басни по Крылову».",
-   "image": "https://sun9-85.userapi.com/s/v1/ig2/pmtjBxiCa8MHA5bE74yM6W3tvF5Ui_ZE9OhG2QKlbcyC-FH7C1c33UWf6N-RNLysP8jOw1yK4oSufKJTIHMHt_-w.jpg?quality=95&crop=0,0,1816,2560&as=32x45,48x68,72x101,108x152,160x226,240x338,360x507,480x677,540x761,640x902,720x1015,1080x1522,1280x1804,1440x2030,1816x2560&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-35652362_18383",
-   "also": [],
-   "source": "tvergallery"
-  },
-  {
-   "id": "f113d00919",
-   "title": "Новогоднее приключение в зимнем лесу",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "14:00",
-   "category": "Театр",
-   "place": "Клуб Чудо, ул. Ленина, 10",
-   "price": "750 руб.",
-   "description": "Камерный спектакль-квест до 12 участников: путешествие по зимнему лесу, встреча с бабой Марусей, игры, музыка, загадки и дискотека. Для детей 3–5 лет программа проходит с родителями, ребятам постарше — с заданиями и загадками.",
-   "image": "https://sun9-48.userapi.com/s/v1/ig2/tWuBEciAgO-MV4KIRlUXb1VHEaMOTdKQRdzsrye5oadd70_MmlRsE0HNAc7FF2IjcNYVBfRgITdaE6ZB0Xdl-tCO.jpg?quality=95&crop=0,0,1019,1449&as=32x45,48x68,72x102,108x154,160x228,240x341,360x512,480x683,540x768,640x910,720x1024,1019x1449&from=bu&cs=1019x0",
-   "url": "https://vk.ru/wall-83486606_119793",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "371fe4dac5",
-   "title": "Щелкунчик",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "14:00",
-   "category": "Театр",
-   "place": "Тверской академический театр драмы",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-teatr-dramy/s1249",
-   "also": [
-    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
-   ],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "00d0eef1a2",
-   "title": "Карамельные чудеса",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "15:00",
-   "category": "Мастер-классы",
-   "place": "Музей-мастерская карамели Гриняшкино, б-р Радищева, 29а",
-   "price": "950 руб.",
-   "description": "Мастер-класс в музее-мастерской карамели «Гриняшкино»: под руководством мастера за 45 минут участники создают 3 карамельных изделия разных форм и вкусов, знакомятся с историей сладостей и забирают леденцы с собой.",
-   "image": "https://sun9-84.userapi.com/s/v1/ig2/r39ueczMrN8x8khu9c5oZ4ua2CIeT3gVs3_QpzvDMaUnRwLs8dtms1638N0p_faSnGIRLGCBmAPqXI-tdnrzaeggVMxBTg.jpg?quality=95&crop=0,0,1080,810&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119802",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "e8acce0af2",
-   "title": "Новогодние ёлки в детском центре Круиз",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "15:00",
-   "category": "Детям",
-   "place": "Детский центр Круиз, Бульвар Гусева, 62",
-   "price": "2000 ₽",
-   "description": "Новогодний праздник для малышей от 1 года: анимация, игры, творческий мастер-класс и бумажная дискотека в детском центре «Круиз».",
-   "image": "https://sun9-37.userapi.com/s/v1/ig2/ZWFgPJ5DVHoMS0B0zLAoleSq1lUd2A7GsVAPdVNLNzLwbi2w_40EXvNchNbKi07rJY0LbRk7NvfY9tJStBs6uNl0.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-83486606_119801",
-   "also": [],
-   "source": "afisha69"
-  },
-  {
-   "id": "ac4521f288",
-   "title": "Тверь новогодняя",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "15:00",
-   "category": "Выставки и экскурсии",
-   "place": null,
-   "price": "700 рублей",
-   "description": "Пешеходная экскурсия по новогодней Твери; на прогулке гостям подают чай из старого термоса с семейной историей, которому более 50 лет.",
-   "image": "https://sun9-87.userapi.com/s/v1/ig2/xYWVJvZyI8nf2rnJ0QaRwZAiBVMwHBg2U7H9R09nEf1VHB7z6_Ht89lDpUnvQty-cgJUfTAmK2P6g22IrG70Ny9b.jpg?quality=95&crop=0,0,2047,2560&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1351,1280x1601,1440x1801,2047x2560&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-212069516_5605",
-   "also": [
-    "https://vk.ru/wall-212069516_5578",
-    "https://vk.ru/wall-212069516_5525"
-   ],
-   "source": "lectory_tver"
-  },
-  {
-   "id": "b51729f6c4",
-   "title": "Елово-мандариновый коктейль",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "16:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Славянский зал",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261220/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "40bfea35c5",
-   "title": "Мастер-класс по игре на гуслях: шлемовидные",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "16:00",
-   "category": "Мастер-классы",
-   "place": null,
-   "price": "700 руб (билет на 1 день) / 1200 руб (абонемент на 2 дня)",
-   "description": "Второй день мастер-класса Ренаты Нечаевой: шлемовидные гусли (18 струн), рассказ об инструменте и первые мелодии для новичков. Можно купить гусли по специальной цене и записаться на курс с января.",
-   "image": "https://sun9-84.userapi.com/s/v1/ig2/DaJXQ9UOickHAq4syo3AGrgijcjq-iy64E-pdStE9aTY35Ur4Tr1qEc7guBvxdPaMeANj_SO5BcN6G_E_hwNt9om.jpg?quality=95&crop=0,0,1079,1280&as=32x38,48x57,72x85,108x128,160x190,240x285,360x427,480x569,540x641,640x759,720x854,1079x1280&from=bu&cs=1079x0",
-   "url": "https://vk.ru/wall-188259486_8124",
-   "also": [],
-   "source": "bogolyubsky_cc"
-  },
-  {
-   "id": "ee0a72597b",
+   "id": "60457d0255",
    "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "end": null,
-   "time": "16:00",
+   "time": "19:00",
    "category": "Спорт",
    "place": "Спорткомплекс \"Юбилейный\"",
    "price": "250 ₽",
@@ -370,64 +86,19 @@
    "source": "tver.kassir.ru"
   },
   {
-   "id": "eb4aafd33f",
-   "title": "Поэзия пустыни: жанр муаллакат и сила слова у древних арабов",
-   "date": "2026-12-20",
+   "id": "2e2220ade3",
+   "title": "Музыкальная гостиная «Новогодний огонёк»",
+   "date": "2026-12-21",
    "end": null,
-   "time": "17:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Отдел литературы на иностранных языках",
-   "price": null,
+   "time": "22:00",
+   "category": "Концерты и музыка",
+   "place": "ДК «Пролетарка»",
+   "price": "200 ₽",
    "description": null,
    "image": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261220-1/",
+   "url": "https://www.koncerttver.ru/afisha/muzykalnaya-gostinaya-novogodniy-ogonyek/",
    "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "40746af3ec",
-   "title": "Бык, осёл и звезда",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "18:00",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2569",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "09fbb21b9d",
-   "title": "Массовое катание",
-   "date": "2026-12-20",
-   "end": null,
-   "time": "21:00",
-   "category": "Спорт",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/sport/massovoe-katanie-1",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "26b7aea8eb",
-   "title": "AgNO₃. Новый век светописи",
-   "date": "2026-11-23",
-   "end": "2026-12-20",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверь, ул. Советская 54, лекционный зал ТГМВЦ",
-   "price": null,
-   "description": "Открытие выставки «AgNO₃. Новый век светописи», посвящённой 200-летию первого фотографического изображения и 5-летию Фотолаборатории XIX века. Экспозиция знакомит с мастерами ранней светописи.",
-   "image": "https://sun9-6.userapi.com/s/v1/ig2/H4N-GqlYWNZqwSIsW0o7Gd5e4LZ4Zcz6clY4niy02rSyNHPcNKOkokUDzQJx5AKBzpeTCvC8juVScJDjx7uD1WPA.jpg?quality=95&as=32x20,48x30,72x45,108x68,160x100,240x150,360x225,480x300,540x338,640x400,720x450,1080x675,1280x800,1440x901,2560x1601&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-215199548_465",
-   "also": [],
-   "source": "19vek"
+   "source": "koncerttver.ru"
   },
   {
    "id": "e6166b64e6",
@@ -542,19 +213,19 @@
    "source": "tverlife.ru"
   },
   {
-   "id": "e11bb7978e",
-   "title": "Книжный клуб: рождественская новелла О'Генри Дары волхвов",
-   "date": "2026-12-20",
+   "id": "fa1a11d0c5",
+   "title": "Музыкальная гостиная «Пролетарский огонёк», посвящённая Новому году",
+   "date": "2026-12-21",
    "end": null,
    "time": null,
-   "category": "Лекции и встречи",
-   "place": "Дом 36, ул. Советская, 36",
-   "price": "от 300 ₽",
-   "description": "Обсуждение рождественской новеллы О'Генри «Дары волхвов» с Григорием Бакусом, Светланой Маркиной и Романом Гурским.",
-   "image": "https://sun9-66.userapi.com/s/v1/ig2/zaFy_bI67P2uaNmREJ_hXC2KFLYTzDg_3ZJQttdzmydTwSlAHBjpqulpTrpHyGFdZOSK34uBMT3_gRlc-gKhylMbC8ClNw.jpg?quality=95&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1015,1080x1522,1280x1804,1420x2001&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-211140867_5475",
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://dkproletarka.ru/afisha/muzykalnaya-gostinaya-proletarskiy-ogonyek-posvyashchyennaya-novomu-godu/",
    "also": [],
-   "source": "dom36tver"
+   "source": "dkproletarka.ru"
   },
   {
    "id": "101c0960af",
@@ -707,9 +378,9 @@
    "source": "club223061401"
   },
   {
-   "id": "1dbccd3968",
+   "id": "8fd1346048",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "end": null,
    "time": "09:00",
    "category": "Выставки и экскурсии",
@@ -720,38 +391,6 @@
    "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
    "also": [],
    "source": "tver.kassir.ru"
-  },
-  {
-   "id": "569e61759d",
-   "title": "Искусство современной вышивки. Всероссийская выставка",
-   "date": "2026-12-21",
-   "end": null,
-   "time": "10:00",
-   "category": "Выставки и экскурсии",
-   "place": "Тверской областной дом народного творчества",
-   "price": "бесплатно",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "6aa116d7e6",
-   "title": "Алиса в стране чудес",
-   "date": "2026-12-21",
-   "end": null,
-   "time": "15:00",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2606",
-   "also": [
-    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
-   ],
-   "source": "teatr-afisha"
   },
   {
    "id": "d52b09e27f",
@@ -765,6 +404,21 @@
    "description": null,
    "image": null,
    "url": "https://tver.kassir.ru/muzey/vo-imya-tebya-rodina-vyistavka",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "f5a924a601",
+   "title": "Искусство современной вышивки. Всероссийская выставка",
+   "date": "2026-12-22",
+   "end": null,
+   "time": "10:00",
+   "category": "Выставки и экскурсии",
+   "place": "Тверской областной дом народного творчества",
+   "price": "бесплатно",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
    "also": [],
    "source": "tver.kassir.ru"
   },
@@ -846,6 +500,21 @@
    "source": "teatr-afisha"
   },
   {
+   "id": "8d9899b568",
+   "title": "Новогодняя вечеринка",
+   "date": "2026-12-22",
+   "end": null,
+   "time": "19:00",
+   "category": "Лекции и встречи",
+   "place": "Тверь",
+   "price": "2100 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
+  },
+  {
    "id": "1ae90d4c6f",
    "title": "Мастер-класс Новогодняя открытка",
    "date": "2026-12-22",
@@ -859,6 +528,21 @@
    "url": "https://vk.ru/wall-211140867_5475",
    "also": [],
    "source": "dom36tver"
+  },
+  {
+   "id": "a6ab1faa76",
+   "title": "Физика, которая удивляет",
+   "date": "2026-12-23",
+   "end": null,
+   "time": "10:00",
+   "category": "Детям",
+   "place": "Эксперимент Лэнд",
+   "price": "500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
+   "also": [],
+   "source": "tver.kassir.ru"
   },
   {
    "id": "85a6b9e7de",
@@ -963,7 +647,7 @@
    "price": "900 ₽",
    "description": "День рождения Тверского Камерного театра: любимый спектакль «Все звёзды тут», праздничный фуршет, розыгрыш подарков от театра и партнёров и тёплое общение с гостями.",
    "image": "https://sun9-38.userapi.com/s/v1/ig2/YdqX1cAjtq4_rVtwe-3dmGfQvuhseWKTbQOg5L2mB-bWaPamUkX315PgvJq-90JyrH5ni_P2x6cD0HWZoIE8ySeC.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
-   "url": "https://vk.com/wall-235332943_613",
+   "url": "https://quicktickets.ru/tver-kamernyj-teatr/s2",
    "also": [
     "https://vk.ru/wall-212069516_5575"
    ],
@@ -1124,6 +808,23 @@
    "source": "teatr-afisha"
   },
   {
+   "id": "16fa5b59ac",
+   "title": "«Волшебное сияние самоцветов»",
+   "date": "2026-12-24",
+   "end": null,
+   "time": "22:00",
+   "category": "Концерты и музыка",
+   "place": "ДК «Пролетарка»",
+   "price": "350 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/volshebnoe-siyanie-samotsvetov/",
+   "also": [
+    "https://dkproletarka.ru/afisha/novogodnyaya-shou-programma-volshebnoe-siyanie-samotsvetov-/"
+   ],
+   "source": "koncerttver.ru"
+  },
+  {
    "id": "df211cd622",
    "title": "Тайна пропавшей искры. Спектакль",
    "date": "2026-12-25",
@@ -1246,6 +947,23 @@
    "source": "teatr-afisha"
   },
   {
+   "id": "fd9cb896d4",
+   "title": "Инклюзивный новогодний бал «Призрак оперы. Танец тысячи огней»",
+   "date": "2026-12-25",
+   "end": null,
+   "time": "19:00",
+   "category": "Танцы",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "description": "Инклюзивный новогодний бал в Большом концертном зале ОДК «Пролетарка»: танцевальные номера, ёлка и атмосфера парижского оперного театра, где каждый гость становится участником праздника. Возраст 16+.",
+   "image": null,
+   "url": "https://dkproletarka.ru/afisha/inklyuzivnyy-novogodniy-bal-prizrak-opery-tanets-tysyachi-ogney/",
+   "also": [
+    "https://tverlife.ru/mesta/v-tveri-projdjot-inkljuzivnyj-bal-po-motivam-prizraka-opery/"
+   ],
+   "source": "dkproletarka.ru"
+  },
+  {
    "id": "e703b6d5a1",
    "title": "Обсуждаем книгу «Подшофе», Фрэнсис Скотт Фицджеральд",
    "date": "2026-12-25",
@@ -1261,19 +979,19 @@
    "source": "therails.cc"
   },
   {
-   "id": "78e7048606",
-   "title": "Призрак оперы. Танец тысячи огней",
+   "id": "5f35579ccf",
+   "title": "8 любящих женщин",
    "date": "2026-12-25",
    "end": null,
-   "time": "19:00",
-   "category": "Танцы",
-   "place": "Большой концертный зал ОДК «Пролетарка»",
+   "time": null,
+   "category": "Театр",
+   "place": "Театр Зеркало",
    "price": null,
-   "description": "Инклюзивный новогодний бал в Большом концертном зале ОДК «Пролетарка»: танцевальные номера, ёлка и атмосфера парижского оперного театра, где каждый гость становится участником праздника. Возраст 16+.",
+   "description": null,
    "image": null,
-   "url": "https://tverlife.ru/mesta/v-tveri-projdjot-inkljuzivnyj-bal-po-motivam-prizraka-opery/",
+   "url": "https://vk.com/wall-7408998_4806",
    "also": [],
-   "source": "tverlife.ru"
+   "source": "teatr-afisha"
   },
   {
    "id": "efb45068b0",
@@ -1304,6 +1022,21 @@
    "url": "https://tver.kassir.ru/obrazovanie/tekstilnaya-brosh-tehnika-i-dekor-master-klass",
    "also": [],
    "source": "tver.kassir.ru"
+  },
+  {
+   "id": "2e9b4d43f3",
+   "title": "Бык, осёл и звезда",
+   "date": "2026-12-26",
+   "end": null,
+   "time": "12:00",
+   "category": "Театр",
+   "place": "Тверской ТЮЗ",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-tuz/s2571",
+   "also": [],
+   "source": "teatr-afisha"
   },
   {
    "id": "c9502da10c",
@@ -1381,6 +1114,21 @@
    "url": "https://quicktickets.ru/tver-tuz/s2668",
    "also": [],
    "source": "teatr-afisha"
+  },
+  {
+   "id": "51824f53d2",
+   "title": "«Когда зажигаются ёлки»",
+   "date": "2026-12-26",
+   "end": null,
+   "time": "14:00",
+   "category": "Прочее",
+   "place": "Дворец творчества детей и молодежи",
+   "price": "200 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/kogda-zazhigayutsya-yelki/",
+   "also": [],
+   "source": "koncerttver.ru"
   },
   {
    "id": "92b71e5d88",
@@ -1489,7 +1237,7 @@
    "price": "900 ₽",
    "description": "Новогодняя театральная интермедия для детей и родителей с двумя Дедами Морозами, Волком и Красной Шапочкой. Дети участвуют в играх, танцах, снежках и хороводах прямо в сказке.",
    "image": "https://sun9-38.userapi.com/s/v1/ig2/YdqX1cAjtq4_rVtwe-3dmGfQvuhseWKTbQOg5L2mB-bWaPamUkX315PgvJq-90JyrH5ni_P2x6cD0HWZoIE8ySeC.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
-   "url": "https://vk.com/wall-235332943_613",
+   "url": "https://tver.qtickets.events/279553-intermediya-priklyuchenie-krasnoy-shapochki-na-novogodney-elke",
    "also": [
     "https://vk.ru/wall-212069516_5575"
    ],
@@ -1554,6 +1302,21 @@
    "url": "https://therails.cc/",
    "also": [],
    "source": "therails.cc"
+  },
+  {
+   "id": "97533c725f",
+   "title": "«Новогодний рейс: Сказка под облаками»",
+   "date": "2026-12-26",
+   "end": null,
+   "time": "17:00",
+   "category": "Детям",
+   "place": "Дворец творчества детей и молодежи",
+   "price": "400 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/novogodniy-reys-skazka-pod-oblakami-dopolnitelnaya-obrazovatelnaya-obshcherazvivayushchaya-programma/",
+   "also": [],
+   "source": "koncerttver.ru"
   },
   {
    "id": "ba196e59e0",
@@ -1650,6 +1413,21 @@
    "source": "smena.party"
   },
   {
+   "id": "23c640601e",
+   "title": "8 любящих женщин",
+   "date": "2026-12-26",
+   "end": null,
+   "time": null,
+   "category": "Театр",
+   "place": "Театр Зеркало",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://vk.com/wall-7408998_4806",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
    "id": "84d243f68e",
    "title": "Концерт группы Че",
    "date": "2026-12-26",
@@ -1663,6 +1441,23 @@
    "url": "https://vk.ru/wall-180111694_2556",
    "also": [],
    "source": "art_cherdak_tver"
+  },
+  {
+   "id": "79ba78203c",
+   "title": "Новогоднее представление «Самая зелёная ёлка»",
+   "date": "2026-12-26",
+   "end": null,
+   "time": null,
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2611/",
+   "also": [
+    "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2614/"
+   ],
+   "source": "dkproletarka.ru"
   },
   {
    "id": "adcd00dcf3",
@@ -1708,6 +1503,21 @@
    "url": "https://vk.ru/wall-83486606_119802",
    "also": [],
    "source": "afisha69"
+  },
+  {
+   "id": "63a5abed92",
+   "title": "«Сказка модная новогодняя»",
+   "date": "2026-12-27",
+   "end": null,
+   "time": "14:00",
+   "category": "Детям",
+   "place": "МБУ ДЦ \"Мир\"",
+   "price": "470 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/skazka-modnaya-novogodnyaya/",
+   "also": [],
+   "source": "koncerttver.ru"
   },
   {
    "id": "155515179e",
@@ -1864,6 +1674,21 @@
    "source": "tverlib.ru"
   },
   {
+   "id": "ea33aad062",
+   "title": "Вячеслав Кононенко «Светлый ветер»",
+   "date": "2026-12-27",
+   "end": null,
+   "time": null,
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlib.ru/ru/event/vistavki/202712-17/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "2af3dc1009",
    "title": "Главным было служение Родине",
    "date": "2026-12-27",
@@ -1969,6 +1794,38 @@
    "source": "tverlib.ru"
   },
   {
+   "id": "d98928867d",
+   "title": "Новогоднее представление «Самая зелёная ёлка»",
+   "date": "2026-12-27",
+   "end": null,
+   "time": null,
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2711/",
+   "also": [
+    "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2714/"
+   ],
+   "source": "dkproletarka.ru"
+  },
+  {
+   "id": "2b5833bfe9",
+   "title": "Новогодние традиции",
+   "date": "2026-12-27",
+   "end": null,
+   "time": null,
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlib.ru/ru/event/vistavki/202612-19/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
    "id": "921113a234",
    "title": "Новые поступления литературы по искусству за август-ноябрь 2026 года",
    "date": "2026-12-27",
@@ -2010,6 +1867,21 @@
    "description": null,
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-12/",
+   "also": [],
+   "source": "tverlib.ru"
+  },
+  {
+   "id": "28b6364266",
+   "title": "Праздник, которого ждут",
+   "date": "2026-12-27",
+   "end": null,
+   "time": null,
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlib.ru/ru/event/vistavki/202712-18/",
    "also": [],
    "source": "tverlib.ru"
   },
@@ -2121,6 +1993,21 @@
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
    "source": "teatr-afisha"
+  },
+  {
+   "id": "03433becd2",
+   "title": "Самая зеленая елка в Тургиново",
+   "date": "2026-12-28",
+   "end": null,
+   "time": "20:30",
+   "category": "Прочее",
+   "place": "КДЦ \"Тургиново\"",
+   "price": "250 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/samaya-zelenaya-elka-v-turginovo/",
+   "also": [],
+   "source": "koncerttver.ru"
   },
   {
    "id": "3b0fa5bd7c",
@@ -2249,6 +2136,23 @@
    "source": "teatr-afisha"
   },
   {
+   "id": "83ce7c6df6",
+   "title": "Щелкунчик",
+   "date": "2026-12-30",
+   "end": null,
+   "time": "11:00",
+   "category": "Театр",
+   "place": "Тверской академический театр драмы",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-teatr-dramy/s1240",
+   "also": [
+    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
+   ],
+   "source": "teatr-afisha"
+  },
+  {
    "id": "3ac2eb9d77",
    "title": "Алиса в стране чудес",
    "date": "2026-12-30",
@@ -2275,23 +2179,6 @@
    "description": null,
    "image": null,
    "url": "https://quicktickets.ru/tver-teatr-kukol/s1522",
-   "also": [
-    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
-   ],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "bee7cb7515",
-   "title": "Щелкунчик",
-   "date": "2026-12-30",
-   "end": null,
-   "time": "14:00",
-   "category": "Театр",
-   "place": "Тверской академический театр драмы",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-teatr-dramy/s1241",
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
@@ -2473,6 +2360,21 @@
    "source": "tver.kassir.ru"
   },
   {
+   "id": "60f8ff89d3",
+   "title": "Новогодний бал и прогулка по Старице",
+   "date": "2027-01-02",
+   "end": null,
+   "time": "12:00",
+   "category": "Выставки и экскурсии",
+   "place": null,
+   "price": "3900 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
+  },
+  {
    "id": "b52621e93b",
    "title": "Новогодняя экскурсия от Тётошной",
    "date": "2027-01-02",
@@ -2567,6 +2469,379 @@
    "url": "https://quicktickets.ru/tver-tuz/s2572",
    "also": [],
    "source": "teatr-afisha"
+  },
+  {
+   "id": "98094b4308",
+   "title": "Близкие люди",
+   "date": "2027-01-02",
+   "end": null,
+   "time": "21:30",
+   "category": "Театр",
+   "place": "Тверской Академический театр драмы",
+   "price": "от 500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/komediya-blizkie-lyudi/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "28c87d1c37",
+   "title": "Текстильные истории",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "11:00",
+   "category": "Мастер-классы",
+   "place": null,
+   "price": "1500 руб.",
+   "description": null,
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
+   "url": "https://vk.ru/wall-143339633_3065",
+   "also": [],
+   "source": "club143339633"
+  },
+  {
+   "id": "48516b3df6",
+   "title": "Щелкунчик",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "11:00",
+   "category": "Театр",
+   "place": "Тверской академический театр драмы",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-teatr-dramy/s1258",
+   "also": [
+    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
+   ],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "408c9af99c",
+   "title": "Волшебный валенок",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "12:00",
+   "category": "Театр",
+   "place": "ДК Затверецкий, ул. Академика Туполева, д. 105",
+   "price": "400 рублей",
+   "description": "Новогоднее представление «Волшебный валенок» в ДК «Затверецкий» — сказка, которая одинаково интересна и детям, и взрослым.",
+   "image": "https://sun9-77.userapi.com/s/v1/ig2/w5AG_R1n8tKZArP-kPv7u7TqFJU640MG-gBnTemzcULgSmnh_ChDL_IiJaIZr83Me1F86xT8w9RShC31NhcRUrCl.jpg?quality=95&crop=2,0,714,714&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,714x714&from=bu&cs=714x0",
+   "url": "https://vk.ru/wall-83486606_119800",
+   "also": [],
+   "source": "afisha69"
+  },
+  {
+   "id": "ebc1548e0c",
+   "title": "Новогодняя экскурсия от Тётошной",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "12:00",
+   "category": "Выставки и экскурсии",
+   "place": null,
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://vk.ru/wall-201943527_10344",
+   "also": [
+    "https://vk.ru/wall-201943527_10341"
+   ],
+   "source": "openmictver"
+  },
+  {
+   "id": "03a5eae303",
+   "title": "Северный Ренессанс. Арт-завтрак и выставка — Анастасия Каменская",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "12:00",
+   "category": "Лекции и встречи",
+   "place": "Тверь",
+   "price": "2100 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru"
+  },
+  {
+   "id": "2f7ca31f73",
+   "title": "«Фабричные». Иммерсивный променад по Морозовскому городку",
+   "date": "2027-01-03",
+   "end": "2027-01-31",
+   "time": "13:00",
+   "category": "Выставки и экскурсии",
+   "place": "Рельсы",
+   "price": "950 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc"
+  },
+  {
+   "id": "472da954c3",
+   "title": "Бык, осёл и звезда",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "14:00",
+   "category": "Театр",
+   "place": "Тверской ТЮЗ",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-tuz/s2573",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "1dcfbb036c",
+   "title": "Заветное желание",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "14:00",
+   "category": "Театр",
+   "place": "Тверской театр кукол",
+   "price": null,
+   "description": "Добрая зимняя сказка по произведению Владимира Сутеева «Ёлка» о Снеговике-почтовике, который преодолевает лесные преграды, чтобы доставить Деду Морозу письмо с мечтами ребят.",
+   "image": null,
+   "url": "https://quicktickets.ru/tver-teatr-kukol/s1527",
+   "also": [
+    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
+   ],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "a0ce38cd6f",
+   "title": "Морозко",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "14:00",
+   "category": "Театр",
+   "place": "ДК \"Металлист\"",
+   "price": "от 800 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/morozko71835929/",
+   "also": [
+    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
+   ],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "02a7d702b2",
+   "title": "Самая зеленая елка",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "14:00",
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": "500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/samaya-zelenaya-elka4403/",
+   "also": [
+    "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka311/",
+    "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka314/"
+   ],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "d00db514e2",
+   "title": "Текстильные истории",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "14:00",
+   "category": "Мастер-классы",
+   "place": null,
+   "price": "1500 руб.",
+   "description": null,
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
+   "url": "https://vk.ru/wall-143339633_3065",
+   "also": [],
+   "source": "club143339633"
+  },
+  {
+   "id": "219fe3b784",
+   "title": "Текстильные истории",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "16:00",
+   "category": "Мастер-классы",
+   "place": null,
+   "price": "1500 руб.",
+   "description": null,
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
+   "url": "https://vk.ru/wall-143339633_3065",
+   "also": [],
+   "source": "club143339633"
+  },
+  {
+   "id": "34d7534108",
+   "title": "Москва-Петушки",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "17:00",
+   "category": "Театр",
+   "place": "Тверской ТЮЗ",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-tuz/s2578",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "2e31cbd624",
+   "title": "Мировые шедевры на 12 саксофонах / Большой ансамбль саксофонов NOVO-12",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "18:00",
+   "category": "Концерты и музыка",
+   "place": "ДК Химволокно",
+   "price": "1200 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/koncert/mirovyie-shedevryi-na-12-saksofonah--bolshoy-ansambl-saksofonov-novo-12",
+   "also": [
+    "https://tver.kassir.ru/koncert/mirovyie-shedevryi-na-12-saksofonah--bolshoy-ansambl-saksofonov-novo-12#4662678"
+   ],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "ca54fdbc55",
+   "title": "Оскар",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "18:00",
+   "category": "Театр",
+   "place": "Тверской академический театр драмы",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-teatr-dramy/s1265",
+   "also": [],
+   "source": "teatr-afisha"
+  },
+  {
+   "id": "fa4db5d75f",
+   "title": "Сергей Трофимов",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "18:00",
+   "category": "Концерты и музыка",
+   "place": "ДК Пролетарка",
+   "price": "6800 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/koncert/sergey-trofimov-31",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "84d0cc9c85",
+   "title": "Бывшие, будущие и смешные — комик и таролог",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "19:00",
+   "category": "Прочее",
+   "place": "Бар Все свои, Тверь, Коминтерна 77Б",
+   "price": null,
+   "description": "Вечер в баре «Все свои»: комик и таролог погадают на год грядущий и расскажут, что ждёт гостей. Стендап вперемешку с гаданием.",
+   "image": "https://sun9-83.userapi.com/s/v1/ig2/g1w_2X_duTXEbQHpRYVihMq9h_FHFEQOgyW2VwH8PDusndiB0ozQZr4n9_1JqaTStmjKlE3k5lFb5EEpzNY7uzHI.jpg?quality=95&as=32x45,48x68,72x102,108x153,160x226,240x340,360x509,480x679,540x764,640x906,720x1019,1080x1528,1280x1811,1440x2038,1809x2560&from=bu&cs=1080x0",
+   "url": "https://vk.ru/wall-39235780_6438",
+   "also": [],
+   "source": "openmictver"
+  },
+  {
+   "id": "57aa333781",
+   "title": "Мистер Икс",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "19:00",
+   "category": "Театр",
+   "place": "ДК Металлист",
+   "price": "800 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/teatr/mister-iks-19",
+   "also": [],
+   "source": "tver.kassir.ru"
+  },
+  {
+   "id": "406aaa7151",
+   "title": "Сергей Трофимов",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "21:00",
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": "от 2500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/sergey-trofimov-03.01.27/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "300f711f0c",
+   "title": "Мистер Икс",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "22:00",
+   "category": "Прочее",
+   "place": "ДК \"Металлист\"",
+   "price": "от 800 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/operetta-mister-iks/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "d0bae38802",
+   "title": "Шоу «Мимино» в ресторане «Тбилиси»",
+   "date": "2027-01-03",
+   "end": null,
+   "time": "23:00",
+   "category": "Концерты и музыка",
+   "place": "Ресторан \"Тбилиси\"",
+   "price": "2500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/shou-mimino-v-restorane-tbilisi/",
+   "also": [],
+   "source": "koncerttver.ru"
+  },
+  {
+   "id": "ab5c0d2581",
+   "title": "Алиса в Стране чудес",
+   "date": "2027-01-03",
+   "end": null,
+   "time": null,
+   "category": "Театр",
+   "place": "Тверский театр юного зрителя",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
+   "also": [],
+   "source": "tverlife.ru"
+  },
+  {
+   "id": "f66fa0ab0d",
+   "title": "Концерт Сергея Трофимова",
+   "date": "2027-01-03",
+   "end": null,
+   "time": null,
+   "category": "Концерты и музыка",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://dkproletarka.ru/afisha/sergey-trofimov27/",
+   "also": [],
+   "source": "dkproletarka.ru"
   }
  ]
 }
