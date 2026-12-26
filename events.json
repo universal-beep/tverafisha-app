@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T17:12:17+03:00",
+ "generated_at": "2026-12-26T04:08:40+03:00",
  "window": {
-  "start": "2026-12-25",
-  "end": "2027-01-07"
+  "start": "2026-12-26",
+  "end": "2027-01-08"
  },
  "categories": [
   "Театр",
@@ -24,9 +24,27 @@
  "failed_sources": [],
  "events": [
   {
-   "id": "923f35ec8b",
+   "id": "5b37bc04d7",
+   "title": "Настольный теннис (для всех желающих)",
+   "date": "2026-12-26",
+   "end": null,
+   "time": "08:00",
+   "category": "Спорт",
+   "place": "Спорткомплекс \"Юбилейный\"",
+   "price": "250 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
+   "also": [],
+   "source": "tver.kassir.ru",
+   "venue": "Спорткомплекс \"Юбилейный\"",
+   "address": "Краснофлотская наб., 3, Тверь",
+   "city": null
+  },
+  {
+   "id": "74e0730309",
    "title": "Экскурсия по территории Мемориального комплекса \"Медное\"",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "end": null,
    "time": "09:00",
    "category": "Выставки и экскурсии",
@@ -36,12 +54,15 @@
    "image": null,
    "url": "https://tver.kassir.ru/muzey/ekskursiya-po-territorii-memorialnogo-kompleksa-mednoe",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Мемориальный комплекс \"Медное\"",
+   "address": "Калининский р-н, с. Медное",
+   "city": "Медное"
   },
   {
-   "id": "b6245f3ff9",
+   "id": "6789665f71",
    "title": "Во имя тебя, Родина! Выставка",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -51,12 +72,15 @@
    "image": null,
    "url": "https://tver.kassir.ru/muzey/vo-imya-tebya-rodina-vyistavka",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Тверской областной дом народного творчества",
+   "address": "пл. Святого Благоверного Князя Михаила Тверского, 3, Тверь",
+   "city": null
   },
   {
-   "id": "bd92a1e665",
+   "id": "7bf64481a8",
    "title": "Искусство современной вышивки. Всероссийская выставка",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "end": null,
    "time": "10:00",
    "category": "Выставки и экскурсии",
@@ -66,12 +90,15 @@
    "image": null,
    "url": "https://tver.kassir.ru/muzey/iskusstvo-sovremennoy-vyishivki-vserossiyskaya-vyistavka",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Тверской областной дом народного творчества",
+   "address": "пл. Святого Благоверного Князя Михаила Тверского, 3, Тверь",
+   "city": null
   },
   {
-   "id": "850b06a044",
+   "id": "124eec2431",
    "title": "Физика, которая удивляет",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "end": null,
    "time": "10:00",
    "category": "Детям",
@@ -81,435 +108,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/detyam/fizika-kotoraya-udivlyaet",
    "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "c3bbe4acd7",
-   "title": "Выставка живописи «Русский Нил»",
-   "date": "2026-11-25",
-   "end": "2027-02-14",
-   "time": "11:00",
-   "category": "Выставки и экскурсии",
-   "place": "Старицкий арт-клуб «Под мостом», город Старица, ул. Ленина, д. 1, 2-й этаж",
-   "price": "бесплатно",
-   "description": "Выставка живописи о Волге в арт-клубе «Под мостом» в Старице. Картинам московских художников, писавших с натуры более двадцати лет, соседствуют пейзажи Михаила Абакумова и работы нового поколения.",
-   "image": "https://sun9-47.userapi.com/s/v1/ig2/pcP-PxAf8NXudF8ICoRJ3UhzCV2zcbN6YGDwuHrA7zNilXa3nGkp8ezbO-elCKwP6rXNoU-v_42IPKnxhm7qcNQ1rCHq0w.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x719,1280x852,1440x959,2560x1705&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-208523171_16103",
-   "also": [],
-   "source": "tverbesplatno"
-  },
-  {
-   "id": "d3cb55674f",
-   "title": "Алиса в стране чудес",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "12:30",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2617",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "6086402a2b",
-   "title": "Золушка",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "14:00",
-   "category": "Театр",
-   "place": "Тверской театр кукол",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-teatr-kukol/s1497",
-   "also": [
-    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
-   ],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "5ba3ac292b",
-   "title": "Открытая встреча студии МозгоЛаб",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "17:00",
-   "category": "Лекции и встречи",
-   "place": "Тверь, Ролевой чердак, ул. Медниковская, 55/25, этаж 3",
-   "price": "бесплатно",
-   "description": "Открытая встреча детской студии нейробиологии и психологии «МозгоЛаб» для детей 7–14 лет: родители познакомятся с программой и зададут вопросы. На занятиях дети проводят эксперименты и собственные исследования.",
-   "image": "https://sun9-47.userapi.com/s/v1/ig2/hO7TKE8H5Z1oM8JI0ZFI-h_o44zxAK6atIeuc4A18sHg8a1v2B2Nqg6NwgJKxCVlCTQftbLZq1ClT5CI9iaGildO.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
-   "url": "https://vk.ru/wall-222512655_9474",
-   "also": [],
-   "source": "roleplayloft"
-  },
-  {
-   "id": "c9a36449e3",
-   "title": "Любовь и её подмены. Жажда полноты любви",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "18:00",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Славянский зал",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261225/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "404c55da88",
-   "title": "Настольный теннис (для всех желающих)",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "18:00",
-   "category": "Спорт",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/sport/nastolnyiy-tennis-dlya-vseh-jelayuschih",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "182df9de30",
-   "title": "Марк Леви «Между небом и землёй»",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "18:15",
-   "category": "Лекции и встречи",
-   "place": "Библиотека Горького, Отдел литературы на иностранных языках",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://tverlib.ru/ru/event/2026/20261225-1/",
-   "also": [],
-   "source": "tverlib.ru"
-  },
-  {
-   "id": "f8f9d63e5e",
-   "title": "Бык, осёл и звезда",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "18:30",
-   "category": "Театр",
-   "place": "Тверской ТЮЗ",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://quicktickets.ru/tver-tuz/s2570",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "15edbf4c97",
-   "title": "Массовое катание",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "18:45",
-   "category": "Спорт",
-   "place": "Спорткомплекс \"Юбилейный\"",
-   "price": "250 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/sport/massovoe-katanie-1",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "b47f0e7b1a",
-   "title": "Варвара-краса, длинная коса",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "19:00",
-   "category": "Театр",
-   "place": "Театр Премьер",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://vk.com/wall-17112343_6045",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "fd9cb896d4",
-   "title": "Инклюзивный новогодний бал «Призрак оперы. Танец тысячи огней»",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "19:00",
-   "category": "Танцы",
-   "place": "ДК «Пролетарка»",
-   "price": null,
-   "description": "Инклюзивный новогодний бал в Большом концертном зале ОДК «Пролетарка»: танцевальные номера, ёлка и атмосфера парижского оперного театра, где каждый гость становится участником праздника. Возраст 16+.",
-   "image": null,
-   "url": "https://dkproletarka.ru/afisha/inklyuzivnyy-novogodniy-bal-prizrak-opery-tanets-tysyachi-ogney/",
-   "also": [
-    "https://tverlife.ru/mesta/v-tveri-projdjot-inkljuzivnyj-bal-po-motivam-prizraka-opery/"
-   ],
-   "source": "dkproletarka.ru"
-  },
-  {
-   "id": "e703b6d5a1",
-   "title": "Обсуждаем книгу «Подшофе», Фрэнсис Скотт Фицджеральд",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "19:00",
-   "category": "Мастер-классы",
-   "place": "Рельсы",
-   "price": "300 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://therails.cc/",
-   "also": [],
-   "source": "therails.cc"
-  },
-  {
-   "id": "709ab0e5fe",
-   "title": "Ёлочная игрушка. Мастер-класс",
-   "date": "2026-12-25",
-   "end": null,
-   "time": "19:00",
-   "category": "Мастер-классы",
-   "place": "Котокафе \"Мур-мяу\"",
-   "price": "500 ₽",
-   "description": null,
-   "image": null,
-   "url": "https://tver.kassir.ru/obrazovanie/kotokafe-mur-myau/yolochnaya-igrushka-master-klass_2026-12-25",
-   "also": [],
-   "source": "tver.kassir.ru"
-  },
-  {
-   "id": "5f35579ccf",
-   "title": "8 любящих женщин",
-   "date": "2026-12-25",
-   "end": null,
-   "time": null,
-   "category": "Театр",
-   "place": "Театр Зеркало",
-   "price": null,
-   "description": null,
-   "image": null,
-   "url": "https://vk.com/wall-7408998_4806",
-   "also": [],
-   "source": "teatr-afisha"
-  },
-  {
-   "id": "e6166b64e6",
-   "title": "Выставка К. Э. Путинцева",
-   "date": "2026-11-28",
-   "end": "2027-01-30",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверский краеведческий музей, ул. Советская, 5",
-   "price": null,
-   "description": "Основной выставочный проект Константина Путинцева в Тверском краеведческом музее: акварели и графика, посвящённые духу странствий и открытий.",
-   "image": null,
-   "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "84899bb46d",
-   "title": "Выставка Отличники",
-   "date": "2026-11-28",
-   "end": "2027-03-14",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверской императорский дворец, ул. Советская, 3",
-   "price": null,
-   "description": "Выставка «Отличники» показывает, в частности, этюд Генриха Семирадского «Дорога из Рима в Альбано» с итальянским пейзажем; к экспозиции выпущен каталог и лимитированная коллекция сувениров.",
-   "image": "https://sun9-72.userapi.com/s/v1/ig2/Pf4KTOHjb9arMQdJa8zvYaolEToK16MtfZsjDSiPFfNm_zUl1z1GHToL1VNsmSwtQJUiVWdW58j8sycXT-dA0jCPwPG2Fw.jpg?quality=95&crop=0,0,2560,1850&as=32x23,48x35,72x52,108x78,160x116,240x173,360x260,480x347,540x390,640x462,720x520,1080x780,1280x925,1440x1041,2560x1850&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-35652362_18388",
-   "also": [
-    "https://vk.ru/wall-74350584_22920"
-   ],
-   "source": "tvergallery"
-  },
-  {
-   "id": "2a67e38d89",
-   "title": "Выставка произведений Евгения Карасёва",
-   "date": "2026-12-11",
-   "end": "2027-01-17",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Галерея пейзажа имени Е.И. Зверькова, ул. Пушкинская, 6",
-   "price": null,
-   "description": "Выставка произведений тверского живописца Евгения Карасёва, приуроченная к его 100-летию: пейзажи из собрания семьи художника, выполненные в традициях тверской школы пейзажной живописи.",
-   "image": "https://sun9-52.userapi.com/s/v1/ig2/CP6Iemu5clfIziudpAeDvZCqciszkpofagmylPZBKHWw5SaIGen8raRmISc79xNEf-Q-IN25qPhcJ9JHy8JWdhlHFfV0Tg.jpg?quality=95&crop=0,11,1692,2538&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1692x2538&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-35652362_18379",
-   "also": [
-    "https://tverlife.ru/mesta/v-tveri-otkryvajut-vystavku-zabytogo-genija-pejzazha/"
-   ],
-   "source": "tvergallery"
-  },
-  {
-   "id": "e403ec768e",
-   "title": "Жизнь в красках",
-   "date": "2026-12-02",
-   "end": "2026-12-27",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Библиотека семейного чтения имени П. А. Кропоткина, ул. Фурманова, д. 1, корп. А",
-   "price": "бесплатно",
-   "description": "Выставка живописи участников арт-студии «Мастерская идей»: Северное сияние, рождественские улочки и морские пейзажи, написанные любителями под руководством Николая Дулько и Владимира Туричева.",
-   "image": null,
-   "url": "https://tverlife.ru/mesta/ot-severnogo-sijanija-do-rozhdestvenskih-ulochek-vystavka-kotoraja-raskrasit-dekabr/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "0991586bf8",
-   "title": "Зимний вернисаж",
-   "date": "2026-12-08",
-   "end": "2027-01-12",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музей живописи Валентина Сидорова, Тверь",
-   "price": null,
-   "description": "Выставка пяти авторов во главе с заслуженным художником России Владимиром Абрамовичем: зимние пейзажи, написанные в разных интонациях. Также работы Юрия Девятова, Александры Масловой, Сергея Смирнова и Анны Дробот, 6+.",
-   "image": "https://sun9-83.userapi.com/s/v1/ig2/AuW8dWZjW-Bqz-lgSD5COxqBrCQnuViBhrt1Om1eRNsWGuArr2EkJUG3hVb3bN-iGV-FGA4w4QS4hAwxSFwbMa9I.jpg?quality=95&as=32x25,48x37,72x56,108x84,160x124,240x186,360x279,480x371,540x418,640x495,720x557,1080x836,1280x990,1440x1114,2560x1981&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-221251433_5088",
-   "also": [],
-   "source": "club221251433"
-  },
-  {
-   "id": "e23891d75f",
-   "title": "Искусство современной вышивки",
-   "date": "2026-12-04",
-   "end": "2027-01-16",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музейно-выставочный центр им. Л. Чайкиной, Тверь",
-   "price": null,
-   "description": "Выставка в Музейно-выставочном центре им. Л. Чайкиной: традиционные рушники, этнографические костюмы, ювелирные украшения, авторские панно и портреты.",
-   "image": null,
-   "url": "https://tverlife.ru/mesta/tver-zazhigaet-ot-ajvazovskogo-do-mastera-i-margarity-gid-po-glavnym-sobytijam-vyhodnyh/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "101c0960af",
-   "title": "От Арктики до Антарктики",
-   "date": "2026-11-25",
-   "end": "2027-01-30",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверский краеведческий музей, ул. Советская, 5",
-   "price": null,
-   "description": "Фотовыставка о Русском Севере в Тверском краеведческом музее: снежные поля, северное сияние и сцены быта коренных народов. Авторы — Пак Чжун Гон из Кореи и Константин Путинцев. 0+.",
-   "image": null,
-   "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "4604fb8b2d",
-   "title": "От небес до земных чудес",
-   "date": "2026-12-10",
-   "end": "2027-01-19",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Музей живописи Валентина Сидорова, Тверь",
-   "price": null,
-   "description": "Предрождественская выставка в Музее живописи Валентина Сидорова официально открыта и продлится до Крещения.",
-   "image": "https://sun9-9.userapi.com/s/v1/ig2/84DoV3usQkE19GxmlSxl2RnSZYyyGOjy0F0rbpkcGTa2wb4i8wmXsG_3-Ga9fH9Lw3jETENn1QAP41u4Fgss3eYR.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-221251433_5090",
-   "also": [],
-   "source": "club221251433"
-  },
-  {
-   "id": "eefd1824e0",
-   "title": "От небес до земных чудес",
-   "date": "2026-12-03",
-   "end": "2027-01-20",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Арт-цоколь Музея живописи Валентина Сидорова «На тёплой земле», б-р Радищева, 41",
-   "price": null,
-   "description": "Предпраздничная выставка в Арт-цоколе Музея живописи Валентина Сидорова: объёмные стеклянные витражи Елены Буровой, авторские куклы и живопись Елены Дегтярёвой и Ольги Котенёвой-Пушко.",
-   "image": null,
-   "url": "https://tverlife.ru/mesta/ot-nebes-do-zemnyh-chudes-v-tveri-otkrylas-predprazdnichnaja-vystavka/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "f28305fe1e",
-   "title": "Портрет Стромилова в экспозиции Тверской областной картинной галереи",
-   "date": "2026-12-02",
-   "end": "2027-04-04",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверской императорский дворец, Венециановский зал, ул. Советская, 3",
-   "price": null,
-   "description": "В Венециановском зале показывают «Портрет Стромилова» Лавра Плахова, ученика Венецианова, — образ провинциального помещика, написанный во время работы в усадьбах Вышневолоцкого уезда.",
-   "image": "https://sun9-2.userapi.com/s/v1/ig2/G4PPikuyx2O_o8L6sju7_7u1wR3TEqS4GoylMxUnLQke_7kn8VpfV1wnGKGc3VuUSYwHzANRJRY_6Z8Y-1c1ANC9.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-35652362_18350",
-   "also": [],
-   "source": "tvergallery"
-  },
-  {
-   "id": "0874c1b917",
-   "title": "Ретро-выставка Парижская школа из коллекции Павла Башмакова",
-   "date": "2026-11-28",
-   "end": "2027-02-14",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверской государственный музейно-выставочный центр, ул. Советская, 54",
-   "price": null,
-   "description": "Выставка работ парижских мастеров начала XX века из частной коллекции Павла Башмакова: живопись, иллюстрации и эксперименты с формой и цветом. Экспозиция работает до 14 февраля в Тверском музейно-выставочном центре на улице Советской, 54.",
-   "image": null,
-   "url": "https://vk.ru/wall-227262166_373",
-   "also": [],
-   "source": "tver_side"
-  },
-  {
-   "id": "15a1bf9dad",
-   "title": "Шедевры мастеров Парижской школы",
-   "date": "2026-11-30",
-   "end": "2027-02-14",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "МБУК «Тверской городской музейно-выставочный центр», Большой зал",
-   "price": null,
-   "description": "Выставка более 100 оригинальных работ Дали, Пикассо, Матисса, Шагала и других мастеров Парижской школы, разделённая на шесть тематических разделов. Экспонаты впервые показываются в Твери.",
-   "image": null,
-   "url": "https://tverlife.ru/mesta/v-tveri-vpervye-pokazyvajut-100-originalnyh-shedevrov-parizhskoj-shkoly/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "187e094ff0",
-   "title": "Щелкунчик",
-   "date": "2026-12-18",
-   "end": "2027-01-08",
-   "time": null,
-   "category": "Театр",
-   "place": "Тверской академический театр драмы",
-   "price": null,
-   "description": "Премьера музыкальной сказки «Щелкунчик» по мотивам Э. Т. А. Гофмана в Тверском театре драмы: история Мари и деревянного солдатика, музыка Чайковского, песни и танцы. До спектакля — встреча с Дедом Морозом и Снегурочкой. Возраст 6+.",
-   "image": null,
-   "url": "https://tverlife.ru/afisha/novogodnjaja-skazka-dlja-vsej-semi-shhelkunchik-na-tverskoj-scene/",
-   "also": [],
-   "source": "tverlife.ru"
-  },
-  {
-   "id": "d35b4e1e98",
-   "title": "Юбилейная выставка Евгения Карасёва",
-   "date": "2026-12-11",
-   "end": "2027-01-17",
-   "time": null,
-   "category": "Выставки и экскурсии",
-   "place": "Тверь, ул. Пушкинская, д. 6",
-   "price": null,
-   "description": "Выставка к 100-летию со дня рождения тверского художника Евгения Карасёва: живопись, графические натурные зарисовки и фотохроника мастера пейзажа, любившего родную землю. Открыта до 17 января, 6+.",
-   "image": "https://sun9-46.userapi.com/s/v1/ig2/pAlUekUoAVtsuwDoOJQ7DXeNPVFK3ZrNaXcL3PiTjlhhT56emmiElmhThqXbRz8klqJfqfBypNhvOf_CDN5JZhecrzx7PQ.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
-   "url": "https://vk.ru/wall-223061401_1015",
-   "also": [],
-   "source": "club223061401"
+   "source": "tver.kassir.ru",
+   "venue": "Эксперимент Лэнд",
+   "address": null,
+   "city": null
   },
   {
    "id": "efb45068b0",
@@ -524,7 +126,10 @@
    "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр «Премьер»",
+   "address": null,
+   "city": null
   },
   {
    "id": "91db6e89ea",
@@ -539,7 +144,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/tekstilnaya-brosh-tehnika-i-dekor-master-klass",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Тверской областной дом народного творчества",
+   "address": "пл. Святого Благоверного Князя Михаила Тверского, 3, Тверь",
+   "city": null
   },
   {
    "id": "2e9b4d43f3",
@@ -554,7 +162,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2571",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "c9502da10c",
@@ -569,7 +180,10 @@
    "image": "https://sun9-71.userapi.com/s/v1/ig2/lu4u9w5CvAte1J-NdzqEQSzTc7H3JVccIFwPryZYqmQe8uGsUNEujN7iXAhEt9a_JuRnen_cq0r6OUdwiIsoDnhYojFLaA.jpg?quality=95&crop=0,0,1199,1312&as=32x35,48x53,72x79,108x118,160x175,240x263,360x394,480x525,540x591,640x700,720x788,1080x1182,1199x1312&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-228603899_585",
    "also": [],
-   "source": "lisiedom"
+   "source": "lisiedom",
+   "venue": "Лисий дом",
+   "address": "Головинский переулок, дом 2",
+   "city": null
   },
   {
    "id": "a4435344ab",
@@ -586,7 +200,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "69c1f2cdc6",
@@ -601,7 +218,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261226-1/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "3f1e8574c2",
@@ -616,7 +236,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2668",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, д. 32",
+   "city": null
   },
   {
    "id": "51824f53d2",
@@ -631,7 +254,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/kogda-zazhigayutsya-yelki/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "Дворец творчества детей и молодежи",
+   "address": "ул. Дарвина, д. 3, Тверь",
+   "city": null
   },
   {
    "id": "92b71e5d88",
@@ -646,7 +272,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261226/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "4c8bd4ecd2",
@@ -663,7 +292,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "2fb829ae85",
@@ -678,7 +310,10 @@
    "image": "https://sun9-71.userapi.com/s/v1/ig2/lu4u9w5CvAte1J-NdzqEQSzTc7H3JVccIFwPryZYqmQe8uGsUNEujN7iXAhEt9a_JuRnen_cq0r6OUdwiIsoDnhYojFLaA.jpg?quality=95&crop=0,0,1199,1312&as=32x35,48x53,72x79,108x118,160x175,240x263,360x394,480x525,540x591,640x700,720x788,1080x1182,1199x1312&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-228603899_585",
    "also": [],
-   "source": "lisiedom"
+   "source": "lisiedom",
+   "venue": "Лисий дом",
+   "address": "Головинский переулок, дом 2",
+   "city": null
   },
   {
    "id": "9dc7202b00",
@@ -695,7 +330,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "4c018f1e8c",
@@ -710,7 +348,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/detyam/podklyuchay-novyiy-god-novogodnyaya-programma",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Тверской областной дом народного творчества",
+   "address": "пл. Святого Благоверного Князя Михаила Тверского, 3, Тверь",
+   "city": null
   },
   {
    "id": "7921de9241",
@@ -727,7 +368,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, д. 16",
+   "city": null
   },
   {
    "id": "70969b85e3",
@@ -744,7 +388,10 @@
    "also": [
     "https://vk.ru/wall-212069516_5575"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской камерный театр",
+   "address": null,
+   "city": null
   },
   {
    "id": "db2ff7b794",
@@ -759,7 +406,10 @@
    "image": null,
    "url": "https://tverlife.ru/mesta/spektakl-gde-vy-mozhete-vstretit-sebja-premera-ot-teatra-a-chto-esli-v-tveri/",
    "also": [],
-   "source": "tverlife.ru"
+   "source": "tverlife.ru",
+   "venue": "Библиотека им. А. И. Герцена",
+   "address": "Тверской проспект, 5",
+   "city": null
   },
   {
    "id": "ed38da623e",
@@ -774,7 +424,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/2026/20261226-2/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "7bacfc9563",
@@ -789,7 +442,10 @@
    "image": null,
    "url": "https://therails.cc/",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "97533c725f",
@@ -804,7 +460,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/novogodniy-reys-skazka-pod-oblakami-dopolnitelnaya-obrazovatelnaya-obshcherazvivayushchaya-programma/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "Дворец творчества детей и молодежи",
+   "address": "ул. Дарвина, д. 3, Тверь",
+   "city": null
   },
   {
    "id": "0e09cdbca5",
@@ -819,7 +478,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2577",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, д. 32",
+   "city": null
   },
   {
    "id": "1c0613f4ba",
@@ -837,7 +499,28 @@
     "https://vk.ru/wall-199049864_1727",
     "https://vk.ru/wall-180111694_2547"
    ],
-   "source": "art_cherdak_tver"
+   "source": "art_cherdak_tver",
+   "venue": "Арт-Чердак",
+   "address": "Калинина, 15 стр. 7, Тверь",
+   "city": null
+  },
+  {
+   "id": "008d8c96e7",
+   "title": "Массовое катание",
+   "date": "2026-12-26",
+   "end": null,
+   "time": "18:30",
+   "category": "Спорт",
+   "place": "Спорткомплекс \"Юбилейный\"",
+   "price": "250 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/sport/massovoe-katanie-1",
+   "also": [],
+   "source": "tver.kassir.ru",
+   "venue": "Спорткомплекс \"Юбилейный\"",
+   "address": "Краснофлотская наб., 3, Тверь",
+   "city": null
   },
   {
    "id": "4792c4fbec",
@@ -852,7 +535,10 @@
    "image": "https://sun9-2.userapi.com/s/v1/ig2/Wm-m_inKzMXhi2nUFogIT_Q7vWIzom91M2KcnFlU1__1XIMFkivEmIEhtI1ejlMv3IGHt2Iqh18bC5w7b1N9YTdu.jpg?quality=95&crop=0,0,1920,1080&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1920x1080&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-222512655_9462",
    "also": [],
-   "source": "roleplayloft"
+   "source": "roleplayloft",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "1144886d49",
@@ -867,7 +553,10 @@
    "image": "https://sun9-56.userapi.com/s/v1/ig2/x2xGIEPPtT0euLB2NuNwULjZUHx918NoPifE4XV7pxec3QOAcmlPhJhZVkxMqULQ1IdL3UXZQjWMQTbnT1Dyyeq7.jpg?quality=95&crop=0,0,1024,1280&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1024x1280&from=bu&cs=1024x0",
    "url": "https://vk.ru/wall-212290631_672",
    "also": [],
-   "source": "smena.party"
+   "source": "smena.party",
+   "venue": "Ходят Слухи",
+   "address": "Свободный пер. 3",
+   "city": null
   },
   {
    "id": "23c640601e",
@@ -882,7 +571,122 @@
    "image": null,
    "url": "https://vk.com/wall-7408998_4806",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр Зеркало",
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "e6166b64e6",
+   "title": "Выставка К. Э. Путинцева",
+   "date": "2026-11-28",
+   "end": "2027-01-30",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Тверский краеведческий музей, ул. Советская, 5",
+   "price": null,
+   "description": "Основной выставочный проект Константина Путинцева в Тверском краеведческом музее: акварели и графика, посвящённые духу странствий и открытий.",
+   "image": null,
+   "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
+   "also": [],
+   "source": "tverlife.ru",
+   "venue": "Тверский краеведческий музей",
+   "address": "ул. Советская, 5",
+   "city": null
+  },
+  {
+   "id": "84899bb46d",
+   "title": "Выставка Отличники",
+   "date": "2026-11-28",
+   "end": "2027-03-14",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Тверской императорский дворец, ул. Советская, 3",
+   "price": null,
+   "description": "Выставка «Отличники» показывает, в частности, этюд Генриха Семирадского «Дорога из Рима в Альбано» с итальянским пейзажем; к экспозиции выпущен каталог и лимитированная коллекция сувениров.",
+   "image": "https://sun9-72.userapi.com/s/v1/ig2/Pf4KTOHjb9arMQdJa8zvYaolEToK16MtfZsjDSiPFfNm_zUl1z1GHToL1VNsmSwtQJUiVWdW58j8sycXT-dA0jCPwPG2Fw.jpg?quality=95&crop=0,0,2560,1850&as=32x23,48x35,72x52,108x78,160x116,240x173,360x260,480x347,540x390,640x462,720x520,1080x780,1280x925,1440x1041,2560x1850&from=bu&cs=1080x0",
+   "url": "https://vk.ru/wall-35652362_18388",
+   "also": [
+    "https://vk.ru/wall-74350584_22920"
+   ],
+   "source": "tvergallery",
+   "venue": "Тверской императорский дворец",
+   "address": "ул. Советская, 3",
+   "city": null
+  },
+  {
+   "id": "2a67e38d89",
+   "title": "Выставка произведений Евгения Карасёва",
+   "date": "2026-12-11",
+   "end": "2027-01-17",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Галерея пейзажа имени Е.И. Зверькова, ул. Пушкинская, 6",
+   "price": null,
+   "description": "Выставка произведений тверского живописца Евгения Карасёва, приуроченная к его 100-летию: пейзажи из собрания семьи художника, выполненные в традициях тверской школы пейзажной живописи.",
+   "image": "https://sun9-52.userapi.com/s/v1/ig2/CP6Iemu5clfIziudpAeDvZCqciszkpofagmylPZBKHWw5SaIGen8raRmISc79xNEf-Q-IN25qPhcJ9JHy8JWdhlHFfV0Tg.jpg?quality=95&crop=0,11,1692,2538&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1692x2538&from=bu&cs=1080x0",
+   "url": "https://vk.ru/wall-35652362_18379",
+   "also": [
+    "https://tverlife.ru/mesta/v-tveri-otkryvajut-vystavku-zabytogo-genija-pejzazha/"
+   ],
+   "source": "tvergallery",
+   "venue": "Галерея пейзажа имени Е.И. Зверькова",
+   "address": "ул. Пушкинская, 6",
+   "city": null
+  },
+  {
+   "id": "e403ec768e",
+   "title": "Жизнь в красках",
+   "date": "2026-12-02",
+   "end": "2026-12-27",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Библиотека семейного чтения имени П. А. Кропоткина, ул. Фурманова, д. 1, корп. А",
+   "price": "бесплатно",
+   "description": "Выставка живописи участников арт-студии «Мастерская идей»: Северное сияние, рождественские улочки и морские пейзажи, написанные любителями под руководством Николая Дулько и Владимира Туричева.",
+   "image": null,
+   "url": "https://tverlife.ru/mesta/ot-severnogo-sijanija-do-rozhdestvenskih-ulochek-vystavka-kotoraja-raskrasit-dekabr/",
+   "also": [],
+   "source": "tverlife.ru",
+   "venue": "Библиотека семейного чтения им. П. А. Кропоткина",
+   "address": "ул. Фурманова, д. 1, корп. А",
+   "city": null
+  },
+  {
+   "id": "0991586bf8",
+   "title": "Зимний вернисаж",
+   "date": "2026-12-08",
+   "end": "2027-01-12",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Музей живописи Валентина Сидорова, Тверь",
+   "price": null,
+   "description": "Выставка пяти авторов во главе с заслуженным художником России Владимиром Абрамовичем: зимние пейзажи, написанные в разных интонациях. Также работы Юрия Девятова, Александры Масловой, Сергея Смирнова и Анны Дробот, 6+.",
+   "image": "https://sun9-83.userapi.com/s/v1/ig2/AuW8dWZjW-Bqz-lgSD5COxqBrCQnuViBhrt1Om1eRNsWGuArr2EkJUG3hVb3bN-iGV-FGA4w4QS4hAwxSFwbMa9I.jpg?quality=95&as=32x25,48x37,72x56,108x84,160x124,240x186,360x279,480x371,540x418,640x495,720x557,1080x836,1280x990,1440x1114,2560x1981&from=bu&cs=1080x0",
+   "url": "https://vk.ru/wall-221251433_5088",
+   "also": [],
+   "source": "club221251433",
+   "venue": "Музей живописи В. М. Сидорова",
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "e23891d75f",
+   "title": "Искусство современной вышивки",
+   "date": "2026-12-04",
+   "end": "2027-01-16",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Музейно-выставочный центр им. Л. Чайкиной, Тверь",
+   "price": null,
+   "description": "Выставка в Музейно-выставочном центре им. Л. Чайкиной: традиционные рушники, этнографические костюмы, ювелирные украшения, авторские панно и портреты.",
+   "image": null,
+   "url": "https://tverlife.ru/mesta/tver-zazhigaet-ot-ajvazovskogo-do-mastera-i-margarity-gid-po-glavnym-sobytijam-vyhodnyh/",
+   "also": [],
+   "source": "tverlife.ru",
+   "venue": "Музейно-выставочный центр",
+   "address": null,
+   "city": null
   },
   {
    "id": "84d243f68e",
@@ -897,7 +701,10 @@
    "image": null,
    "url": "https://vk.ru/wall-180111694_2556",
    "also": [],
-   "source": "art_cherdak_tver"
+   "source": "art_cherdak_tver",
+   "venue": "Ролевой чердак",
+   "address": null,
+   "city": null
   },
   {
    "id": "79ba78203c",
@@ -914,7 +721,154 @@
    "also": [
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2614/"
    ],
-   "source": "dkproletarka.ru"
+   "source": "dkproletarka.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
+  },
+  {
+   "id": "101c0960af",
+   "title": "От Арктики до Антарктики",
+   "date": "2026-11-25",
+   "end": "2027-01-30",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Тверский краеведческий музей, ул. Советская, 5",
+   "price": null,
+   "description": "Фотовыставка о Русском Севере в Тверском краеведческом музее: снежные поля, северное сияние и сцены быта коренных народов. Авторы — Пак Чжун Гон из Кореи и Константин Путинцев. 0+.",
+   "image": null,
+   "url": "https://tverlife.ru/mesta/ot-arktiki-do-antarktiki-v-tveri-fotovystavka-o-surovom-i-prekrasnom-severe/",
+   "also": [],
+   "source": "tverlife.ru",
+   "venue": "Тверский краеведческий музей",
+   "address": "ул. Советская, 5",
+   "city": null
+  },
+  {
+   "id": "4604fb8b2d",
+   "title": "От небес до земных чудес",
+   "date": "2026-12-10",
+   "end": "2027-01-19",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Музей живописи Валентина Сидорова, Тверь",
+   "price": null,
+   "description": "Предрождественская выставка в Музее живописи Валентина Сидорова официально открыта и продлится до Крещения.",
+   "image": "https://sun9-9.userapi.com/s/v1/ig2/84DoV3usQkE19GxmlSxl2RnSZYyyGOjy0F0rbpkcGTa2wb4i8wmXsG_3-Ga9fH9Lw3jETENn1QAP41u4Fgss3eYR.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
+   "url": "https://vk.ru/wall-221251433_5090",
+   "also": [],
+   "source": "club221251433",
+   "venue": "Музей живописи В. М. Сидорова",
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "eefd1824e0",
+   "title": "От небес до земных чудес",
+   "date": "2026-12-03",
+   "end": "2027-01-20",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Арт-цоколь Музея живописи Валентина Сидорова «На тёплой земле», б-р Радищева, 41",
+   "price": null,
+   "description": "Предпраздничная выставка в Арт-цоколе Музея живописи Валентина Сидорова: объёмные стеклянные витражи Елены Буровой, авторские куклы и живопись Елены Дегтярёвой и Ольги Котенёвой-Пушко.",
+   "image": null,
+   "url": "https://tverlife.ru/mesta/ot-nebes-do-zemnyh-chudes-v-tveri-otkrylas-predprazdnichnaja-vystavka/",
+   "also": [],
+   "source": "tverlife.ru",
+   "venue": "Музей живописи В. М. Сидорова",
+   "address": "б-р Радищева, 41",
+   "city": null
+  },
+  {
+   "id": "f28305fe1e",
+   "title": "Портрет Стромилова в экспозиции Тверской областной картинной галереи",
+   "date": "2026-12-02",
+   "end": "2027-04-04",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Тверской императорский дворец, Венециановский зал, ул. Советская, 3",
+   "price": null,
+   "description": "В Венециановском зале показывают «Портрет Стромилова» Лавра Плахова, ученика Венецианова, — образ провинциального помещика, написанный во время работы в усадьбах Вышневолоцкого уезда.",
+   "image": "https://sun9-2.userapi.com/s/v1/ig2/G4PPikuyx2O_o8L6sju7_7u1wR3TEqS4GoylMxUnLQke_7kn8VpfV1wnGKGc3VuUSYwHzANRJRY_6Z8Y-1c1ANC9.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960&from=bu&cs=1080x0",
+   "url": "https://vk.ru/wall-35652362_18350",
+   "also": [],
+   "source": "tvergallery",
+   "venue": "Тверской императорский дворец",
+   "address": "Венециановский зал, ул. Советская, 3",
+   "city": null
+  },
+  {
+   "id": "0874c1b917",
+   "title": "Ретро-выставка Парижская школа из коллекции Павла Башмакова",
+   "date": "2026-11-28",
+   "end": "2027-02-14",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Тверской государственный музейно-выставочный центр, ул. Советская, 54",
+   "price": null,
+   "description": "Выставка работ парижских мастеров начала XX века из частной коллекции Павла Башмакова: живопись, иллюстрации и эксперименты с формой и цветом. Экспозиция работает до 14 февраля в Тверском музейно-выставочном центре на улице Советской, 54.",
+   "image": null,
+   "url": "https://vk.ru/wall-227262166_373",
+   "also": [],
+   "source": "tver_side",
+   "venue": "Музейно-выставочный центр",
+   "address": "ул. Советская, 54",
+   "city": null
+  },
+  {
+   "id": "15a1bf9dad",
+   "title": "Шедевры мастеров Парижской школы",
+   "date": "2026-11-30",
+   "end": "2027-02-14",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "МБУК «Тверской городской музейно-выставочный центр», Большой зал",
+   "price": null,
+   "description": "Выставка более 100 оригинальных работ Дали, Пикассо, Матисса, Шагала и других мастеров Парижской школы, разделённая на шесть тематических разделов. Экспонаты впервые показываются в Твери.",
+   "image": null,
+   "url": "https://tverlife.ru/mesta/v-tveri-vpervye-pokazyvajut-100-originalnyh-shedevrov-parizhskoj-shkoly/",
+   "also": [],
+   "source": "tverlife.ru",
+   "venue": "Музейно-выставочный центр",
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "187e094ff0",
+   "title": "Щелкунчик",
+   "date": "2026-12-18",
+   "end": "2027-01-08",
+   "time": null,
+   "category": "Театр",
+   "place": "Тверской академический театр драмы",
+   "price": null,
+   "description": "Премьера музыкальной сказки «Щелкунчик» по мотивам Э. Т. А. Гофмана в Тверском театре драмы: история Мари и деревянного солдатика, музыка Чайковского, песни и танцы. До спектакля — встреча с Дедом Морозом и Снегурочкой. Возраст 6+.",
+   "image": null,
+   "url": "https://tverlife.ru/afisha/novogodnjaja-skazka-dlja-vsej-semi-shhelkunchik-na-tverskoj-scene/",
+   "also": [],
+   "source": "tverlife.ru",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
+  },
+  {
+   "id": "d35b4e1e98",
+   "title": "Юбилейная выставка Евгения Карасёва",
+   "date": "2026-12-11",
+   "end": "2027-01-17",
+   "time": null,
+   "category": "Выставки и экскурсии",
+   "place": "Тверь, ул. Пушкинская, д. 6",
+   "price": null,
+   "description": "Выставка к 100-летию со дня рождения тверского художника Евгения Карасёва: живопись, графические натурные зарисовки и фотохроника мастера пейзажа, любившего родную землю. Открыта до 17 января, 6+.",
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/pAlUekUoAVtsuwDoOJQ7DXeNPVFK3ZrNaXcL3PiTjlhhT56emmiElmhThqXbRz8klqJfqfBypNhvOf_CDN5JZhecrzx7PQ.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
+   "url": "https://vk.ru/wall-223061401_1015",
+   "also": [],
+   "source": "club223061401",
+   "venue": null,
+   "address": "ул. Пушкинская, д. 6",
+   "city": null
   },
   {
    "id": "adcd00dcf3",
@@ -929,7 +883,10 @@
    "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр «Премьер»",
+   "address": null,
+   "city": null
   },
   {
    "id": "f444d046a1",
@@ -944,7 +901,10 @@
    "image": null,
    "url": "https://therails.cc/",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "63a5abed92",
@@ -959,7 +919,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/skazka-modnaya-novogodnyaya/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "МБУ ДЦ \"Мир\"",
+   "address": "ул. Можайского, д.63, Тверь",
+   "city": null
   },
   {
    "id": "155515179e",
@@ -976,7 +939,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "b445c804ba",
@@ -994,7 +960,10 @@
     "https://quicktickets.ru/tver-teatr-dramy/s1253",
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "e216bbbac5",
@@ -1009,7 +978,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/20261227/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "56c81f34b0",
@@ -1024,7 +996,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2625",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, д. 32",
+   "city": null
   },
   {
    "id": "01fa567f61",
@@ -1039,7 +1014,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-06/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "93ea2dbb64",
@@ -1054,7 +1032,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-15/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "ee7c2ea8d0",
@@ -1069,7 +1050,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-13/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "bac4a09763",
@@ -1084,7 +1068,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/kluby/tverskoy-klub-chto-gde-kogda/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "32a97e2edb",
@@ -1099,7 +1086,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-01/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "317d24aca5",
@@ -1114,7 +1104,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202611-10/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "ea33aad062",
@@ -1129,7 +1122,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202712-17/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "2af3dc1009",
@@ -1144,7 +1140,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-07/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "145495fea7",
@@ -1159,7 +1158,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-20/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "33ef7d7199",
@@ -1174,7 +1176,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-02/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "a49e51e03d",
@@ -1189,7 +1194,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-11/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "db814982d3",
@@ -1204,7 +1212,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/kluby/kultura-zdorovesberezheniya/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "6a418238ce",
@@ -1219,7 +1230,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/kluby/tverskoy-klub-pchelovodov/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "8f076f95b5",
@@ -1234,7 +1248,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-04/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "bd863a5e6d",
@@ -1249,7 +1266,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-10/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "d98928867d",
@@ -1266,7 +1286,28 @@
    "also": [
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka2714/"
    ],
-   "source": "dkproletarka.ru"
+   "source": "dkproletarka.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
+  },
+  {
+   "id": "45e2b35f6f",
+   "title": "Новогодние каникулы: читаем всей семьёй",
+   "date": "2026-12-27",
+   "end": null,
+   "time": null,
+   "category": "Лекции и встречи",
+   "place": "Библиотека Горького",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://tverlib.ru/ru/event/vistavki/202612-22/",
+   "also": [],
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "2b5833bfe9",
@@ -1281,7 +1322,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-19/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "921113a234",
@@ -1296,7 +1340,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-08/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "206d15afed",
@@ -1311,7 +1358,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-03/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "c149531239",
@@ -1326,7 +1376,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-12/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "28b6364266",
@@ -1341,7 +1394,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202712-18/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "d0005d58fc",
@@ -1356,7 +1412,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202611-13/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "602007a802",
@@ -1371,7 +1430,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-16/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "62d5240040",
@@ -1386,7 +1448,10 @@
    "image": null,
    "url": "https://tverlib.ru/ru/event/vistavki/202612-05/",
    "also": [],
-   "source": "tverlib.ru"
+   "source": "tverlib.ru",
+   "venue": "Библиотека Горького",
+   "address": "Свободный переулок, 28, Тверь",
+   "city": null
   },
   {
    "id": "9f3f4ec8f3",
@@ -1403,7 +1468,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, д. 16",
+   "city": null
   },
   {
    "id": "938305ca5f",
@@ -1418,7 +1486,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2619",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, д. 32",
+   "city": null
   },
   {
    "id": "4bba5d0b34",
@@ -1435,7 +1506,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "ffdf910d3e",
@@ -1450,7 +1524,10 @@
    "image": null,
    "url": "https://forms.gle/kFLB7U668DTHTWRc8",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "cb5f9f2f69",
@@ -1465,7 +1542,10 @@
    "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр «Премьер»",
+   "address": null,
+   "city": null
   },
   {
    "id": "03433becd2",
@@ -1480,7 +1560,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/samaya-zelenaya-elka-v-turginovo/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "КДЦ \"Тургиново\"",
+   "address": null,
+   "city": null
   },
   {
    "id": "3b0fa5bd7c",
@@ -1495,7 +1578,10 @@
    "image": "https://sun9-38.userapi.com/s/v1/ig2/mf-5GtXKeVsOP3zHoOJ7BF4hIPeoPS4RM8gYkfISq3SXwdoIbQsONfsULbzdk3tWzh6v4oEOM463TLZhHKbMnULVjXmhsg.jpg?quality=95&crop=0,0,2560,1707&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-182307327_9133",
    "also": [],
-   "source": "moibiztvr"
+   "source": "moibiztvr",
+   "venue": "ТЦ «Олимп»",
+   "address": "Тверской проспект, д. 2, 5 этаж",
+   "city": null
   },
   {
    "id": "6b242e0382",
@@ -1510,7 +1596,10 @@
    "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр «Премьер»",
+   "address": null,
+   "city": null
   },
   {
    "id": "d62e52689e",
@@ -1525,7 +1614,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2621",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "f6e1641bdc",
@@ -1542,7 +1634,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "9853d9dbec",
@@ -1559,7 +1654,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "5b98df1803",
@@ -1576,7 +1674,10 @@
    "also": [
     "https://vk.ru/wall-241655552_283"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": "Биг-Бен",
+   "address": "Тверь, ул. Брагина 2",
+   "city": null
   },
   {
    "id": "8f9ce6cc64",
@@ -1591,7 +1692,10 @@
    "image": "https://sun9-66.userapi.com/s/v1/ig2/zaFy_bI67P2uaNmREJ_hXC2KFLYTzDg_3ZJQttdzmydTwSlAHBjpqulpTrpHyGFdZOSK34uBMT3_gRlc-gKhylMbC8ClNw.jpg?quality=95&as=32x45,48x68,72x101,108x152,160x225,240x338,360x507,480x676,540x761,640x902,720x1015,1080x1522,1280x1804,1420x2001&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-211140867_5475",
    "also": [],
-   "source": "dom36tver"
+   "source": "dom36tver",
+   "venue": "Дом 36",
+   "address": "ул. Советская, 36",
+   "city": null
   },
   {
    "id": "29a21f353f",
@@ -1606,7 +1710,10 @@
    "image": null,
    "url": "https://vk.com/wall-17112343_6045",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр «Премьер»",
+   "address": null,
+   "city": null
   },
   {
    "id": "83ce7c6df6",
@@ -1623,7 +1730,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "3ac2eb9d77",
@@ -1638,7 +1748,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2623",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "153a439a50",
@@ -1655,7 +1768,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "eee919440d",
@@ -1672,7 +1788,10 @@
    "also": [
     "https://vk.ru/wall-208523171_16194"
    ],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "bc514c8adb",
@@ -1687,7 +1806,10 @@
    "image": "https://sun9-68.userapi.com/s/v1/ig2/Abdt597FE5e9DZY8xTZcZK107eUj6WOVtl6bWv_PepK4cqlz2_1r8bMG8yEoVHseM_Za983JK58Tz8GeILkYTkZ2gez6xg.jpg?quality=95&as=32x21,48x31,72x47,108x70,160x104,240x155,360x233,480x311,540x350,640x414,720x466,1080x699,1280x829,1440x933,2560x1658&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-22098014_15738",
    "also": [],
-   "source": "tvermuzeum"
+   "source": "tvermuzeum",
+   "venue": "Детский музейный центр Тверского краеведческого музея",
+   "address": "ул. Советская, 3А",
+   "city": null
   },
   {
    "id": "f412f9fce1",
@@ -1704,7 +1826,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "5460080028",
@@ -1719,7 +1844,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2626",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "55fbbe811f",
@@ -1736,7 +1864,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "31e8a89aa4",
@@ -1753,7 +1884,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "4046288659",
@@ -1770,7 +1904,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "972585a635",
@@ -1787,7 +1924,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "60f8ff89d3",
@@ -1802,7 +1942,10 @@
    "image": null,
    "url": "https://lectory2.ru/",
    "also": [],
-   "source": "lectory2.ru"
+   "source": "lectory2.ru",
+   "venue": null,
+   "address": null,
+   "city": "Старица"
   },
   {
    "id": "b52621e93b",
@@ -1819,7 +1962,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "9cd8d0c956",
@@ -1836,7 +1982,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "43d1c7dafb",
@@ -1853,7 +2002,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "2e4f00b344",
@@ -1868,7 +2020,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2572",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "98094b4308",
@@ -1883,7 +2038,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/komediya-blizkie-lyudi/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "28c87d1c37",
@@ -1898,7 +2056,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "48516b3df6",
@@ -1915,7 +2076,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "ebc1548e0c",
@@ -1932,7 +2096,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "03a5eae303",
@@ -1947,7 +2114,10 @@
    "image": null,
    "url": "https://lectory2.ru/",
    "also": [],
-   "source": "lectory2.ru"
+   "source": "lectory2.ru",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "2f7ca31f73",
@@ -1962,7 +2132,10 @@
    "image": null,
    "url": "https://therails.cc/",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "472da954c3",
@@ -1977,7 +2150,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2573",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "1dcfbb036c",
@@ -1994,7 +2170,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "a0ce38cd6f",
@@ -2011,7 +2190,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "02a7d702b2",
@@ -2029,7 +2211,10 @@
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka311/",
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka314/"
    ],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "d00db514e2",
@@ -2044,7 +2229,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "219fe3b784",
@@ -2059,7 +2247,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "34d7534108",
@@ -2074,7 +2265,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2578",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "507dcf86dc",
@@ -2089,7 +2283,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/lena-vasilyok",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "МУК Городской Дом культуры г. Ржева",
+   "address": null,
+   "city": "Ржев"
   },
   {
    "id": "2e31cbd624",
@@ -2102,11 +2299,12 @@
    "price": "1200 ₽",
    "description": null,
    "image": null,
-   "url": "https://tver.kassir.ru/koncert/mirovyie-shedevryi-na-12-saksofonah--bolshoy-ansambl-saksofonov-novo-12",
-   "also": [
-    "https://tver.kassir.ru/koncert/mirovyie-shedevryi-na-12-saksofonah--bolshoy-ansambl-saksofonov-novo-12#4662678"
-   ],
-   "source": "tver.kassir.ru"
+   "url": "https://tver.kassir.ru/koncert/mirovyie-shedevryi-na-12-saksofonah--bolshoy-ansambl-saksofonov-novo-12#4662678",
+   "also": [],
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Химволокно»",
+   "address": "пл. Гагарина, 1, Тверь",
+   "city": null
   },
   {
    "id": "ca54fdbc55",
@@ -2121,7 +2319,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1265",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "fa4db5d75f",
@@ -2136,7 +2337,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/sergey-trofimov-31",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "84d0cc9c85",
@@ -2151,7 +2355,10 @@
    "image": "https://sun9-83.userapi.com/s/v1/ig2/g1w_2X_duTXEbQHpRYVihMq9h_FHFEQOgyW2VwH8PDusndiB0ozQZr4n9_1JqaTStmjKlE3k5lFb5EEpzNY7uzHI.jpg?quality=95&as=32x45,48x68,72x102,108x153,160x226,240x340,360x509,480x679,540x764,640x906,720x1019,1080x1528,1280x1811,1440x2038,1809x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-39235780_6438",
    "also": [],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": "Бар Все свои",
+   "address": "Тверь, Коминтерна 77Б",
+   "city": null
   },
   {
    "id": "406aaa7151",
@@ -2166,7 +2373,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/sergey-trofimov-03.01.27/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "300f711f0c",
@@ -2181,7 +2391,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/operetta-mister-iks/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "d0bae38802",
@@ -2196,7 +2409,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/shou-mimino-v-restorane-tbilisi/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "Ресторан \"Тбилиси\"",
+   "address": "ул. Трехсвятская, д. 22, Тверь",
+   "city": null
   },
   {
    "id": "ab5c0d2581",
@@ -2211,7 +2427,10 @@
    "image": null,
    "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
    "also": [],
-   "source": "tverlife.ru"
+   "source": "tverlife.ru",
+   "venue": "Тверский театр юного зрителя",
+   "address": null,
+   "city": null
   },
   {
    "id": "f66fa0ab0d",
@@ -2226,7 +2445,10 @@
    "image": null,
    "url": "https://dkproletarka.ru/afisha/sergey-trofimov27/",
    "also": [],
-   "source": "dkproletarka.ru"
+   "source": "dkproletarka.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "24815ec45f",
@@ -2241,7 +2463,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "065a62e5a1",
@@ -2258,7 +2483,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "0b69cdb811",
@@ -2275,7 +2503,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "307570e197",
@@ -2290,7 +2521,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/teatr/tayna-propavshey-iskryi-spektakl",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Центр культуры и досуга",
+   "address": "Первомайская ул., 7, Лихославль, Тверская обл.",
+   "city": "Лихославль"
   },
   {
    "id": "6c0ac9d746",
@@ -2305,7 +2539,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/detyam/tayna-semi-deda-moroza",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Спорткомплекс \"Юбилейный\"",
+   "address": "Краснофлотская наб., 3, Тверь",
+   "city": null
   },
   {
    "id": "6d3ee2c143",
@@ -2320,7 +2557,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-dk-himvolokno/e113",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр «Париж»",
+   "address": "пл. Гагарина, д. 1",
+   "city": null
   },
   {
    "id": "1048732b41",
@@ -2337,7 +2577,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "ed1413ed2a",
@@ -2352,7 +2595,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "1e89e2fc67",
@@ -2367,7 +2613,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "0363c8a461",
@@ -2384,7 +2633,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "22d0b3d43e",
@@ -2399,7 +2651,10 @@
    "image": null,
    "url": "https://therails.cc/",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "ca8e6fa186",
@@ -2414,7 +2669,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/gruppa-sg-vse-hityi-gruppyi-sektor-gaza",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "e7ca6ddec9",
@@ -2429,7 +2687,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1266",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "a9edce0628",
@@ -2444,7 +2705,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/skazka-na-ldu-tayna-semi-deda-moroza/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "СК \"Юбилейный\"",
+   "address": null,
+   "city": null
   },
   {
    "id": "3fa0da8f9d",
@@ -2459,7 +2723,10 @@
    "image": "https://sun9-83.userapi.com/s/v1/ig2/g1w_2X_duTXEbQHpRYVihMq9h_FHFEQOgyW2VwH8PDusndiB0ozQZr4n9_1JqaTStmjKlE3k5lFb5EEpzNY7uzHI.jpg?quality=95&as=32x45,48x68,72x102,108x153,160x226,240x340,360x509,480x679,540x764,640x906,720x1019,1080x1528,1280x1811,1440x2038,1809x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-39235780_6438",
    "also": [],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": "Бар Все свои",
+   "address": "Тверь, Коминтерна 77Б",
+   "city": null
   },
   {
    "id": "ac811d462f",
@@ -2474,7 +2741,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/gruppa-sg-sektor-gaza/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "6239622842",
@@ -2489,7 +2759,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/yuriy-loza/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "ac0bad532b",
@@ -2506,7 +2779,10 @@
    "also": [
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka414/"
    ],
-   "source": "dkproletarka.ru"
+   "source": "dkproletarka.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "047ba66d30",
@@ -2521,7 +2797,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "56e7aa29d8",
@@ -2538,7 +2817,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "8030c5780c",
@@ -2553,7 +2835,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/detyam/malenkiy-prints-na-ldu-aleksey-yagudin",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Спорткомплекс \"Юбилейный\"",
+   "address": "Краснофлотская наб., 3, Тверь",
+   "city": null
   },
   {
    "id": "6dcbf53a62",
@@ -2570,7 +2855,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "f38ef3c3f9",
@@ -2585,7 +2873,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/rojdestvenskaya-otkryitka-master-klass-po-jivopisi",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Тверской областной дом народного творчества",
+   "address": "пл. Святого Благоверного Князя Михаила Тверского, 3, Тверь",
+   "city": null
   },
   {
    "id": "fa43880140",
@@ -2602,7 +2893,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "1bd63207a9",
@@ -2619,7 +2913,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "4e5a360e53",
@@ -2634,7 +2931,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "18a6725912",
@@ -2649,7 +2949,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/ledovoe-shou-malenkiy-prints/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "СК \"Юбилейный\"",
+   "address": null,
+   "city": null
   },
   {
    "id": "8726b02e02",
@@ -2664,7 +2967,28 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "0be469c724",
+   "title": "Вечер коллективного прослушивания Super Spatial х KURS Radio",
+   "date": "2027-01-05",
+   "end": null,
+   "time": "17:00",
+   "category": "Концерты и музыка",
+   "place": "Рельсы",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "3b75bd0cc5",
@@ -2679,7 +3003,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/teatr/silva-novogodnyaya-operetta",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "3425d9f24f",
@@ -2694,7 +3021,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/mujskoy-hor-danilova-monastyirya-1",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Тверской театр юного зрителя",
+   "address": null,
+   "city": null
   },
   {
    "id": "1e47a37500",
@@ -2709,7 +3039,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1267",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "0752c6a54f",
@@ -2724,7 +3057,10 @@
    "image": "https://sun9-83.userapi.com/s/v1/ig2/g1w_2X_duTXEbQHpRYVihMq9h_FHFEQOgyW2VwH8PDusndiB0ozQZr4n9_1JqaTStmjKlE3k5lFb5EEpzNY7uzHI.jpg?quality=95&as=32x45,48x68,72x102,108x153,160x226,240x340,360x509,480x679,540x764,640x906,720x1019,1080x1528,1280x1811,1440x2038,1809x2560&from=bu&cs=1080x0",
    "url": "https://vk.ru/wall-39235780_6438",
    "also": [],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": "Бар Все свои",
+   "address": "Тверь, Коминтерна 77Б",
+   "city": null
   },
   {
    "id": "408b0f5380",
@@ -2739,7 +3075,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/silva/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "dfecbda10c",
@@ -2754,7 +3093,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/khor-danilova-monastyrya-lyubo-brattsy-lyubo-/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "36aea7707a",
@@ -2771,7 +3113,10 @@
    "also": [
     "https://dkproletarka.ru/afisha/novogodnee-predstavlenie-samaya-zelyenaya-yelka514/"
    ],
-   "source": "dkproletarka.ru"
+   "source": "dkproletarka.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "aec0db16e8",
@@ -2786,7 +3131,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "8481061504",
@@ -2801,7 +3149,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/zimniy-peyzaj-master-klass",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Лихославльская детская школа искусств",
+   "address": null,
+   "city": "Лихославль"
   },
   {
    "id": "5335df40bf",
@@ -2816,7 +3167,10 @@
    "image": null,
    "url": "https://therails.cc/",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "b4fdd411b8",
@@ -2833,7 +3187,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "ca094bde26",
@@ -2848,7 +3205,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/obrazovanie/rojdestvenskiy-podsvechnik-master-klass-rospisi-po-steklu",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Тверской областной дом народного творчества",
+   "address": "пл. Святого Благоверного Князя Михаила Тверского, 3, Тверь",
+   "city": null
   },
   {
    "id": "4cbd8cb024",
@@ -2863,7 +3223,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/rojdestvo--tv-teatralizovannyiy-kontsert",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Калашниковский дом культуры, Филиал МБУК ЦКиД",
+   "address": null,
+   "city": null
   },
   {
    "id": "8758d1e92f",
@@ -2880,7 +3243,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "145e298ca0",
@@ -2897,7 +3263,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "bed8133f9a",
@@ -2912,7 +3281,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "360e144337",
@@ -2927,7 +3299,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2634",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "1300ee32c7",
@@ -2942,7 +3317,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/blagodaryu-tebya-lyubov-moya-kontsert",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "Центр культуры и досуга",
+   "address": "Первомайская ул., 7, Лихославль, Тверская обл.",
+   "city": "Лихославль"
   },
   {
    "id": "77fac2e29b",
@@ -2957,7 +3335,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "536ac77262",
@@ -2972,7 +3353,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2574",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "f176b20a0b",
@@ -2987,7 +3371,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/vyacheslav-malejik-4",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "77caec9425",
@@ -3002,7 +3389,10 @@
    "image": null,
    "url": "https://therails.cc/",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "3093d4a266",
@@ -3017,7 +3407,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-teatr-dramy/s1268",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "5149f62cde",
@@ -3034,7 +3427,10 @@
    "also": [
     "https://dkproletarka.ru/afisha/vyacheslav-malezhik/"
    ],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "c13e1c96ce",
@@ -3049,7 +3445,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/vechera-na-khutore-bliz-dikanki-2027/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "8c5df2d47f",
@@ -3064,7 +3463,10 @@
    "image": null,
    "url": "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/",
    "also": [],
-   "source": "tverlife.ru"
+   "source": "tverlife.ru",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "95c0cd991a",
@@ -3079,7 +3481,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "8b15dc88f0",
@@ -3094,7 +3499,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2575",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "f0222fc1be",
@@ -3111,7 +3519,10 @@
    "also": [
     "https://vk.ru/wall-201943527_10341"
    ],
-   "source": "openmictver"
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "a4695b72f3",
@@ -3126,7 +3537,10 @@
    "image": null,
    "url": "https://therails.cc/",
    "also": [],
-   "source": "therails.cc"
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
   },
   {
    "id": "75659d1482",
@@ -3143,7 +3557,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
   },
   {
    "id": "b7e6b0c923",
@@ -3158,7 +3575,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "d6c98f00e9",
@@ -3173,7 +3593,10 @@
    "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
    "url": "https://vk.ru/wall-143339633_3065",
    "also": [],
-   "source": "club143339633"
+   "source": "club143339633",
+   "venue": "Морозовский городок",
+   "address": null,
+   "city": null
   },
   {
    "id": "aa3f5da65a",
@@ -3188,7 +3611,10 @@
    "image": null,
    "url": "https://quicktickets.ru/tver-tuz/s2579",
    "also": [],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
   },
   {
    "id": "8d0f0cfe88",
@@ -3198,12 +3624,15 @@
    "time": "18:00",
    "category": "Концерты и музыка",
    "place": "ДК Металлист",
-   "price": "6000 ₽",
+   "price": "5000 ₽",
    "description": null,
    "image": null,
    "url": "https://tver.kassir.ru/koncert/vladimir-kuzmin",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "53cc146052",
@@ -3220,7 +3649,10 @@
    "also": [
     "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
    ],
-   "source": "teatr-afisha"
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
   },
   {
    "id": "ab30b8682b",
@@ -3235,7 +3667,10 @@
    "image": null,
    "url": "https://tver.kassir.ru/koncert/orkestr-polya-moria-zolotaya-kollektsiya-iz-repertuara",
    "also": [],
-   "source": "tver.kassir.ru"
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "d760991bf3",
@@ -3250,7 +3685,10 @@
    "image": null,
    "url": "https://lectory2.ru/",
    "also": [],
-   "source": "lectory2.ru"
+   "source": "lectory2.ru",
+   "venue": null,
+   "address": null,
+   "city": null
   },
   {
    "id": "b4d3d1a231",
@@ -3265,7 +3703,10 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/vladimir-kuzmin/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
   },
   {
    "id": "880d880fc4",
@@ -3282,7 +3723,10 @@
    "also": [
     "https://dkproletarka.ru/afisha/orkestr-polya-moria-zolotaya-kollektsiya-iz-repertuara/"
    ],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   },
   {
    "id": "63cf73e3e3",
@@ -3297,7 +3741,342 @@
    "image": null,
    "url": "https://www.koncerttver.ru/afisha/rozhdestvenskiy-gala-uzhin/",
    "also": [],
-   "source": "koncerttver.ru"
+   "source": "koncerttver.ru",
+   "venue": "Ресторан \"PINOT GRIGIO\"",
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "af6688723f",
+   "title": "Текстильные истории",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "11:00",
+   "category": "Мастер-классы",
+   "place": null,
+   "price": "1500 руб.",
+   "description": null,
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
+   "url": "https://vk.ru/wall-143339633_3065",
+   "also": [],
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "c3d224ebc8",
+   "title": "Щелкунчик",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "11:00",
+   "category": "Театр",
+   "place": "Тверской академический театр драмы",
+   "price": null,
+   "description": "Музыкальная сказка по мотивам Чайковского: Мари и деревянный солдатик вступают в битву с армией Мышиного Короля. Идёт 1 час 15 минут без антракта, перед началом — интермедия у ёлки.",
+   "image": null,
+   "url": "https://quicktickets.ru/tver-teatr-dramy/s1264",
+   "also": [
+    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
+   ],
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
+  },
+  {
+   "id": "90ffd58acd",
+   "title": "Бык, осёл и звезда",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "12:00",
+   "category": "Театр",
+   "place": "Тверской ТЮЗ",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-tuz/s2576",
+   "also": [],
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
+  },
+  {
+   "id": "d9ce718c02",
+   "title": "Вышитая пуговица: мастер-класс",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "12:00",
+   "category": "Мастер-классы",
+   "place": "Тверской областной дом народного творчества",
+   "price": "400 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/obrazovanie/vyishitaya-pugovitsa-master-klass",
+   "also": [],
+   "source": "tver.kassir.ru",
+   "venue": "Тверской областной дом народного творчества",
+   "address": "пл. Святого Благоверного Князя Михаила Тверского, 3, Тверь",
+   "city": null
+  },
+  {
+   "id": "195af3223f",
+   "title": "Летающие скульптуры. Семейный мастер-класс от КУСТ",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "12:00",
+   "category": "Прочее",
+   "place": "Рельсы",
+   "price": "1200 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
+  },
+  {
+   "id": "a497beeddd",
+   "title": "Московская премьера Новогодней сказки \"Снежная королева \" от режиссёра Московского театра Н. Сац В. Меркулова",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "12:00",
+   "category": "Театр",
+   "place": "ДК Металлист",
+   "price": "1000 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/teatr/snejnaya-koroleva",
+   "also": [],
+   "source": "tver.kassir.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
+  },
+  {
+   "id": "1fe274976c",
+   "title": "Новогодняя экскурсия от Тётошной",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "12:00",
+   "category": "Выставки и экскурсии",
+   "place": null,
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://vk.ru/wall-201943527_10344",
+   "also": [
+    "https://vk.ru/wall-201943527_10341"
+   ],
+   "source": "openmictver",
+   "venue": null,
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "b32f11d018",
+   "title": "Золушка",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "14:00",
+   "category": "Театр",
+   "place": "Тверской театр кукол",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-teatr-kukol/s1499",
+   "also": [
+    "https://tverlife.ru/sobytija/zimnjaja-skazka-ozhivjot-na-scenah-tveri/"
+   ],
+   "source": "teatr-afisha",
+   "venue": "Театр кукол",
+   "address": "пр-кт Победы, 9, Тверь",
+   "city": null
+  },
+  {
+   "id": "3baea51aed",
+   "title": "Лекция дегустация: Новый год в кофейной чашке",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "15:00",
+   "category": "Лекции и встречи",
+   "place": "Рельсы",
+   "price": "1500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://therails.cc/",
+   "also": [],
+   "source": "therails.cc",
+   "venue": "Рельсы",
+   "address": "ул. Трёхсвятская, 18А, Тверь",
+   "city": null
+  },
+  {
+   "id": "89d9aeec53",
+   "title": "Морозный закат. Мастер-класс",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "15:00",
+   "category": "Детям",
+   "place": "Лихославльская детская школа искусств",
+   "price": "950 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/obrazovanie/moroznyiy-zakat-master-klass",
+   "also": [],
+   "source": "tver.kassir.ru",
+   "venue": "Лихославльская детская школа искусств",
+   "address": null,
+   "city": "Лихославль"
+  },
+  {
+   "id": "de90ba5237",
+   "title": "Московская премьера Новогодней сказки СНЕЖНАЯ КОРОЛЕВА от режиссёра Московского театра Н. Сац В. Меркулова",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "15:00",
+   "category": "Детям",
+   "place": "ДК \"Металлист\"",
+   "price": "от 1000 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/moskovskaya-premera-novogodney-skazki-snezhnaya-koroleva-ot-rezhissyera-moskovskogo-teatra-n-sats-v-/",
+   "also": [],
+   "source": "koncerttver.ru",
+   "venue": "ДК «Металлист»",
+   "address": "Петербургское ш., 39, Тверь",
+   "city": null
+  },
+  {
+   "id": "498638bf13",
+   "title": "Текстильные истории",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "16:00",
+   "category": "Мастер-классы",
+   "place": null,
+   "price": "1500 руб.",
+   "description": null,
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
+   "url": "https://vk.ru/wall-143339633_3065",
+   "also": [],
+   "source": "club143339633",
+   "venue": null,
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "9b2b8cfe5a",
+   "title": "Святочный вечерок в Морозовском городке",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "16:30",
+   "category": "Прочее",
+   "place": "Морозовский городок",
+   "price": "2900 руб. за 1 человека",
+   "description": null,
+   "image": "https://sun9-46.userapi.com/s/v1/ig2/ueKVa9SCi5HxCc3l26hhBdkzgvCyZwmbG0oI227pSPDTlH8c0cJwjIZUaCbQonQC65zOsz63ywhru-r1WiUr1G25.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x321,360x481,480x642,540x722,640x855,720x962,808x1080&from=bu&cs=808x0",
+   "url": "https://vk.ru/wall-143339633_3065",
+   "also": [],
+   "source": "club143339633",
+   "venue": "Морозовский городок",
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "809eced347",
+   "title": "Пигмалион",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "17:00",
+   "category": "Театр",
+   "place": "Тверской ТЮЗ",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-tuz/s2580",
+   "also": [],
+   "source": "teatr-afisha",
+   "venue": "Тверской ТЮЗ",
+   "address": "ул. Советская, 32, Тверь",
+   "city": null
+  },
+  {
+   "id": "76cbb752b2",
+   "title": "Русское вино",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "18:00",
+   "category": "Лекции и встречи",
+   "place": "Тверь",
+   "price": "2600 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://lectory2.ru/",
+   "also": [],
+   "source": "lectory2.ru",
+   "venue": null,
+   "address": null,
+   "city": null
+  },
+  {
+   "id": "fe62f9aefc",
+   "title": "Снежный бал",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "18:00",
+   "category": "Прочее",
+   "place": "ДК «Пролетарка»",
+   "price": "500 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://www.koncerttver.ru/afisha/snezhnyy-bal/",
+   "also": [
+    "https://dkproletarka.ru/afisha/snezhnyy-bal27/"
+   ],
+   "source": "koncerttver.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
+  },
+  {
+   "id": "1534e7fb3a",
+   "title": "Аргентинские страсти",
+   "date": "2027-01-08",
+   "end": null,
+   "time": "18:30",
+   "category": "Театр",
+   "place": "Тверской академический театр драмы",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://quicktickets.ru/tver-teatr-dramy/s1269",
+   "also": [],
+   "source": "teatr-afisha",
+   "venue": "Театр драмы",
+   "address": "ул. Советская, 16, Тверь",
+   "city": null
+  },
+  {
+   "id": "a03ec449e0",
+   "title": "Новогодний концерт Народного ансамбля этнической музыки «Ашель»",
+   "date": "2027-01-08",
+   "end": null,
+   "time": null,
+   "category": "Концерты и музыка",
+   "place": "ДК «Пролетарка»",
+   "price": null,
+   "description": null,
+   "image": null,
+   "url": "https://dkproletarka.ru/afisha/novogodniy-kontsert-narodnogo-ansamblya-etnicheskoy-muzyki-ashel/",
+   "also": [],
+   "source": "dkproletarka.ru",
+   "venue": "ДК «Пролетарка»",
+   "address": "пр-кт Калинина, 20, Тверь",
+   "city": null
   }
  ]
 }

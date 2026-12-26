@@ -45,11 +45,11 @@
     return /бесплат|вход\s+свобод|(^|\s)0\s*(?:₽|руб|р\.)/.test(p);
   }
 
-  /** Поиск по названию и площадке (без учёта регистра); пустой запрос пропускает всё. */
+  /** Поиск по названию, площадке и адресу (без учёта регистра); пустой запрос пропускает всё. */
   function matchQuery(ev, q) {
     q = (q || '').trim().toLowerCase();
     if (!q) return true;
-    return (ev.title + ' ' + (ev.place || '')).toLowerCase().indexOf(q) >= 0;
+    return (ev.title + ' ' + (ev.place || '') + ' ' + (ev.address || '')).toLowerCase().indexOf(q) >= 0;
   }
 
   /** Подпись цены для карточки: бесплатные подсвечиваем словом. */
@@ -81,25 +81,32 @@
   }
   function byEnd(a, b) { return a.end.localeCompare(b.end) || a.title.localeCompare(b.title, 'ru'); }
 
-  /** События диапазона с фильтром по направлениям и опциями { free, q, fav, favs }.
-   *  Счётчики считаются БЕЗ фильтра по направлениям (но с учётом опций),
-   *  чтобы на чипах было видно, сколько событий в каждом направлении. */
+  /** События диапазона с фильтром по направлениям и опциями
+   *  { free, q, fav, favs, place, region }.
+   *  place — площадка («Где»), region=true показывает и события области (по умолчанию только Тверь).
+   *  Счётчики направлений считаются БЕЗ фильтра по направлениям, счётчики площадок — БЕЗ фильтра
+   *  по месту (но с учётом направлений), чтобы на чипах было видно, сколько событий в каждом. */
   function select(events, range, categories, opts) {
     opts = opts || {};
     var from = range[0], to = range[1];
     var chosen = new Set(categories || []);
     var inR = events.filter(function (e) { return inRange(e, from, to); })
+      .filter(function (e) { return opts.region || !e.city; })          // не-Тверь прячем по умолчанию
       .filter(function (e) { return !opts.free || isFree(e); })
       .filter(function (e) { return !opts.fav || (opts.favs || []).indexOf(e.id) >= 0; })
       .filter(function (e) { return matchQuery(e, opts.q); });
     var counts = {};
     inR.forEach(function (e) { counts[e.category] = (counts[e.category] || 0) + 1; });
-    var filtered = chosen.size ? inR.filter(function (e) { return chosen.has(e.category); }) : inR;
+    var inCats = chosen.size ? inR.filter(function (e) { return chosen.has(e.category); }) : inR;
+    var venueCounts = {};
+    inCats.forEach(function (e) { if (e.venue) venueCounts[e.venue] = (venueCounts[e.venue] || 0) + 1; });
+    var filtered = opts.place ? inCats.filter(function (e) { return e.venue === opts.place; }) : inCats;
     return {
       regular: filtered.filter(function (e) { return !isRunning(e, from) && !isSeries(e); }).sort(byStart),
       series: filtered.filter(function (e) { return !isRunning(e, from) && isSeries(e); }).sort(byStart),
       running: filtered.filter(function (e) { return isRunning(e, from); }).sort(byEnd),
       counts: counts,
+      venueCounts: venueCounts,
       total: filtered.length
     };
   }
