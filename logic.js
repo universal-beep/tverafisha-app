@@ -142,6 +142,18 @@
     return d >= today && d <= addDays(today, 13) ? d : null;
   }
 
+  /** Какой таб выделить, когда выбран конкретный день (режим ?d=day). */
+  function tabForDay(day, today) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day || '')) return 'today';
+    if (day === today) return 'today';
+    if (day === addDays(today, 1)) return 'tomorrow';
+    var wk = rangeFor('weekend', today);
+    if (day >= wk[0] && day <= wk[1]) return 'weekend';
+    var w = rangeFor('week', today);
+    if (day >= w[0] && day <= w[1]) return 'week';
+    return 'all';
+  }
+
   /** Дни окна афиши для полосы выбора дня. */
   function dayList(today, n) {
     var out = [];
@@ -165,7 +177,7 @@
 
   return { RANGES: RANGES, moscowToday: moscowToday, addDays: addDays, rangeFor: rangeFor, select: select,
            groupByDate: groupByDate, dayLabel: dayLabel, parseParams: parseParams, toggleCategory: toggleCategory,
-           timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay,
+           timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay, tabForDay: tabForDay,
            isFree: isFree, matchQuery: matchQuery, priceLabel: priceLabel, toggleFav: toggleFav,
            excerpt: excerpt };
 });
