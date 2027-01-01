@@ -8,6 +8,7 @@
   var RANGES = ['today', 'tomorrow', 'weekend', 'week', 'all', 'day'];
   var MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
   var WEEKDAYS = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
+  var WEEKDAYS_FULL = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
 
   function parseISO(s) { var p = s.split('-').map(Number); return new Date(Date.UTC(p[0], p[1] - 1, p[2])); }
   function toISO(d) { return d.toISOString().slice(0, 10); }
@@ -128,6 +129,25 @@
     return WEEKDAYS[d.getUTCDay()] + ', ' + d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()];
   }
 
+  /** Понятный заголовок дня: «Сегодня, 2 января», «Завтра, 3 января», «Суббота, 9 января». */
+  function fullDay(iso, today) {
+    var d = parseISO(iso);
+    var base = d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()];
+    if (iso === today) return 'Сегодня, ' + base;
+    if (iso === addDays(today, 1)) return 'Завтра, ' + base;
+    return WEEKDAYS_FULL[d.getUTCDay()] + ', ' + base;
+  }
+
+  /** Заголовок выбранного периода: один день — fullDay, диапазон — «2–8 января». */
+  function rangeTitle(range, today) {
+    if (range[0] === range[1]) return fullDay(range[0], today);
+    var a = parseISO(range[0]), b = parseISO(range[1]);
+    if (a.getUTCMonth() === b.getUTCMonth()) {
+      return a.getUTCDate() + '–' + b.getUTCDate() + ' ' + MONTHS[a.getUTCMonth()];
+    }
+    return a.getUTCDate() + ' ' + MONTHS[a.getUTCMonth()] + ' – ' + b.getUTCDate() + ' ' + MONTHS[b.getUTCMonth()];
+  }
+
   function parseParams(search) {
     var m = /[?&]d=([^&#]*)/.exec(search || '');
     var name = m ? decodeURIComponent(m[1]) : '';
@@ -196,7 +216,8 @@
 
   return { RANGES: RANGES, moscowToday: moscowToday, moscowHour: moscowHour, mainDay: mainDay,
            initialRange: initialRange, addDays: addDays, rangeFor: rangeFor, select: select,
-           groupByDate: groupByDate, dayLabel: dayLabel, parseParams: parseParams, toggleCategory: toggleCategory,
+           groupByDate: groupByDate, dayLabel: dayLabel, fullDay: fullDay, rangeTitle: rangeTitle,
+           parseParams: parseParams, toggleCategory: toggleCategory,
            timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay, tabForDay: tabForDay,
            isFree: isFree, matchQuery: matchQuery, priceLabel: priceLabel, toggleFav: toggleFav,
            excerpt: excerpt };

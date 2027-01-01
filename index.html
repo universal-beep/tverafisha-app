@@ -21,6 +21,7 @@
     --free: #166534;
     --free-bg: rgba(22, 163, 74, .14);
     --star: #b45309;
+    --icon-bg: #f4efe4;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -32,10 +33,13 @@
       --card: var(--tg-theme-secondary-bg-color, #232e3c);
       --free: #4ade80;
       --free-bg: rgba(74, 222, 128, .14);
+      --star: #fbbf24;
+      --icon-bg: #1b2532;
     }
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
+  [hidden] { display: none !important; }
   body {
     margin: 0; background: var(--bg); color: var(--text);
     font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -44,13 +48,13 @@
   /* Блокировка прокрутки фона на iOS: фиксируем body со сдвигом top (ставит JS) */
   body.lock { position: fixed; left: 0; right: 0; width: 100%; overflow: hidden; }
   .wrap { max-width: 640px; margin: 0 auto; }
-  header { padding: 14px 0 6px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-  h1 { font-size: 20px; margin: 0; letter-spacing: -.01em; }
-  .tabs { display: flex; gap: 6px; overflow-x: auto; padding: 6px 0; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
-  .tabs::-webkit-scrollbar, .days::-webkit-scrollbar { display: none; }
+  header { padding: 10px 0 2px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  h1 { font-size: 19px; margin: 0; letter-spacing: -.01em; }
+  .tabs { display: flex; gap: 4px; overflow-x: auto; padding: 4px 0; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tabs::-webkit-scrollbar, .days::-webkit-scrollbar, #chips::-webkit-scrollbar, #active-filters::-webkit-scrollbar { display: none; }
   .tab {
-    flex: none; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line);
-    background: transparent; color: var(--text); font: inherit; cursor: pointer; white-space: nowrap;
+    flex: none; min-height: 44px; padding: 0 9px; border-radius: 999px; border: 1px solid var(--line);
+    background: transparent; color: var(--text); font: inherit; font-size: 13.5px; cursor: pointer; white-space: nowrap;
   }
   .tab:hover, .daybtn:hover, .tool:hover, .chip:hover, .reset:hover, .more-btn:hover { background: var(--pill); }
   .tab[aria-pressed="true"]:hover, .daybtn[aria-pressed="true"]:hover, .tool[aria-pressed="true"]:hover,
@@ -60,64 +64,87 @@
   .more-btn:focus-visible, .pm-item:focus-visible, #q:focus-visible, .pmodal-q:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .tab[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
 
-  /* Полоса дат: переключение на конкретный день одним тапом, месяцы подписаны */
-  .days { display: flex; gap: 6px; align-items: center; overflow-x: auto; padding: 2px 0 10px; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; }
+  /* Компактная полоса дат: переключение на конкретный день одним тапом */
+  .days { display: flex; gap: 6px; align-items: center; overflow-x: auto; padding: 2px 0 8px; margin: 0 -16px; padding-inline: 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .month { flex: none; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--hint); padding: 0 2px; }
   .daybtn {
-    flex: none; min-width: 54px; min-height: 60px; padding: 6px 8px; border-radius: 12px;
+    flex: none; min-width: 48px; min-height: 50px; padding: 4px 8px; border-radius: 12px;
     border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit;
     cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
   }
   .daybtn.in { border-color: rgba(31, 111, 235, .45); background: rgba(31, 111, 235, .07); }
   .daybtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
-  .daybtn .wd { font-size: 11px; opacity: .8; }
-  .daybtn .num { font-size: 16px; font-variant-numeric: tabular-nums; line-height: 1.1; }
-  .daybtn .n { font-size: 11px; opacity: .8; font-variant-numeric: tabular-nums; }
-  /* на акцентной плашке счётчики и подписи — без полупрозрачности (контраст ≥ 4.5:1) */
-  [aria-pressed="true"] .n, [aria-pressed="true"] .wd, [aria-pressed="true"] .num { opacity: 1; }
+  .daybtn .wd { font-size: 10.5px; opacity: .82; }
+  .daybtn .num { font-size: 15.5px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+  [aria-pressed="true"] .wd, [aria-pressed="true"] .num { opacity: 1; }
 
-  /* Поиск и быстрые фильтры */
-  .toolbar { display: flex; gap: 8px; margin: 0 0 8px; }
+  /* Поиск + одна кнопка «Фильтры»: всё остальное — в нижней панели */
+  .toolbar { display: flex; gap: 8px; margin: 0 0 4px; }
   #q {
-    flex: 1 1 auto; min-width: 0; min-height: 40px; padding: 0 14px; border-radius: 999px;
+    flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0 14px; border-radius: 999px;
     border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-size: 16px;
   }
   #q::placeholder { color: var(--hint); }
   .tool {
-    flex: none; min-height: 40px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line);
+    flex: none; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line);
     background: transparent; color: var(--text); font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap;
   }
-  .tool[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
-  .tool .n { opacity: .8; margin-left: 4px; font-variant-numeric: tabular-nums; }
+  .tool[aria-pressed="true"], .tool.has-filters { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
+  .tool .n { opacity: .85; margin-left: 4px; font-variant-numeric: tabular-nums; }
 
-  /* Направления: переносятся на несколько строк — все теги всегда видны */
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 10px; }
+  /* Направления — одна горизонтальная строка; остальные фильтры в панели */
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 8px; }
+  #chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .chip {
-    min-height: 34px; padding: 0 11px; border-radius: 999px; border: 0;
-    background: var(--card); color: var(--text); font: inherit; font-size: 13.5px; cursor: pointer;
-    display: inline-flex; align-items: center; gap: 5px;
+    flex: none; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 0;
+    background: var(--card); color: var(--text); font: inherit; font-size: 14px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
   }
   .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); font-weight: 600; }
-  .chip .n { opacity: .8; font-variant-numeric: tabular-nums; font-size: 12.5px; }
+  .chip .n { opacity: .78; font-variant-numeric: tabular-nums; font-size: 12.5px; }
+  .chip[aria-pressed="true"] .n { opacity: 1; }
+  #active-filters { flex-wrap: nowrap; overflow-x: auto; gap: 6px; margin: 0 -16px; padding: 0 16px 8px; scrollbar-width: none; }
+  #active-filters .chip {
+    background: transparent; border: 1px solid var(--line); font-size: 13.5px; min-height: 44px; padding: 0 12px;
+    display: block; line-height: 42px; max-width: 250px; overflow: hidden; text-overflow: ellipsis;
+  }
 
-  /* Секция «Где»: площадки отдельной строкой под направлениями */
-  .sublabel { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--hint); margin: 6px 0 -4px; }
-  .chips.places { padding-top: 0; }
+  .sublabel { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--hint); margin: 0 0 2px; }
+
+  .list-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 2px 0 8px; }
+  .day-heading { font-size: 15.5px; font-weight: 650; letter-spacing: -.01em; min-width: 0; overflow-wrap: anywhere; }
+  .summary { font-size: 13px; color: var(--hint); white-space: nowrap; flex: none; }
 
   /* Панель «Где»: полный список площадок с поиском */
   .pmodal { position: fixed; inset: 0; z-index: 40; display: flex; align-items: flex-end; justify-content: center; }
   .pmodal[hidden] { display: none; }
   .pmodal-bd { position: absolute; inset: 0; background: rgba(10, 14, 20, .5); border: 0; padding: 0; }
   .pmodal-panel {
-    position: relative; width: 100%; max-width: 640px; max-height: 80vh; display: flex; flex-direction: column;
-    gap: 10px; background: var(--bg); border-radius: 20px 20px 0 0; padding: 12px 16px calc(16px + env(safe-area-inset-bottom));
+    position: relative; width: 100%; max-width: 640px; max-height: 82vh; display: flex; flex-direction: column;
+    gap: 10px; background: var(--bg); border-radius: 20px 20px 0 0; padding: 14px 16px calc(16px + env(safe-area-inset-bottom));
     box-shadow: 0 -8px 40px rgba(0, 0, 0, .25);
   }
+  .fmodal-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 18px; }
+  .modal-x {
+    flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line);
+    background: var(--bg); color: var(--text); font-size: 16px; cursor: pointer;
+  }
+  .modal-x:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .fsec { display: flex; flex-direction: column; gap: 6px; }
+  .fsec .chips { padding: 0; }
+  .frow {
+    min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--card); color: var(--text); font: inherit; font-size: 15px; text-align: left;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; cursor: pointer;
+  }
+  .frow span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .frow:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .fpanel .reset { width: 100%; margin-top: 4px; background: transparent; border: 1px solid var(--line); color: var(--text); }
   @media (prefers-reduced-motion: no-preference) {
     .pmodal-panel { animation: up .22s ease-out; }
   }
   .pmodal-q {
-    min-height: 42px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line);
+    min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line);
     background: var(--card); color: var(--text); font: inherit; font-size: 16px;
   }
   .pmodal-list { overflow-y: auto; display: flex; flex-direction: column; gap: 2px; }
@@ -131,45 +158,45 @@
   .pm-item .n { opacity: .85; font-variant-numeric: tabular-nums; font-size: 13px; }
   .pm-empty { color: var(--hint); padding: 14px 12px; font-size: 14px; }
 
-  .summary { font-size: 14px; color: var(--hint); margin: 2px 0 6px; overflow-wrap: anywhere; }
   .day { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--hint); margin: 18px 0 8px; overflow-wrap: anywhere; }
 
-  /* Карточка: иконка направления + выжимка, как на afisha.ru; тап открывает шторку */
+  /* Компактная карточка: иконка + время/цена + название в 2 строки + выжимка и одна строка места.
+     Адрес и категория — в шторке. */
   .card {
-    display: grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 12px; margin-bottom: 10px;
+    display: grid; grid-template-columns: 48px 1fr; gap: 10px; padding: 10px 12px; margin-bottom: 8px;
     background: var(--card); border-radius: 14px; cursor: pointer; position: relative; border: 1px solid transparent;
   }
   .card:hover { border-color: var(--line); }
   .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .ic {
-    position: relative; width: 56px; height: 56px; border-radius: 14px; background: #f7f2e8;
-    box-shadow: inset 0 0 0 1px rgba(20, 24, 31, .07);
+    position: relative; width: 48px; height: 48px; border-radius: 12px; background: var(--icon-bg);
     display: flex; align-items: center; justify-content: center; overflow: hidden; flex: none;
   }
-  .ic .ph { font-size: 27px; line-height: 1; }
-  .ic img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; display: block; }
-  .ic.big { width: 64px; height: 64px; border-radius: 16px; }
-  .ic.big .ph { font-size: 31px; }
+  .ic .ph { font-size: 23px; line-height: 1; }
+  .ic img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; display: block; }
+  .ic.big { width: 54px; height: 54px; border-radius: 14px; }
+  .ic.big .ph { font-size: 27px; }
   .body { min-width: 0; }
-  .prow { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
-  .pills { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; min-width: 0; }
+  .prow { display: flex; align-items: flex-start; gap: 6px; margin-bottom: 2px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; min-width: 0; padding-top: 2px; }
   .pill { font-size: 12.5px; padding: 2px 9px; border-radius: 999px; background: var(--pill);
-          font-variant-numeric: tabular-nums; }
-  .pill.time { font-weight: 600; }
+          font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .pill.time { font-weight: 700; font-size: 13.5px; color: var(--text); }
   .pill.time.none { font-weight: 400; color: var(--hint); }
   .pill.free { background: var(--free-bg); color: var(--free); font-weight: 600; }
   .star {
-    flex: none; width: 32px; height: 32px; padding: 0; border-radius: 50%; border: 0;
-    background: transparent; color: var(--hint); font-size: 17px; line-height: 1; cursor: pointer;
+    flex: none; width: 44px; height: 44px; margin: -8px -8px -8px 0; padding: 0; border-radius: 50%; border: 0;
+    background: transparent; color: var(--hint); font-size: 19px; line-height: 1; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
   }
   .star[aria-pressed="true"] { color: var(--star); }
   .star:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .title { font-weight: 600; font-size: 15.5px; line-height: 1.3; overflow-wrap: anywhere; }
-  .excerpt { font-size: 14px; line-height: 1.35; margin-top: 4px; color: var(--text); opacity: .85; overflow-wrap: anywhere;
+  .title { font-weight: 600; font-size: 15.5px; line-height: 1.3; overflow-wrap: anywhere;
+           display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .excerpt { font-size: 13.5px; line-height: 1.38; margin-top: 3px; color: var(--text); opacity: .82; overflow-wrap: anywhere;
              display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .place { font-size: 13.5px; color: var(--hint); margin-top: 5px; overflow-wrap: anywhere; }
-  .addr { font-size: 13px; color: var(--hint); margin-top: 2px; overflow-wrap: anywhere; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .place { font-size: 13px; color: var(--hint); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .tg { font-size: 12.5px; padding: 2.5px 10px; border-radius: 999px; background: var(--pill); overflow-wrap: anywhere; }
   .tg a { color: var(--link); text-decoration: none; margin-left: 4px; }
 
@@ -186,7 +213,7 @@
   /* прокручивается только содержимое: крестик и «ручка» остаются на месте */
   .sheet-scroll {
     overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
-    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+    padding-bottom: 0;
   }
   @media (prefers-reduced-motion: no-preference) {
     .sheet-panel { animation: up .22s ease-out; }
@@ -194,20 +221,25 @@
   }
   .grab { flex: none; width: 40px; height: 4px; border-radius: 2px; background: var(--line); margin: 2px auto 10px; }
   .sheet-x {
-    position: absolute; top: 12px; right: 12px; z-index: 2; width: 34px; height: 34px; border-radius: 50%;
-    border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 15px; cursor: pointer;
+    position: absolute; top: 8px; right: 10px; z-index: 2; width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 16px; cursor: pointer;
   }
   .sheet-x:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .sheet-head { display: flex; gap: 12px; align-items: flex-start; padding-right: 40px; }
-  .sheet-title { font-size: 19px; line-height: 1.25; margin: 0; overflow-wrap: anywhere; }
+  .sheet-head { display: flex; gap: 12px; align-items: flex-start; padding-right: 48px; }
+  .sheet-title { font-size: 18px; line-height: 1.25; margin: 0; overflow-wrap: anywhere; }
   .sheet-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-  .sheet-place { font-size: 15px; margin-top: 10px; overflow-wrap: anywhere; }
-  .sheet-addr { font-size: 14px; color: var(--hint); margin-top: 4px; overflow-wrap: anywhere; }
+  .sheet-place { font-size: 15px; font-weight: 500; margin-top: 12px; overflow-wrap: anywhere; }
+  .sheet-addr { font-size: 13.5px; color: var(--hint); margin-top: 3px; overflow-wrap: anywhere; }
   .sheet-photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; margin-top: 12px; display: block; }
   .sheet-desc { font-size: 15px; line-height: 1.5; margin-top: 12px; white-space: pre-line; overflow-wrap: anywhere; }
   .sheet-also { font-size: 14px; color: var(--hint); margin-top: 10px; }
   .sheet-also a { color: var(--link); margin-right: 8px; }
-  .sheet-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  /* Кнопки действий закреплены внизу шторки и не уезжают при прокрутке длинного описания */
+  .sheet-acts {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;
+    position: sticky; bottom: 0; background: var(--bg); padding: 10px 0 calc(12px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+  }
   .act {
     flex: 1 1 38%; min-height: 44px; border-radius: 999px; border: 1px solid var(--line);
     background: transparent; color: var(--text); font: inherit; font-size: 14.5px; cursor: pointer;
@@ -223,9 +255,9 @@
 
   details { margin-top: 22px; background: var(--card); border-radius: 12px; padding: 4px 14px; }
   summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
-  .run { padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
+  .run { padding: 2px 0; border-top: 1px solid var(--line); font-size: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 2px; }
   .run .until { color: var(--hint); white-space: nowrap; }
-  .run a { color: var(--text); text-decoration: none; font-weight: 500; overflow-wrap: anywhere; }
+  .run a { color: var(--text); text-decoration: none; font-weight: 500; overflow-wrap: anywhere; display: inline-flex; align-items: center; min-height: 44px; }
   .empty { text-align: center; padding: 36px 8px; color: var(--hint); overflow-wrap: anywhere; }
   .reset { margin-top: 12px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--accent); color: var(--accent-text); font: inherit; cursor: pointer; }
   .more-btn { display: block; width: 100%; min-height: 44px; margin: 4px 0 14px; border-radius: 999px;
@@ -242,13 +274,9 @@
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
   @media (max-width: 360px) {
-    .card { grid-template-columns: 48px 1fr; }
-    .ic { width: 48px; height: 48px; }
-    .ic .ph { font-size: 23px; }
-  }
-  @media (max-width: 420px) {
-    .toolbar { flex-wrap: wrap; }
-    #q { flex: 1 1 100%; }   /* поиск отдельной строкой — не схлопывается до 1-2 знаков */
+    .card { grid-template-columns: 44px 1fr; gap: 8px; }
+    .ic { width: 44px; height: 44px; }
+    .ic .ph { font-size: 21px; }
   }
 </style>
 </head>
@@ -263,18 +291,16 @@
 
   <div class="toolbar">
     <input id="q" type="search" placeholder="Поиск: концерт, музей…" aria-label="Поиск по событиям" enterkeyhint="search">
-    <button id="free" class="tool" type="button" aria-pressed="false">Бесплатные<span class="n" id="free-n"></span></button>
-    <button id="fav" class="tool" type="button" aria-pressed="false">★ Избранное<span class="n" id="fav-n"></span></button>
-    <button id="region" class="tool" type="button" aria-pressed="false"
-            title="События области: Лихославль, Старица, Торжок…">Область<span class="n" id="region-n"></span></button>
+    <button id="filters-btn" class="tool filters-btn" type="button" aria-haspopup="dialog">Фильтры<span class="n" id="filters-n"></span></button>
   </div>
 
   <div class="chips" id="chips" role="group" aria-label="Направления"></div>
+  <div class="chips" id="active-filters" aria-label="Выбранные фильтры" hidden></div>
 
-  <div class="sublabel">Где</div>
-  <div class="chips places" id="places" role="group" aria-label="Площадки"></div>
-
-  <div class="summary" id="summary" aria-live="polite"></div>
+  <div class="list-head">
+    <div class="day-heading" id="day-heading" aria-live="polite"></div>
+    <div class="summary" id="summary" aria-live="polite"></div>
+  </div>
   <main id="list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></main>
   <div id="series"></div>
   <details id="running" hidden><summary id="running-title"></summary><div id="running-list"></div></details>
@@ -293,10 +319,40 @@
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<!-- Полный список площадок: открыть кнопкой «ещё места…» -->
+<!-- Нижняя панель фильтров: бесплатные, избранное, область, площадка -->
+<div class="pmodal" id="fmodal" hidden>
+  <button class="pmodal-bd" id="fmodal-bd" aria-label="Закрыть"></button>
+  <div class="pmodal-panel fpanel" role="dialog" aria-modal="true" aria-labelledby="fmodal-title">
+    <div class="fmodal-head">
+      <b id="fmodal-title">Фильтры</b>
+      <button class="modal-x" id="fmodal-x" type="button" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="fsec">
+      <div class="sublabel">Быстро</div>
+      <div class="chips">
+        <button id="free" class="chip" type="button" aria-pressed="false">Бесплатные<span class="n" id="free-n"></span></button>
+        <button id="fav" class="chip" type="button" aria-pressed="false">★ Избранное<span class="n" id="fav-n"></span></button>
+        <button id="region" class="chip" type="button" aria-pressed="false">Область<span class="n" id="region-n"></span></button>
+      </div>
+    </div>
+    <div class="fsec">
+      <div class="sublabel">Площадка</div>
+      <button id="place-btn" class="frow" type="button" aria-haspopup="dialog">
+        <span id="place-label">Все площадки</span><span aria-hidden="true">›</span>
+      </button>
+    </div>
+    <button id="freset" class="reset" type="button">Сбросить фильтры</button>
+  </div>
+</div>
+
+<!-- Полный список площадок с поиском -->
 <div class="pmodal" id="pmodal" hidden>
   <button class="pmodal-bd" id="pmodal-bd" aria-label="Закрыть"></button>
-  <div class="pmodal-panel" role="dialog" aria-modal="true" aria-label="Где — площадки">
+  <div class="pmodal-panel" role="dialog" aria-modal="true" aria-label="Площадка">
+    <div class="fmodal-head">
+      <b>Площадка</b>
+      <button class="modal-x" id="pmodal-x" type="button" aria-label="Закрыть">✕</button>
+    </div>
     <input class="pmodal-q" id="pmodal-q" type="search" placeholder="Найти площадку…" aria-label="Поиск площадки">
     <div class="pmodal-list" id="pmodal-list"></div>
   </div>
@@ -308,7 +364,7 @@
   var tg = window.Telegram && window.Telegram.WebApp;
   if (tg) { try { tg.ready(); tg.expand(); } catch (e) {} }
 
-  var TABS = [['today', 'Сегодня'], ['tomorrow', 'Завтра'], ['weekend', 'Выходные'], ['week', '7 дней'], ['all', '14 дней']];
+  var TABS = [['today', 'Сегодня'], ['tomorrow', 'Завтра'], ['weekend', 'Выходные'], ['week', '7 дн.'], ['all', '14 дн.']];
   var EMOJI = { 'Театр': '🎭', 'Лекции и встречи': '🎓', 'Концерты и музыка': '🎵', 'Мастер-классы': '🎨',
                 'Выставки и экскурсии': '🖼', 'Кино': '🎬', 'Детям': '🧸', 'Бизнес и нетворкинг': '💼',
                 'Фестивали и ярмарки': '🎪', 'Спорт': '🏀', 'Танцы': '💃', 'Наука и IT': '🧪', 'Еда': '🍽',
@@ -418,24 +474,20 @@
       } });
   }
 
-  /** Карточка-плитка: иконка, время/цена, название, выжимка, площадка, теги. Тап — шторка. */
+  /** Компактная карточка: иконка, время/цена, название, выжимка, одна строка места. Тап — шторка. */
   function card(e) {
     var body = el('div', { class: 'body' }, [
       el('div', { class: 'prow' }, [pillsFor(e), starBtn(e, 'star')]),
       el('div', { class: 'title', text: e.title })
     ]);
-    var ex = TA.excerpt(e.description);
+    var ex = TA.excerpt(e.description, 110);
     if (ex) body.appendChild(el('div', { class: 'excerpt', text: ex }));
-    if (e.place) body.appendChild(el('div', { class: 'place', text: e.place }));
-    if (e.address && e.address !== e.place) body.appendChild(el('div', { class: 'addr', text: e.address }));
+    if (e.place) body.appendChild(el('div', { class: 'place', text: e.place, title: e.place }));
 
-    var tags = el('div', { class: 'tags' }, [
-      el('span', { class: 'tg', text: (EMOJI[e.category] || '') + ' ' + e.category })
-    ]);
-    body.appendChild(tags);
-
+    var cat = EMOJI[e.category] || '';
+    var lbl = [TA.timeLabel(e), e.title, e.place].filter(Boolean).join('. ');
     var c = el('div', { class: 'card', role: 'button', tabindex: '0', 'data-fk': 'card:' + e.id,
-      'aria-label': e.title + '. Подробности' }, [iconTile(e.category), body]);
+      'aria-label': lbl + '. ' + cat + ' ' + e.category + '. Подробности' }, [iconTile(e.category), body]);
     c.addEventListener('click', function () { openSheet(e); });
     c.addEventListener('keydown', function (ev) {
       if (ev.target !== ev.currentTarget) return;   // вложенные кнопки/ссылки обрабатывают ввод сами
@@ -495,8 +547,8 @@
     ]));
     c.appendChild(head);
 
-    if (e.place) c.appendChild(el('div', { class: 'sheet-place', text: '📍 ' + e.place }));
-    if (e.address && e.address !== e.place) c.appendChild(el('div', { class: 'sheet-addr', text: '🧭 ' + e.address }));
+    if (e.place) c.appendChild(el('div', { class: 'sheet-place', text: e.place }));
+    if (e.address && e.address !== e.place) c.appendChild(el('div', { class: 'sheet-addr', text: e.address }));
     c.appendChild(el('div', { class: 'tags' }, [
       el('span', { class: 'tg', text: (EMOJI[e.category] || '') + ' ' + e.category })
     ]));
@@ -541,15 +593,18 @@
   document.getElementById('sheet-x').addEventListener('click', closeSheet);
   document.getElementById('sheet-bd').addEventListener('click', closeSheet);
   document.addEventListener('keydown', function (ev) {
-    var sheet = document.getElementById('sheet'), pm = document.getElementById('pmodal');
+    var sheet = document.getElementById('sheet'), pm = document.getElementById('pmodal'),
+        fm = document.getElementById('fmodal');
     if (ev.key === 'Escape') {
       if (!sheet.hidden) closeSheet();
       else if (!pm.hidden) closePlaces();
+      else if (!fm.hidden) closeFilters();
       return;
     }
     if (ev.key === 'Tab') {
       if (!sheet.hidden) trapFocus(ev, document.getElementById('sheet-panel'));
-      else if (!pm.hidden) trapFocus(ev, document.querySelector('.pmodal-panel'));
+      else if (!pm.hidden) trapFocus(ev, document.querySelector('#pmodal .pmodal-panel'));
+      else if (!fm.hidden) trapFocus(ev, document.querySelector('.fpanel'));
     }
   });
 
@@ -586,14 +641,13 @@
       box.appendChild(el('button', { class: 'daybtn' + (inRange && !pressed ? ' in' : ''), type: 'button',
         'data-fk': 'day:' + iso,
         'aria-pressed': String(pressed),
-        'aria-label': TA.dayLabel(iso, state.today) + (n ? ', событий: ' + n : ', событий нет'),
+        'aria-label': TA.fullDay(iso, state.today) + (n ? ', событий: ' + n : ', событий нет'),
         onclick: function () {
           state.day = iso; state.range = 'day'; resetPaging();
           try { history.replaceState(null, '', '?d=day&day=' + iso); } catch (e) {}
           render();
         } },
-        [el('span', { class: 'wd', text: s.wd }), el('span', { class: 'num', text: String(s.num) }),
-         el('span', { class: 'n', text: n ? String(n) : '—' })]));
+        [el('span', { class: 'wd', text: s.wd }), el('span', { class: 'num', text: String(s.num) })]));
     });
   }
 
@@ -612,9 +666,9 @@
     });
   }
 
-  /* ---------- «Где»: чипы площадок + панель полного списка ---------- */
-  var PLACE_TOP = 12;
-  var pmodalList = [];   // [[площадка, число событий], …] для панели «Где»
+  /* ---------- «Фильтры» и «Площадка»: две нижние панели вместо стены чипов ---------- */
+  var pmodalList = [];     // [[площадка, число событий], …]
+  var currentVenues = [];
 
   function sortedVenues(venueCounts) {
     var all = Object.keys(venueCounts || {}).map(function (k) { return [k, venueCounts[k]]; });
@@ -623,32 +677,17 @@
   }
 
   function renderPlaces(venueCounts) {
-    var box = document.getElementById('places'); box.textContent = '';
-    var all = sortedVenues(venueCounts);
-    box.appendChild(el('button', { class: 'chip', type: 'button', 'data-fk': 'place:*',
-      'aria-pressed': String(state.place === null), text: 'Все места',
-      onclick: function () { state.place = null; resetPaging(); render(); } }));
-    var shown = all.slice(0, PLACE_TOP);
-    // выбранное место показываем всегда, даже если оно не в топе
-    if (state.place && !shown.some(function (x) { return x[0] === state.place; })) {
-      shown.push([state.place, venueCounts[state.place] || 0]);
-    }
-    shown.forEach(function (x) {
-      box.appendChild(el('button', { class: 'chip', type: 'button', 'data-fk': 'place:' + x[0],
-        'aria-pressed': String(state.place === x[0]),
-        onclick: function () { state.place = state.place === x[0] ? null : x[0]; resetPaging(); render(); } },
-        [document.createTextNode(x[0]), el('span', { class: 'n', text: String(x[1]) })]));
-    });
-    if (all.length > PLACE_TOP) {
-      box.appendChild(el('button', { class: 'chip', type: 'button', 'data-fk': 'place:more',
-        text: 'ещё места (' + all.length + ')…',
-        onclick: function () { openPlaces(all); } }));
-    }
+    currentVenues = sortedVenues(venueCounts);
+    document.getElementById('place-label').textContent = state.place || 'Все площадки';
   }
 
   function renderPmodal(q) {
     var list = document.getElementById('pmodal-list'); list.textContent = '';
     q = (q || '').trim().toLowerCase();
+    list.appendChild(el('button', { class: 'pm-item', type: 'button', 'data-fk': 'place:*',
+      'aria-pressed': String(state.place === null),
+      onclick: function () { state.place = null; closePlaces(); resetPaging(); render(); } },
+      [el('span', { text: 'Все площадки' })]));
     var items = pmodalList.filter(function (x) { return !q || x[0].toLowerCase().indexOf(q) >= 0; });
     if (!items.length) { list.appendChild(el('div', { class: 'pm-empty', text: 'Такой площадки нет' })); return; }
     items.forEach(function (x) {
@@ -678,7 +717,35 @@
     placesFocus = null;
   }
   document.getElementById('pmodal-bd').addEventListener('click', closePlaces);
+  document.getElementById('pmodal-x').addEventListener('click', closePlaces);
   document.getElementById('pmodal-q').addEventListener('input', function () { renderPmodal(this.value); });
+
+  var filtersFocus = null;
+  function openFilters() {
+    filtersFocus = document.activeElement;
+    document.getElementById('fmodal').hidden = false;
+    lockScroll();
+    document.getElementById('fmodal-x').focus();
+  }
+  function closeFilters() {
+    var fm = document.getElementById('fmodal');
+    if (fm.hidden) return;
+    fm.hidden = true;
+    unlockScroll();
+    if (filtersFocus && filtersFocus.focus) { try { filtersFocus.focus({ preventScroll: true }); } catch (e) {} }
+    filtersFocus = null;
+  }
+  document.getElementById('fmodal-bd').addEventListener('click', closeFilters);
+  document.getElementById('fmodal-x').addEventListener('click', closeFilters);
+  document.getElementById('filters-btn').addEventListener('click', openFilters);
+  document.getElementById('place-btn').addEventListener('click', function () {
+    closeFilters();
+    openPlaces(currentVenues);
+  });
+  document.getElementById('freset').addEventListener('click', function () {
+    clearFilters();
+    closeFilters();
+  });
 
   function renderToolbar() {
     var range = TA.rangeFor(state.range, state.today, state.day);
@@ -698,6 +765,33 @@
     document.getElementById('region').setAttribute('aria-pressed', String(state.region));
     document.getElementById('region-n').textContent = withReg > noReg ? ' +' + (withReg - noReg) : '';
     document.getElementById('q').value = state.q;
+    var activeCount = state.cats.length + (state.free ? 1 : 0) + (state.fav ? 1 : 0) +
+                      (state.region ? 1 : 0) + (state.place ? 1 : 0);
+    document.getElementById('filters-btn').classList.toggle('has-filters', activeCount > 0);
+    document.getElementById('filters-n').textContent = activeCount ? String(activeCount) : '';
+  }
+
+  function renderActiveFilters() {
+    var box = document.getElementById('active-filters'); box.textContent = '';
+    var items = [];
+    state.cats.forEach(function (c) {
+      items.push({ text: (EMOJI[c] || '') + ' ' + (SHORT[c] || c) + ' ✕', off: function () {
+        state.cats = TA.toggleCategory(state.cats, c); save(STORE, state.cats);
+      } });
+    });
+    if (state.place) items.push({ text: state.place + ' ✕', off: function () { state.place = null; } });
+    if (state.free) items.push({ text: 'Бесплатные ✕', off: function () { state.free = false; } });
+    if (state.fav) items.push({ text: '★ Избранное ✕', off: function () { state.fav = false; } });
+    if (state.region) items.push({ text: 'Область ✕', off: function () { state.region = false; } });
+    if (state.q.trim()) items.push({ text: '«' + state.q.trim() + '» ✕', off: function () {
+      state.q = ''; document.getElementById('q').value = '';
+    } });
+    box.hidden = items.length === 0;
+    items.forEach(function (it) {
+      box.appendChild(el('button', { class: 'chip', type: 'button', text: it.text,
+        'aria-label': 'Убрать фильтр ' + it.text.replace(' ✕', ''),
+        onclick: function () { it.off(); resetPaging(); render(); } }));
+    });
   }
 
   function render() {
@@ -707,6 +801,9 @@
     var range = TA.rangeFor(state.range, state.today, state.day);
     var r = TA.select(state.feed.events, range, state.cats, opts());
     renderTabs(); renderDays(); renderToolbar(); renderChips(r.counts); renderPlaces(r.venueCounts);
+    renderActiveFilters();
+    document.getElementById('freset').hidden = !hasFilters();
+    document.getElementById('day-heading').textContent = TA.rangeTitle(range, state.today);
 
     var list = document.getElementById('list'); list.textContent = '';
     var multiDay = range[0] !== range[1];
@@ -729,14 +826,7 @@
       r.series.forEach(function (e) { seriesBox.appendChild(card(e)); });
     }
 
-    var parts = ['Событий: ' + (r.regular.length + r.series.length)];
-    if (state.cats.length) parts.push('фильтр: ' + state.cats.join(', '));
-    if (state.place) parts.push('где: ' + state.place);
-    if (state.free) parts.push('только бесплатные');
-    if (state.fav) parts.push('избранное');
-    if (state.region) parts.push('с событиями области');
-    if (state.q.trim()) parts.push('поиск: «' + state.q.trim() + '»');
-    document.getElementById('summary').textContent = parts.join(' · ');
+    document.getElementById('summary').textContent = 'Событий: ' + (r.regular.length + r.series.length);
 
     if (!r.regular.length && !r.running.length && !r.series.length) {
       var empty = el('div', { class: 'empty' }, [el('div', { text: describeEmpty() })]);
@@ -771,7 +861,9 @@
     // фокус: контролы пересоздались — возвращаем на элемент с тем же ключом
     // (в открытой шторке ищем только внутри её панели, иначе — по странице)
     if (fk) {
-      var root = document.getElementById('sheet').hidden ? document : document.getElementById('sheet-panel');
+      var root = !document.getElementById('sheet').hidden ? document.getElementById('sheet-panel')
+               : !document.getElementById('fmodal').hidden ? document.querySelector('.fpanel')
+               : document;
       var again = root.querySelector('[data-fk="' + fk.replace(/["\\]/g, '') + '"]');
       if (again) again.focus({ preventScroll: true });
     }
