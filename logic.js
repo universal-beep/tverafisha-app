@@ -134,6 +134,25 @@
     return RANGES.indexOf(name) >= 0 ? name : 'week';
   }
 
+  /** Час по Москве (0–23) независимо от пояса устройства. */
+  function moscowHour(now) {
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Moscow', hour: '2-digit', hour12: false }).formatToParts(now || new Date());
+    for (var i = 0; i < parts.length; i++) if (parts[i].type === 'hour') return Number(parts[i].value) % 24;
+    return 0;
+  }
+
+  /** Главный день афиши: до 15:00 МСК — сегодня, с 15:00 — завтра. */
+  function mainDay(now) { return moscowHour(now) < 15 ? 'today' : 'tomorrow'; }
+
+  /** Какой период открыть по умолчанию: ?d=…, ?day=…, иначе главный день (до/после 15:00). */
+  function initialRange(search, now) {
+    var m = /[?&]d=([^&#]*)/.exec(search || '');
+    var name = m ? decodeURIComponent(m[1]) : '';
+    if (RANGES.indexOf(name) >= 0) return name;
+    if (parseDay(search, moscowToday(now))) return 'day';
+    return mainDay(now);
+  }
+
   /** ?day=YYYY-MM-DD: своя дата, если входит в окно афиши (14 дней от сегодня), иначе null. */
   function parseDay(search, today) {
     var m = /[?&]day=([^&#]*)/.exec(search || '');
@@ -175,7 +194,8 @@
 
   function timeLabel(ev) { return ev.time || 'в течение дня'; }
 
-  return { RANGES: RANGES, moscowToday: moscowToday, addDays: addDays, rangeFor: rangeFor, select: select,
+  return { RANGES: RANGES, moscowToday: moscowToday, moscowHour: moscowHour, mainDay: mainDay,
+           initialRange: initialRange, addDays: addDays, rangeFor: rangeFor, select: select,
            groupByDate: groupByDate, dayLabel: dayLabel, parseParams: parseParams, toggleCategory: toggleCategory,
            timeLabel: timeLabel, parseDay: parseDay, dayList: dayList, shortDay: shortDay, tabForDay: tabForDay,
            isFree: isFree, matchQuery: matchQuery, priceLabel: priceLabel, toggleFav: toggleFav,

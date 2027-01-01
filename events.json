@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:16:15+03:00",
+ "generated_at": "2027-01-02T00:00:00+03:00",
  "window": {
   "start": "2027-01-01",
   "end": "2027-01-14"
@@ -1309,7 +1309,7 @@
    "time": "18:00",
    "category": "Концерты и музыка",
    "place": "ДК Химволокно",
-   "price": "1200 ₽",
+   "price": "1800 ₽",
    "description": "Выступление ансамбля саксофонов в рамках новогодней программы ДК «Химволокно».",
    "image": null,
    "url": "https://tver.kassir.ru/koncert/mirovyie-shedevryi-na-12-saksofonah--bolshoy-ansambl-saksofonov-novo-12",
@@ -4547,9 +4547,7 @@
    "description": "Вечер живописи, музыки и поэтического слова: вернисаж персональной выставки Наталии Авдониной и акустический концерт группы «АРХЕОПТЕРИКС» и барда Алексея Карпунина. В программе чаепитие, угощение и общение.",
    "image": "https://sun9-52.userapi.com/s/v1/ig2/mkW9UMWYpNm4-jF6QqhpF3M4TTp_sKUW8gYt4SO_115wz-SHsUQOIytbtRuP01tS9AwuMv3dMnwoq4_wxI0BJxSd.jpg?quality=95&crop=0,0,1079,1280&as=32x38,48x57,72x85,108x128,160x190,240x285,360x427,480x569,540x641,640x759,720x854,1079x1280&from=bu&cs=1079x0",
    "url": "https://vk.ru/wall-188259486_8216",
-   "also": [
-    "https://vk.ru/wall-38565348_91081"
-   ],
+   "also": [],
    "source": "bogolyubsky_cc",
    "venue": "Культурный центр «Боголюбский»",
    "address": "ул. Шмидта, 12",
