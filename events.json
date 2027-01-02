@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:44:07+03:00",
+ "generated_at": "2027-01-02T11:22:01+03:00",
  "window": {
   "start": "2027-01-02",
   "end": "2027-01-15"
@@ -338,6 +338,24 @@
    "city": null
   },
   {
+   "id": "1159c91cd6",
+   "title": "Трибьют Легенды русского рока",
+   "date": "2027-01-02",
+   "end": null,
+   "time": "22:00",
+   "category": "Концерты и музыка",
+   "place": "Клуб Биг Бен",
+   "price": "800 ₽",
+   "description": null,
+   "image": null,
+   "url": "https://tver.kassir.ru/koncert/legendyi-russkogo-roka-tribute-show-ot-gr-dark-secret-love",
+   "also": [],
+   "source": "tver.kassir.ru",
+   "venue": "Клуб Биг Бен",
+   "address": null,
+   "city": null
+  },
+  {
    "id": "b9f73bf5b7",
    "title": "А снег идёт…",
    "date": "2026-12-24",
@@ -371,24 +389,6 @@
    "source": "tverlife.ru",
    "venue": "Тверской театр юного зрителя, Большая сцена",
    "address": null,
-   "city": null
-  },
-  {
-   "id": "21f02026a1",
-   "title": "Благотворительная акция «Ёлка желаний»",
-   "date": "2026-12-18",
-   "end": "2027-01-14",
-   "time": null,
-   "category": "Прочее",
-   "place": "Центральная городская библиотека им. А.И. Герцена, холл 1 этажа, Тверской пр-т, 5",
-   "price": null,
-   "description": "Акция в помощь подопечным Инициативной группы по защите животных: на открытках — желания бездомных кошек и собак, под ёлкой можно оставить подарок для понравившегося животного.",
-   "image": "https://sun9-50.userapi.com/s/v1/ig2/uQ3Q4A4eEuZgDh4OyzPb8UUHKB_94Qm5xnosO2w0gF9-g1NL4_CsSuNUoOWgyXnSHIGcjYvLNifZrmTMyjtE73GI.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,960x1280&from=bu&cs=960x0",
-   "url": "https://vk.ru/wall-38565348_91102",
-   "also": [],
-   "source": "spravkatver",
-   "venue": "Центральная городская библиотека им. А.И. Герцена",
-   "address": "холл 1 этажа, Тверской пр-т, 5",
    "city": null
   },
   {
