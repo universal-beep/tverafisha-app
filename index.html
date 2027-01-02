@@ -21,6 +21,9 @@
     --free: #166534;
     --free-bg: rgba(22, 163, 74, .14);
     --star: #b45309;
+    --city-bg: #ff8a00;
+    --city-text: #211300;
+    --city-ink: #b45309;
     --icon-bg: #f4efe4;
   }
   @media (prefers-color-scheme: dark) {
@@ -34,6 +37,9 @@
       --free: #4ade80;
       --free-bg: rgba(74, 222, 128, .14);
       --star: #fbbf24;
+      --city-bg: #ffb02e;
+      --city-text: #221400;
+      --city-ink: #fbbf24;
       --icon-bg: #1b2532;
     }
   }
@@ -184,6 +190,10 @@
   .pill.time { font-weight: 700; font-size: 13.5px; color: var(--text); }
   .pill.time.none { font-weight: 400; color: var(--hint); }
   .pill.free { background: var(--free-bg); color: var(--free); font-weight: 600; }
+  .pill.city { background: var(--city-bg); color: var(--city-text); font-weight: 700; letter-spacing: .01em; }
+  .other-heading { color: var(--city-ink); }
+  .other-cities { margin-top: 4px; }
+  .other-note { padding: 18px 8px 4px; }
   .star {
     flex: none; width: 44px; height: 44px; margin: -8px -8px -8px 0; padding: 0; border-radius: 50%; border: 0;
     background: transparent; color: var(--hint); font-size: 19px; line-height: 1; cursor: pointer;
@@ -452,9 +462,9 @@
   }
 
   function pillsFor(e) {
-    var pills = el('div', { class: 'pills' }, [
-      el('span', { class: 'pill time' + (e.time ? '' : ' none'), text: TA.timeLabel(e) })
-    ]);
+    var pills = el('div', { class: 'pills' });
+    if (e.city) pills.appendChild(el('span', { class: 'pill city', text: '📍 ' + e.city }));
+    pills.appendChild(el('span', { class: 'pill time' + (e.time ? '' : ' none'), text: TA.timeLabel(e) }));
     var price = TA.priceLabel(e);
     if (price) pills.appendChild(el('span', { class: 'pill' + (TA.isFree(e) ? ' free' : ''), text: price }));
     if (e.end) pills.appendChild(el('span', { class: 'pill', text: 'до ' + e.end.slice(8, 10) + '.' + e.end.slice(5, 7) }));
@@ -485,7 +495,7 @@
     if (e.place) body.appendChild(el('div', { class: 'place', text: e.place, title: e.place }));
 
     var cat = EMOJI[e.category] || '';
-    var lbl = [TA.timeLabel(e), e.title, e.place].filter(Boolean).join('. ');
+    var lbl = [e.city ? '📍 ' + e.city : '', TA.timeLabel(e), e.title, e.place].filter(Boolean).join('. ');
     var c = el('div', { class: 'card', role: 'button', tabindex: '0', 'data-fk': 'card:' + e.id,
       'aria-label': lbl + '. ' + cat + ' ' + e.category + '. Подробности' }, [iconTile(e.category), body]);
     c.addEventListener('click', function () { openSheet(e); });
@@ -819,6 +829,23 @@
         onclick: function () { state.limit += PAGE; render(); } }));
     }
 
+    var otherCount = r.other.length + r.otherSeries.length + r.otherRunning.length;
+    var mainCount = r.regular.length + r.running.length + r.series.length;
+    if (!mainCount && otherCount) {
+      list.appendChild(el('div', { class: 'empty other-note' }, [el('div', { text: 'В Твери на этот период событий нет — смотрите другие города области ниже.' })]));
+    }
+    if (otherCount) {
+      var otherSec = el('section', { class: 'other-cities' });
+      otherSec.appendChild(el('div', { class: 'day other-heading',
+        text: 'Другие города области (' + otherCount + ')' }));
+      TA.groupByDate(r.other).forEach(function (g) {
+        if (multiDay || state.range === 'day') otherSec.appendChild(el('div', { class: 'day', text: TA.dayLabel(g.date, state.today) }));
+        g.events.forEach(function (e) { otherSec.appendChild(card(e)); });
+      });
+      r.otherSeries.concat(r.otherRunning).forEach(function (e) { otherSec.appendChild(card(e)); });
+      list.appendChild(otherSec);
+    }
+
     var seriesBox = document.getElementById('series'); seriesBox.textContent = '';
     seriesBox.hidden = r.series.length === 0;
     if (r.series.length) {
@@ -826,9 +853,11 @@
       r.series.forEach(function (e) { seriesBox.appendChild(card(e)); });
     }
 
-    document.getElementById('summary').textContent = 'Событий: ' + (r.regular.length + r.series.length);
+    var summary = 'Событий: ' + (r.regular.length + r.series.length + otherCount);
+    if (otherCount) summary += ' · область: ' + otherCount;
+    document.getElementById('summary').textContent = summary;
 
-    if (!r.regular.length && !r.running.length && !r.series.length) {
+    if (!mainCount && !otherCount) {
       var empty = el('div', { class: 'empty' }, [el('div', { text: describeEmpty() })]);
       if (hasFilters()) {
         empty.appendChild(el('button', { class: 'reset', type: 'button', text: 'Сбросить фильтры',

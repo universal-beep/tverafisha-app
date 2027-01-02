@@ -102,10 +102,17 @@
     var venueCounts = {};
     inCats.forEach(function (e) { if (e.venue) venueCounts[e.venue] = (venueCounts[e.venue] || 0) + 1; });
     var filtered = opts.place ? inCats.filter(function (e) { return e.venue === opts.place; }) : inCats;
+    // События других городов области не смешиваем с тверскими: в интерфейсе они идут
+    // отдельным блоком ниже (с ярким тегом города на карточке).
+    var local = filtered.filter(function (e) { return !e.city; });
+    var other = filtered.filter(function (e) { return !!e.city; });
     return {
-      regular: filtered.filter(function (e) { return !isRunning(e, from) && !isSeries(e); }).sort(byStart),
-      series: filtered.filter(function (e) { return !isRunning(e, from) && isSeries(e); }).sort(byStart),
-      running: filtered.filter(function (e) { return isRunning(e, from); }).sort(byEnd),
+      regular: local.filter(function (e) { return !isRunning(e, from) && !isSeries(e); }).sort(byStart),
+      series: local.filter(function (e) { return !isRunning(e, from) && isSeries(e); }).sort(byStart),
+      running: local.filter(function (e) { return isRunning(e, from); }).sort(byEnd),
+      other: other.filter(function (e) { return !isRunning(e, from) && !isSeries(e); }).sort(byStart),
+      otherSeries: other.filter(function (e) { return !isRunning(e, from) && isSeries(e); }).sort(byStart),
+      otherRunning: other.filter(function (e) { return isRunning(e, from); }).sort(byEnd),
       counts: counts,
       venueCounts: venueCounts,
       total: filtered.length
