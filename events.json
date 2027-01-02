@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:51:14+03:00",
+ "generated_at": "2027-01-02T13:54:29+03:00",
  "window": {
   "start": "2027-01-02",
   "end": "2027-01-15"
@@ -98,7 +98,8 @@
     "https://vk.ru/wall-24447654_14811",
     "https://vk.ru/wall-55080919_19330",
     "https://vk.ru/wall-98148542_6995",
-    "https://tverlife.ru/sobytija/detskaja-afisha-chem-zanjatsja-na-jetih-zimnih-kanikulah/"
+    "https://tverlife.ru/sobytija/detskaja-afisha-chem-zanjatsja-na-jetih-zimnih-kanikulah/",
+    "https://tverlife.ru/sobytija/ogni-zimnej-skazki-v-serdce-verhnevolzhja/"
    ],
    "source": "spravkatver",
    "venue": "Городской сад",
@@ -1040,24 +1041,6 @@
    "source": "19vek",
    "venue": "Музей-Фотолаборатория XIX века",
    "address": "Двор Пролетарки, 107",
-   "city": null
-  },
-  {
-   "id": "27040997a4",
-   "title": "Домики Деда Мороза в Городском саду",
-   "date": "2026-12-20",
-   "end": "2027-01-14",
-   "time": null,
-   "category": "Детям",
-   "place": "Городской сад, Тверь",
-   "price": null,
-   "description": "В Городском саду Твери до 14 января работают домики Деда Мороза: юных гостей до 10 лет ждут сладкие подарки. Праздничная площадка открыта на протяжении всех зимних каникул.",
-   "image": null,
-   "url": "https://tverlife.ru/sobytija/ogni-zimnej-skazki-v-serdce-verhnevolzhja/",
-   "also": [],
-   "source": "tverlife.ru",
-   "venue": "Городской сад",
-   "address": null,
    "city": null
   },
   {
